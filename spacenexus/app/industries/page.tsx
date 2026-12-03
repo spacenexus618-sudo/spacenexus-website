@@ -5,8 +5,8 @@ import LastUpdated from "../components/LastUpdated";
 import AnswerBlock from "../components/AnswerBlock";
 
 export const metadata: Metadata = {
-  title: "Industries — VDR Solutions by Sector | SpaceNexus",
-  description: "Virtual data room solutions for Private Equity, Venture Capital, Investment Banking, Law Firms, Real Estate, Healthcare, Life Sciences, Technology, and Energy sectors.",
+  title: "Industries — VDR Solutions by Sector",
+  description: "Explore virtual data room workflows and evaluation considerations for investment banking, private equity, legal, real estate, life sciences, technology, and energy transactions.",
   keywords: [
     "VDR industry solutions",
     "virtual data room by industry",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Industries — VDR Solutions by Sector | SpaceNexus",
     description:
-      "Virtual data room solutions for Private Equity, Venture Capital, Investment Banking, Law Firms, Real Estate, Healthcare, Life Sciences, Technology, and Energy sectors.",
+      "Explore virtual data room workflows and evaluation considerations for investment banking, private equity, legal, real estate, life sciences, technology, and energy transactions.",
     url: "https://spacenexus.net/industries",
     type: "website",
   },
@@ -31,7 +31,7 @@ const industries = [
     name: "Private Equity",
     href: "/industries/private-equity",
     description:
-      "Accelerate portfolio management, fundraising, and exit transactions with a secure platform built for PE workflows.",
+      "Explore document and review needs across buy-side diligence, portfolio activity, exits, and LP communications.",
     icon: (
       <svg
         className="w-8 h-8"
@@ -50,32 +50,10 @@ const industries = [
     color: "purple",
   },
   {
-    name: "Venture Capital",
-    href: "/industries/venture-capital",
-    description:
-      "Run seed-to-Series B diligence, LP reporting, and portfolio company data rooms from one secure platform.",
-    icon: (
-      <svg
-        className="w-8 h-8"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={1.5}
-          d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"
-        />
-      </svg>
-    ),
-    color: "pink",
-  },
-  {
     name: "Investment Banking",
     href: "/industries/investment-banking",
     description:
-      "Manage complex M&A transactions, capital raises, and client relationships with enterprise-grade security.",
+      "Review document-access and diligence considerations across M&A, capital markets, and restructuring.",
     icon: (
       <svg
         className="w-8 h-8"
@@ -97,7 +75,7 @@ const industries = [
     name: "Law Firms",
     href: "/industries/law-firms",
     description:
-      "Streamline legal due diligence, document review, and client collaboration with compliance-first tools.",
+      "Explore document-sharing considerations for transaction diligence, client matters, and external counsel.",
     icon: (
       <svg
         className="w-8 h-8"
@@ -119,7 +97,7 @@ const industries = [
     name: "Real Estate",
     href: "/industries/real-estate",
     description:
-      "Execute property transactions, portfolio sales, and asset dispositions with organized data rooms.",
+      "Review common document workflows for property acquisitions, dispositions, and portfolio transactions.",
     icon: (
       <svg
         className="w-8 h-8"
@@ -141,7 +119,7 @@ const industries = [
     name: "Life Sciences",
     href: "/industries/life-sciences",
     description:
-      "Navigate pharmaceutical, biotech, and healthcare transactions with HIPAA-compliant security.",
+      "Explore document-review needs in licensing, partnerships, and other confidential life-sciences transactions.",
     icon: (
       <svg
         className="w-8 h-8"
@@ -160,32 +138,10 @@ const industries = [
     color: "rose",
   },
   {
-    name: "Healthcare",
-    href: "/industries/healthcare",
-    description:
-      "Handle hospital and clinic M&A with HIPAA-compliant sharing for clinical, financial, and regulatory documents.",
-    icon: (
-      <svg
-        className="w-8 h-8"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          strokeWidth={1.5}
-          d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"
-        />
-      </svg>
-    ),
-    color: "teal",
-  },
-  {
     name: "Technology",
     href: "/industries/technology",
     description:
-      "Power tech M&A, venture capital deals, and IP transactions with modern data room infrastructure.",
+      "Review diligence topics for technology transactions, including product, financial, and intellectual-property materials.",
     icon: (
       <svg
         className="w-8 h-8"
@@ -207,7 +163,7 @@ const industries = [
     name: "Energy & Infrastructure",
     href: "/industries/energy-infrastructure",
     description:
-      "Facilitate energy sector deals, infrastructure projects, and utility transactions at scale.",
+      "Explore information-sharing considerations for energy, infrastructure, and asset transactions.",
     icon: (
       <svg
         className="w-8 h-8"
@@ -229,7 +185,7 @@ const industries = [
     name: "Corporate Development",
     href: "/industries/corporate-development",
     description:
-      "Drive strategic acquisitions, divestitures, and corporate restructuring with seamless execution.",
+      "Review document-coordination needs for acquisitions, divestitures, and strategic transactions.",
     icon: (
       <svg
         className="w-8 h-8"
@@ -281,29 +237,19 @@ const colorClasses: Record<
     text: "text-indigo-600",
     border: "border-indigo-200",
   },
-  teal: { bg: "bg-teal-50", text: "text-teal-600", border: "border-teal-200" },
-  pink: { bg: "bg-pink-50", text: "text-pink-600", border: "border-pink-200" },
 };
 
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "Virtual Data Room for Industries",
-  description: "Industry-specific virtual data room solutions for Private Equity, Venture Capital, Investment Banking, Law Firms, Real Estate, Healthcare, Life Sciences, Technology, Energy, and Corporate Development. SOC 2 Type II certified.",
+  description: "Information about virtual data room workflows and evaluation considerations across transaction-oriented industries.",
   url: "https://spacenexus.net/industries",
   serviceType: "Virtual Data Room",
   provider: {
     "@type": "Organization",
     name: "SpaceNexus",
     url: "https://spacenexus.net",
-  },
-  areaServed: { "@type": "Place", name: "Worldwide" },
-  offers: {
-    "@type": "Offer",
-    url: "https://spacenexus.net/pricing",
-    availability: "https://schema.org/InStock",
-    priceCurrency: "USD",
-    description: "Contact for pricing tailored to industry and use case.",
   },
 };
 
@@ -316,49 +262,52 @@ const breadcrumbSchema = {
   ],
 };
 
+const faqs = [
+  {
+    question: "Which industries are covered by these guides?",
+    answer: "The guides cover investment banking, private equity, venture capital, law firms, corporate development, life sciences, technology, real estate, and energy-related transactions. They describe common workflows, not a guarantee of product fit.",
+  },
+  {
+    question: "Does SpaceNexus provide industry-specific templates?",
+    answer: "Template availability and contents can depend on the current product and plan. Confirm the specific templates, setup options, and limits with SpaceNexus before relying on them for a transaction.",
+  },
+  {
+    question: "How do I assess security or regulatory fit?",
+    answer: "Identify the requirements for your organization and transaction, then review current, scoped evidence with the provider and qualified advisers. A workflow guide is not a certification or compliance statement.",
+  },
+];
+
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What industries does SpaceNexus serve?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "SpaceNexus serves investment banking, private equity, venture capital, law firms, corporate development, life sciences, healthcare, technology, real estate, and energy infrastructure teams with industry-specific VDR templates and compliance features.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Does SpaceNexus offer industry-specific data room templates?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. SpaceNexus provides pre-built folder structures and workflow templates for M&A deals, capital raises, legal due diligence, and industry-specific transactions across 10+ verticals.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is SpaceNexus compliant with industry regulations?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "SpaceNexus is SOC 2 Type II certified, ISO 27001 compliant, and supports SEC/FINRA, HIPAA, and GDPR requirements across regulated industries.",
-      },
-    },
-  ],
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
 };
 
-const faqs = [
+const transactionPaths = [
   {
-    question: "What industries does SpaceNexus serve?",
-    answer: "SpaceNexus serves investment banking, private equity, venture capital, law firms, corporate development, life sciences, healthcare, technology, real estate, and energy infrastructure teams with industry-specific VDR templates and compliance features.",
+    title: "M&A due diligence",
+    description:
+      "Map the parties, diligence workstreams, document access, and question-handling process before opening a deal room.",
+    href: "/solutions/mergers-and-acquisitions-vdr",
+    linkText: "Explore M&A workflows",
   },
   {
-    question: "Does SpaceNexus offer industry-specific data room templates?",
-    answer: "Yes. SpaceNexus provides pre-built folder structures and workflow templates for M&A deals, capital raises, legal due diligence, and industry-specific transactions across 10+ verticals.",
+    title: "Fundraising",
+    description:
+      "Plan which investor materials to prepare, who should review them, and how to manage updates during a raise.",
+    href: "/solutions/series-a-fundraising-data-room",
+    linkText: "Explore fundraising workflows",
   },
   {
-    question: "Is SpaceNexus compliant with industry regulations?",
-    answer: "SpaceNexus is SOC 2 Type II certified, ISO 27001 compliant, and supports SEC/FINRA, HIPAA, and GDPR requirements across regulated industries.",
+    title: "Legal document exchange",
+    description:
+      "Consider matter scope, participant roles, confidentiality, retention, and review requirements for external sharing.",
+    href: "/solutions/law-firm-document-exchange",
+    linkText: "Explore legal workflows",
   },
 ];
 
@@ -388,23 +337,23 @@ export default function IndustriesPage() {
             Industry Solutions
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
-            Built for Your Industry
+            Explore transaction workflows by industry
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Space Nexus delivers tailored virtual data room solutions for every
-            sector. From private equity to life sciences, our platform adapts to
-            the unique requirements of your industry while maintaining
-            enterprise-grade security.
+            Document sets, participants, and review requirements differ by
+            sector and transaction. Use these guides to identify the workflow
+            questions that matter, then verify product capabilities and terms
+            for your specific needs.
           </p>
         </div>
       </section>
 
-      <AnswerBlock text="SpaceNexus serves investment banking, private equity, venture capital, law firms, and corporate development teams. Industry-specific features include deal workflow templates, compliance reporting for regulated industries, and configurable permission structures for complex multi-party transactions." />
+      <AnswerBlock text="SpaceNexus publishes guides to virtual data room workflows across investment banking, private equity, venture capital, legal, corporate development, and other transaction contexts. The guides help teams identify what to evaluate; confirm product capabilities, security evidence, and terms directly." />
 
       {/* Industries Grid */}
       <section className="py-16 lg:py-24 bg-[#f8f9fa]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {industries.map((industry) => {
               const colors = colorClasses[industry.color];
               return (
@@ -452,19 +401,20 @@ export default function IndustriesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Why Industry Leaders Choose Space Nexus
+              What to evaluate for your workflow
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Our platform is designed to meet the rigorous demands of
-              high-stakes transactions across every sector.
+              Requirements differ by deal and organization. Confirm the
+              product capabilities, evidence, and service terms that apply to
+              your transaction.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
-                title: "Industry-Specific Workflows",
+                title: "Workflow requirements",
                 description:
-                  "Pre-configured templates and folder structures tailored to each industry's due diligence requirements and regulatory standards.",
+                  "List the document types, participant roles, review stages, and handoffs your process requires. Check which of these the provider currently supports.",
                 icon: (
                   <svg
                     className="w-6 h-6"
@@ -482,9 +432,9 @@ export default function IndustriesPage() {
                 ),
               },
               {
-                title: "Regulatory Compliance",
+                title: "Security and regulatory evidence",
                 description:
-                  "Built-in compliance with SOC 2, GDPR, HIPAA, and industry-specific regulations to ensure your transactions meet all requirements.",
+                  "Review current, scoped security documentation with your security and legal reviewers. Do not infer certification or regulatory compliance from a product description.",
                 icon: (
                   <svg
                     className="w-6 h-6"
@@ -502,9 +452,9 @@ export default function IndustriesPage() {
                 ),
               },
               {
-                title: "Dedicated Support",
+                title: "Support and service terms",
                 description:
-                  "Industry-experienced customer success managers who understand your sector's unique challenges and best practices.",
+                  "Confirm onboarding, support availability, service commitments, retention, and any plan-specific limitations in the provider's current documentation and contract.",
                 icon: (
                   <svg
                     className="w-6 h-6"
@@ -538,15 +488,81 @@ export default function IndustriesPage() {
         </div>
       </section>
 
+      {/* Transaction paths */}
+      <section className="py-16 lg:py-24 bg-[#f8f9fa]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              Start with the transaction workflow
+            </h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Industry is one part of the decision. The transaction type helps
+              define the participants, documents, access decisions, and review
+              steps to plan.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            {transactionPaths.map((path) => (
+              <article
+                key={path.href}
+                className="rounded-2xl border border-gray-200 bg-white p-6"
+              >
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                  {path.title}
+                </h3>
+                <p className="text-sm leading-relaxed text-gray-600 mb-5">
+                  {path.description}
+                </p>
+                <Link
+                  href={path.href}
+                  className="inline-flex items-center text-sm font-semibold text-[#2563eb] hover:underline"
+                >
+                  {path.linkText}
+                  <span className="ml-1" aria-hidden="true">→</span>
+                </Link>
+              </article>
+            ))}
+          </div>
+          <div className="mt-10 rounded-2xl border border-blue-100 bg-blue-50 p-6 sm:p-8">
+            <h3 className="text-xl font-semibold text-gray-900 mb-3">
+              Questions to resolve before choosing a provider
+            </h3>
+            <ul className="grid md:grid-cols-3 gap-4 text-sm leading-relaxed text-gray-700">
+              <li>
+                Which parties need access, and should their permissions differ?
+                Review the{" "}
+                <Link href="/features/users-permissions" className="font-medium text-[#2563eb] hover:underline">
+                  permissions guide
+                </Link>.
+              </li>
+              <li>
+                How will reviewers submit questions and receive responses? See
+                the{" "}
+                <Link href="/features/qa" className="font-medium text-[#2563eb] hover:underline">
+                  Q&amp;A feature information
+                </Link>.
+              </li>
+              <li>
+                What security evidence and contractual terms does your
+                organization require? Start with the{" "}
+                <Link href="/security" className="font-medium text-[#2563eb] hover:underline">
+                  security information
+                </Link>.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-16 lg:py-24 bg-[#f8f9fa]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl lg:text-3xl font-bold text-gray-900 mb-4">
-            Ready to Transform Your Industry Workflows?
+            Find the guide for your transaction
           </h2>
           <p className="text-gray-600 mb-8">
-            See how Space Nexus can streamline your transactions with a
-            personalized demo.
+            Compare the relevant workflow guidance, then request a demonstration
+            to confirm the current product fit.
           </p>
           <Link
             href="/demo"
@@ -636,7 +652,7 @@ export default function IndustriesPage() {
 
             {/* Last Updated */}
             <div className="py-6 text-center border-t border-gray-100 mt-8">
-                <LastUpdated date="2026-08-01" />
+                <LastUpdated date="2026-12-03" />
             </div></div>
             </section>
 
