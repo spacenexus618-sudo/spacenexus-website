@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import Script from "next/script";
 import type { Metadata } from "next";
 import LastUpdated from "../../components/LastUpdated";
@@ -6,13 +7,13 @@ import AnswerBlock from "../../components/AnswerBlock";
 
 export const metadata: Metadata = {
     title: "M&A Virtual Data Room Software",
-    description: "Sell-side and buy-side M&A VDR with AI redaction, granular bidder access, structured Q&A, and tamper-evident audit logs. Start your data room in 24 hours.",
+    description: "Explore M&A virtual data room workflows for sell-side and buy-side diligence, including transaction roles, document organization, access questions, Q&A ownership, and evaluation criteria.",
     alternates: {
         canonical: "https://spacenexus.net/solutions/mergers-and-acquisitions-vdr",
     },
     openGraph: {
         title: "M&A Virtual Data Room Software | SpaceNexus",
-        description: "Sell-side and buy-side M&A VDR with AI redaction, granular bidder access, structured Q&...",
+        description: "Explore M&A virtual data room workflows, document organization, access questions, Q&A ownership, and evaluation criteria.",
         url: "https://spacenexus.net/solutions/mergers-and-acquisitions-vdr",
     },
     keywords: [
@@ -30,51 +31,51 @@ const stages = [
     {
         stage: "1",
         title: "Deal Preparation",
-        description: "Upload your CIM, financials, legal documents, and supporting materials. AI Auto-Categorization organizes everything instantly. AI Redaction removes sensitive information before buyer access.",
-        features: ["Bulk upload — 100+ file types", "AI Auto-Categorization on upload", "One-click AI Redaction for PII and sensitive data"],
+        description: "The seller and its advisers identify the materials in scope, assign document owners, and prepare a reviewable index. Sensitive information may require additional review before it is shared.",
+        features: ["Agree on workstreams and document owners", "Track source, version, and review status", "Identify information that needs review before disclosure"],
         color: "bg-blue-50 border-blue-200 text-blue-700",
         dot: "bg-blue-500",
     },
     {
         stage: "2",
-        title: "Bidder Access Control",
-        description: "Create separate NDAs and access tiers for each bidder group. Granular role-based permissions ensure each party sees exactly what they're authorized to — nothing more.",
-        features: ["PII-redacted NDAs with e-signature", "Granular role-based permissions per group", "IP restriction and download controls"],
+        title: "Bidder Access Planning",
+        description: "Define which participants need access, who approves it, and what each group may view or download. Confirm how a provider handles identity checks, confidentiality steps, and access changes.",
+        features: ["List bidder groups and approval owners", "Set document-level access requirements", "Record NDA and access-change procedures"],
         color: "bg-purple-50 border-purple-200 text-purple-700",
         dot: "bg-purple-500",
     },
     {
         stage: "3",
         title: "Due Diligence & Q&A",
-        description: "Manage the structured Q&A process from a single interface. Questions are categorized (Finance, Legal, Technical), assigned to subject matter experts, and tracked to resolution.",
-        features: ["Structured Q&A with Finance/Legal/Technical tags", "Urgency flags and direct assignment", "Full Q&A audit trail for regulators"],
+        description: "During diligence, questions move between bidders, advisers, and subject-matter experts. Establish a consistent process for review, ownership, approval, and communicating final responses.",
+        features: ["Group questions by diligence workstream", "Assign an owner and internal review step", "Track status, deadlines, and supporting materials"],
         color: "bg-orange-50 border-orange-200 text-orange-700",
         dot: "bg-orange-500",
     },
     {
         stage: "4",
-        title: "Buyer Analytics & Close",
-        description: "Track engagement per bidder — which documents they've viewed, for how long, and how many times. Use this intelligence to prioritize follow-ups and price negotiations.",
-        features: ["Per-bidder engagement scoring", "Document heatmaps and view rankings", "Export analytics pack for final committee reports"],
+        title: "Activity Review & Closing Handoff",
+        description: "Before a transaction closes, review outstanding questions, document gaps, participant access, and the records that need to be retained or transferred under the parties' process.",
+        features: ["Reconcile open questions and missing materials", "Review available activity records with the provider", "Document retention and closing-handoff requirements"],
         color: "bg-green-50 border-green-200 text-green-700",
         dot: "bg-green-500",
     },
 ];
 
-const capabilities = [
-    { title: "AI Document Redaction", desc: "Automatically identify and remove PII, financial figures, and sensitive names before sharing." },
-    { title: "Granular Bidder Permissions", desc: "Separate access groups for each bidder party — with document-level, folder-level, and user-level controls." },
-    { title: "Tamper-Evident Audit Logs", desc: "Every document view, download, and permission change is logged with a timestamp and cannot be altered." },
-    { title: "Structured Q&A Workflows", desc: "Categorized, prioritized due diligence questions with assignment tracking and response deadlines." },
-    { title: "Real-Time Buyer Analytics", desc: "Engagement scores and document heatmaps reveal which bidders are most serious — before they submit an LOI." },
-    { title: "SOC 2 Type II Compliance", desc: "Independently certified security controls protect your most sensitive transaction documents." },
+const evaluationCriteria = [
+    { title: "Document organization", desc: "Ask how folders, versions, ownership, and review status are handled for your deal." },
+    { title: "Participant access", desc: "Confirm how bidder groups, approvals, access changes, and download rules work." },
+    { title: "Question management", desc: "Review how questions are assigned, approved, answered, and retained." },
+    { title: "Activity and exports", desc: "Ask what activity records are available, how they can be reviewed, and what can be exported." },
+    { title: "Sensitive information", desc: "Confirm what review or redaction tools are available and what remains a manual responsibility." },
+    { title: "Plan and data terms", desc: "Verify current pricing, plan limits, support, retention, and data-handling terms in writing." },
 ];
 
 const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: "M&A Virtual Data Room",
-    description: "Purpose-built virtual data room for mergers and acquisitions due diligence, with AI redaction, structured Q&A, granular bidder permissions, and tamper-evident audit logs.",
+    description: "Information about evaluating virtual data room workflows for mergers and acquisitions due diligence.",
     url: "https://spacenexus.net/solutions/mergers-and-acquisitions-vdr",
     serviceType: "Virtual Data Room",
     provider: {
@@ -82,53 +83,35 @@ const serviceSchema = {
         name: "SpaceNexus",
         url: "https://spacenexus.net",
     },
-    areaServed: { "@type": "Place", name: "Worldwide" },
-    offers: {
-        "@type": "Offer",
-        url: "https://spacenexus.net/pricing",
-        availability: "https://schema.org/InStock",
-        priceCurrency: "USD",
-        description: "Contact for custom pricing tailored to transaction size and document volume.",
-    },
 };
+
+const faqItems = [
+    {
+        question: "What is an M&A virtual data room?",
+        answer: "An M&A virtual data room is an online workspace used to organize and share confidential transaction materials with approved participants during due diligence. Buyers and sellers should confirm access, question-management, reporting, and data-handling details with each provider.",
+    },
+    {
+        question: "What documents are commonly included?",
+        answer: "Depending on the transaction, diligence materials may include financial statements, corporate records, material contracts, intellectual property records, employee information, regulatory filings, customer and supplier information, and litigation or property documents. The parties and their advisers determine the appropriate scope.",
+    },
+    {
+        question: "How should bidder access be planned?",
+        answer: "List participant groups, identify who approves access, decide which materials each group may view or download, and document how access changes are reviewed. Confirm that a provider can support the specific controls your transaction requires.",
+    },
+    {
+        question: "What should we ask during a VDR evaluation?",
+        answer: "Ask the provider to demonstrate document organization, participant access changes, question assignment and approval, available activity records and exports, data-handling terms, plan limits, and support. Verify claims and pricing against current written documentation.",
+    },
+];
 
 const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-        {
-            "@type": "Question",
-            name: "What is an M&A virtual data room?",
-            acceptedAnswer: {
-                "@type": "Answer",
-                text: "An M&A virtual data room (VDR) is a secure online repository for storing and sharing confidential company documents during mergers and acquisitions. It provides granular bidder access controls, structured Q&A workflows, tamper-evident audit logs, and AI-powered redaction — all designed to streamline sell-side and buy-side due diligence while protecting sensitive deal information.",
-            },
-        },
-        {
-            "@type": "Question",
-            name: "How does an M&A data room protect deal confidentiality?",
-            acceptedAnswer: {
-                "@type": "Answer",
-                text: "SpaceNexus M&A data rooms protect confidentiality through NDA enforcement at room entry, granular document-level and folder-level permissions per bidder group, IP access restrictions, download controls, dynamic watermarking, and tamper-evident audit logs that track every view and action. SOC 2 Type II certification and AES-256 encryption provide bank-grade security throughout the deal lifecycle.",
-            },
-        },
-        {
-            "@type": "Question",
-            name: "How quickly can an M&A data room be set up?",
-            acceptedAnswer: {
-                "@type": "Answer",
-                text: "SpaceNexus M&A data rooms are fully operational within 24 hours. The bulk uploader processes 100+ file types, and AI Auto-Categorization organizes documents instantly. You can invite bidders, configure NDA gates, and set granular permissions the same day — no IT support or software installation required.",
-            },
-        },
-        {
-            "@type": "Question",
-            name: "What documents go into an M&A data room?",
-            acceptedAnswer: {
-                "@type": "Answer",
-                text: "A typical M&A data room includes the Confidential Information Memorandum (CIM), audited financials, cap table, material contracts, IP registrations, employee and benefit plans, regulatory filings, customer and supplier lists, litigation records, and environmental reports. SpaceNexus provides pre-built folder templates organized by due diligence workstream to accelerate setup.",
-            },
-        },
-    ],
+    mainEntity: faqItems.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+    })),
 };
 
 const breadcrumbSchema = {
@@ -175,7 +158,7 @@ export default function MAVDRPage() {
                             <span className="text-[#2563eb]">Mergers &amp; Acquisitions</span>
                         </h1>
                         <p className="text-xl text-gray-600 mb-10 leading-relaxed">
-                            From CIM upload to closing binder — Space Nexus manages the entire M&amp;A due diligence process. AI redaction, structured Q&amp;A, granular bidder access, and tamper-evident audit logs. Trusted on transactions of all sizes, from <strong>mid-market to large-cap</strong>.
+                            Use this guide to map sell-side and buy-side diligence workflows, organize transaction materials, plan participant access, and identify what to verify when evaluating a virtual data room.
                         </p>
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                             <Link href="/demo" className="inline-flex items-center px-8 py-4 text-base font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] rounded-full transition-all duration-200 shadow-lg shadow-blue-500/25">
@@ -192,17 +175,17 @@ export default function MAVDRPage() {
                 </div>
             </section>
 
-            <AnswerBlock text="SpaceNexus is an M&A virtual data room for sell-side and buy-side due diligence, with AI redaction, granular bidder permissions, structured Q&A, and tamper-evident audit logs. SOC 2 Type II certified with AES-256 encryption, flat-rate pricing, and 24-hour setup." />
+            <AnswerBlock text="An M&A virtual data room is used to organize confidential transaction documents, manage participant access, coordinate diligence questions, and review available activity records. Confirm specific controls, data practices, support, and pricing directly with each provider." />
 
             {/* Deal Stages */}
             <section className="py-16 lg:py-20 bg-[#f8f9fa]">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-12">
                         <h2 className="text-3xl font-bold text-gray-900 mb-4">
-                            How Space Nexus powers every M&amp;A stage
+                            A typical M&amp;A data-room workflow
                         </h2>
                         <p className="text-gray-600 max-w-xl mx-auto">
-                            From initial document preparation through final close — one platform manages the entire transaction lifecycle.
+                            Transaction teams commonly plan these stages from preparation through closing. Responsibilities and tools vary by deal and provider.
                         </p>
                     </div>
                     <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
@@ -234,20 +217,20 @@ export default function MAVDRPage() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid lg:grid-cols-2 gap-12 items-center">
                         <div>
-                            <h2 className="text-3xl font-bold text-gray-900 mb-5">Your M&amp;A deal command center</h2>
+                            <h2 className="text-3xl font-bold text-gray-900 mb-5">What to evaluate in an M&amp;A VDR</h2>
                             <p className="text-gray-600 mb-6 leading-relaxed">
-                                Track active deals, document counts, open Q&amp;As, and bidder activity from one dashboard. AI Redaction and Auto-Categorization run silently so your team stays focused on the transaction.
+                                Ask providers to demonstrate the steps that matter to your transaction. Use these criteria to compare workflow fit, verify current availability, and record any plan or data-handling limits.
                             </p>
                             <div className="grid grid-cols-2 gap-4 mb-8">
-                                {capabilities.map((cap) => (
-                                    <div key={cap.title} className="p-4 bg-gray-50 rounded-xl border border-gray-100">
-                                        <p className="text-sm font-bold text-gray-900 mb-1">{cap.title}</p>
-                                        <p className="text-xs text-gray-600 leading-relaxed">{cap.desc}</p>
+                                {evaluationCriteria.map((criterion) => (
+                                    <div key={criterion.title} className="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                                        <p className="text-sm font-bold text-gray-900 mb-1">{criterion.title}</p>
+                                        <p className="text-xs text-gray-600 leading-relaxed">{criterion.desc}</p>
                                     </div>
                                 ))}
                             </div>
                             <Link href="/demo" className="inline-flex items-center px-7 py-3 text-sm font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] rounded-full transition-all duration-200 shadow-lg shadow-blue-500/20">
-                                See it with your own deal
+                                Discuss your workflow
                                 <svg className="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                                 </svg>
@@ -259,10 +242,24 @@ export default function MAVDRPage() {
                                 <div className="flex-1 bg-gray-700 rounded-md px-3 py-1 text-xs text-gray-600 ml-3">app.spacenexus.net / deals</div>
                             </div>
                             <div className="border border-gray-200 border-t-0 rounded-b-xl overflow-hidden shadow-2xl shadow-gray-900/10">
-                                <img src="/spacenexus/screenshots/vdr-deals.png" alt="SpaceNexus M&A deal pipeline" className="w-full h-auto" loading="lazy" />
+                                <Image src="/spacenexus/screenshots/vdr-deals.png" alt="SpaceNexus deal management interface" width={1200} height={675} className="w-full h-auto" />
                             </div>
                             <div className="absolute -inset-4 bg-blue-500/10 blur-2xl rounded-3xl -z-10" />
                         </div>
+                    </div>
+                </div>
+            </section>
+
+            <section className="py-16 bg-[#f8f9fa]">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">M&amp;A VDR evaluation FAQs</h2>
+                    <div className="space-y-4">
+                        {faqItems.map((faq) => (
+                            <article key={faq.question} className="rounded-xl border border-gray-200 bg-white p-6">
+                                <h3 className="font-semibold text-gray-900 mb-2">{faq.question}</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed">{faq.answer}</p>
+                            </article>
+                        ))}
                     </div>
                 </div>
             </section>
@@ -294,13 +291,12 @@ export default function MAVDRPage() {
             {/* CTA */}
             <section className="py-16 bg-[#f8f9fa]">
                 <div className="max-w-3xl mx-auto px-4 text-center">
-                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Launch your next M&amp;A data room in 24 hours</h2>
-                    <p className="text-gray-600 mb-8">No lengthy onboarding. Upload documents, set permissions, invite bidders — and your data room is live.</p>
+                    <h2 className="text-2xl font-bold text-gray-900 mb-4">Review your M&amp;A diligence workflow</h2>
+                    <p className="text-gray-600 mb-8">Discuss transaction stages, participant groups, required records, and the questions you need to verify in a product evaluation.</p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <Link href="/demo" className="inline-flex items-center px-8 py-4 text-base font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] rounded-full transition-all duration-200 shadow-lg shadow-blue-500/25">Request a Demo</Link>
                         <Link href="/pricing" className="inline-flex items-center px-8 py-4 text-base font-semibold text-gray-700 border border-gray-200 hover:border-[#2563eb]/40 rounded-full transition-all duration-200">View Pricing</Link>
                     </div>
-                    <p className="text-sm text-gray-600 mt-6">SOC 2 Type II · AES-256 encryption · Tamper-evident audit logs</p>
                 </div>
             </section>
                     {/* Related VDR Resources */}
@@ -327,28 +323,28 @@ export default function MAVDRPage() {
                             href="/industries/law-firms"
                             className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all duration-200"
                         >
-                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">Privilege protection, ethical walls, and court-admissible audit trails.</p>
+                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">Matter-specific document exchange and coordination topics for legal teams.</p>
                             <h3 className="text-sm font-semibold text-gray-900 group-hover:text-[#2563eb] transition-colors leading-snug">For law firms →</h3>
                         </Link>
                         <Link
                             href="/ma-data-room-providers"
                             className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all duration-200"
                         >
-                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">Independent ranking of the top providers for M&A transactions.</p>
+                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">Comparison information for providers serving M&amp;A transactions.</p>
                             <h3 className="text-sm font-semibold text-gray-900 group-hover:text-[#2563eb] transition-colors leading-snug">M&A data room providers (2026) →</h3>
                         </Link>
                         <Link
                             href="/checklists/due-diligence-checklist"
                             className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all duration-200"
                         >
-                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">200+ items across every workstream.</p>
+                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">A due diligence checklist organized around common workstreams.</p>
                             <h3 className="text-sm font-semibold text-gray-900 group-hover:text-[#2563eb] transition-colors leading-snug">M&A due diligence checklist →</h3>
                         </Link>
                         <Link
                             href="/features/data-room"
                             className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all duration-200"
                         >
-                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">AI redaction, structured Q&A, and real-time engagement analytics.</p>
+                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">Review current information about data-room features.</p>
                             <h3 className="text-sm font-semibold text-gray-900 group-hover:text-[#2563eb] transition-colors leading-snug">VDR data room features →</h3>
                         </Link>
                         <Link
@@ -369,7 +365,7 @@ export default function MAVDRPage() {
                 
             {/* Last Updated */}
             <div className="py-6 text-center border-t border-gray-100 mt-8">
-                <LastUpdated date="2026-08-01" />
+                <LastUpdated date="2026-12-03" />
             </div></div>
             </section>
 

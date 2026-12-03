@@ -62,9 +62,9 @@ const solutions = [
           "Generate reports on enrollment statistics, completion rates, services by category, and client demographics to demonstrate impact.",
       },
       {
-        title: "Grant Compliance Documentation",
+        title: "Grant Reporting Preparation",
         description:
-          "Cost allocation tools help you track program expenses and generate reports that meet grantor requirements.",
+          "Organize program expenses and supporting records for reporting. Verify allocation rules and reporting requirements with the grantor or a qualified adviser.",
       },
     ],
   },
@@ -112,16 +112,16 @@ const solutions = [
   {
     id: "grant-dependent",
     title: "Grant-Dependent Organizations",
-    subtitle: "Grant lifecycle and compliance management",
+    subtitle: "Grant lifecycle and reporting coordination",
     description:
-      "For organizations that rely heavily on grant funding, Kindora provides end-to-end grant management from prospecting to close, with robust tools for compliance tracking and financial reporting.",
+      "For organizations that rely on grant funding, map how your team tracks opportunities, award dates, restricted funds, supporting records, and reporting responsibilities. Requirements differ by grant; verify product coverage before relying on it.",
     color: "blue",
     icon: "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z",
     capabilities: [
       {
         title: "Grant Lifecycle Management",
         description:
-          "Track grants through every stage: Prospect, Applied, Awarded, Declined, and Closed. Never lose track of important deadlines or follow-ups.",
+          "Evaluate how a system represents the stages your organization uses, such as prospect, applied, awarded, declined, and closed, and how it captures owners and deadlines.",
       },
       {
         title: "Grantor Directory",
@@ -144,9 +144,9 @@ const solutions = [
           "Split expenses across multiple grants and programs with percentage-based allocation. Real-time validation ensures allocations total exactly 100%.",
       },
       {
-        title: "Compliance-Ready Reporting",
+        title: "Grant Reporting Review",
         description:
-          "Generate financial reports including Statement of Activities, expense breakdowns by grant, and budget vs actual comparisons for grantor reporting.",
+          "Review available financial reports and confirm they support the specific information your grantor requires. A report alone does not establish compliance.",
       },
     ],
   },
@@ -193,6 +193,24 @@ const solutions = [
   },
 ];
 
+const solutionFaqs = [
+  {
+    question: "How should a nonprofit evaluate software for its workflows?",
+    answer:
+      "Map the records your team maintains, who updates and reviews them, how work moves between departments, what reports are required, and how sensitive information is handled. Then confirm product capabilities, plan limits, and data practices with the provider.",
+  },
+  {
+    question: "Do these use cases guarantee a specific Kindora feature or plan?",
+    answer:
+      "No. The use cases describe common nonprofit workflows and are not a guarantee of current product functionality, plan availability, compliance, or outcomes. Confirm details with Kindora before relying on them.",
+  },
+  {
+    question: "Should we use real donor or client records in a product demo?",
+    answer:
+      "Avoid sharing identifiable donor or client information unless your organization has reviewed the provider's privacy terms, access controls, retention, and deletion practices. Use synthetic or de-identified examples for initial evaluations.",
+  },
+];
+
 const colorClasses: Record<
   string,
   { bg: string; text: string; border: string; gradient: string }
@@ -227,17 +245,37 @@ const solutionsArticleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Nonprofit Management Software Solutions by Use Case",
-  "description": "Kindora solutions for community service organizations, fundraising-focused nonprofits, grant-dependent organizations, and multi-program NGOs — all in one platform.",
+  "description": "An overview of common nonprofit workflows across community services, fundraising, grants, and multi-program delivery.",
   "about": { "@type": "Thing", "name": "Nonprofit Software Solutions" },
 };
 
+const solutionsFaqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": solutionFaqs.map((faq) => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": { "@type": "Answer", "text": faq.answer },
+  })),
+};
 
+const solutionsBreadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://spacenexus.net" },
+    { "@type": "ListItem", "position": 2, "name": "Kindora", "item": "https://spacenexus.net/kindora" },
+    { "@type": "ListItem", "position": 3, "name": "Solutions", "item": "https://spacenexus.net/kindora/solutions" },
+  ],
+};
 
-const lastUpdated = "May 15, 2026";
+const lastUpdated = "December 3, 2026";
 export default function SolutionsPage() {
   return (
     <main className="pt-20 lg:pt-24">
       <Script id="kindora-solutions-article" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(solutionsArticleSchema) }} />
+      <Script id="kindora-solutions-breadcrumb" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(solutionsBreadcrumbSchema) }} />
+      <Script id="kindora-solutions-faq" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(solutionsFaqSchema) }} />
       {/* Hero Section */}
       <section className="py-16 lg:py-24 bg-gradient-to-b from-white to-[#f8f9fa]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -253,9 +291,12 @@ export default function SolutionsPage() {
                multi-program delivery, Kindora adapts to your organizational
                needs.
             </p>
-            <p className="text-sm text-gray-500 mt-4 leading-relaxed italic">
-               A 2024 survey by the National Council of Nonprofits found that 72% of small to mid-sized nonprofits operate with 4+ separate software subscriptions for donor management, grants, accounting, and case management.<sup className="text-[#2563eb]">[1]</sup>{" "}
-               The Nonprofit Tech for Good 2024 Benchmark Report estimates that multi-program nonprofits lose an average of 15 hours per month manually transferring data between fragmented systems.<sup className="text-[#2563eb]">[2]</sup>
+            <p className="text-sm text-gray-500 mt-4 leading-relaxed">
+              These use cases organize common nonprofit workflows around
+              services, fundraising, grants, and multi-program delivery. Map
+              your organization&apos;s records and handoffs, then confirm
+              product capabilities, privacy practices, and plan details with
+              Kindora.
             </p>
             <p className="text-xs text-gray-400 mt-4">Last updated: {lastUpdated}</p>
           </div>
@@ -399,6 +440,126 @@ export default function SolutionsPage() {
         );
       })}
 
+      <section className="py-16 lg:py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center mb-12">
+            <p className="text-sm font-semibold text-[#2563eb] uppercase tracking-wider mb-3">
+              Workflow planning
+            </p>
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              Map the work before evaluating software
+            </h2>
+            <p className="text-gray-600 leading-relaxed">
+              A useful evaluation starts with the people, records, handoffs,
+              and reports your organization needs to coordinate. Use these
+              prompts to prepare for a product review.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            <article className="rounded-2xl border border-gray-200 bg-[#f8f9fa] p-6">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                Map the handoffs
+              </h3>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                Trace a common process from start to finish: a grant
+                opportunity through application and reporting, or a service
+                referral through intake, enrollment, and outcome review. Note
+                who owns each step and what information passes between teams.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-gray-200 bg-[#f8f9fa] p-6">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                Define access and outputs
+              </h3>
+              <p className="text-sm text-gray-600 leading-relaxed">
+                Decide which roles can view, update, and approve donor, client,
+                grant, and financial records. List the reports, exports, and
+                supporting documentation each team needs.
+              </p>
+            </article>
+            <article className="rounded-2xl border border-gray-200 bg-[#f8f9fa] p-6">
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">
+                Verify fit and safeguards
+              </h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Confirm feature availability, plan limits, data handling,
+                retention, and export options before selecting a system.
+              </p>
+              <div className="flex flex-col gap-2">
+                <Link
+                  href="/kindora/features/donor-management"
+                  className="text-sm font-semibold text-[#2563eb] hover:underline"
+                >
+                  Review donor-management information →
+                </Link>
+                <Link
+                  href="/kindora/features/grant-management"
+                  className="text-sm font-semibold text-[#2563eb] hover:underline"
+                >
+                  Review grant-management information →
+                </Link>
+                <Link
+                  href="/kindora/features/reporting"
+                  className="text-sm font-semibold text-[#2563eb] hover:underline"
+                >
+                  Review reporting information →
+                </Link>
+                <Link
+                  href="/kindora/pricing"
+                  className="text-sm font-semibold text-[#2563eb] hover:underline"
+                >
+                  Review pricing information →
+                </Link>
+              </div>
+            </article>
+          </div>
+          <div className="mt-10 rounded-2xl border border-blue-100 bg-blue-50 p-6 sm:p-8">
+            <h3 className="text-xl font-semibold text-gray-900 mb-3">
+              Illustrative workflows to discuss with your team
+            </h3>
+            <div className="grid md:grid-cols-2 gap-6">
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>Grant-funded program:</strong> identify an opportunity,
+                prepare an application, record award requirements and
+                deadlines, track supporting records, and review reporting
+                needs. This is a planning example, not a guarantee of grant
+                compliance or a specific product capability.
+              </p>
+              <p className="text-sm text-gray-700 leading-relaxed">
+                <strong>Community service:</strong> map a referral, intake,
+                eligibility review, service enrollment, and follow-up. Decide
+                what information is necessary at each step, who needs access,
+                and how long records should be retained. Use synthetic or
+                de-identified data for initial product demonstrations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 lg:py-24 bg-[#f8f9fa]">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">
+            Nonprofit software evaluation FAQs
+          </h2>
+          <div className="space-y-4">
+            {solutionFaqs.map((faq) => (
+              <article
+                key={faq.question}
+                className="rounded-xl border border-gray-200 bg-white p-6"
+              >
+                <h3 className="font-semibold text-gray-900 mb-2">
+                  {faq.question}
+                </h3>
+                <p className="text-sm text-gray-600 leading-relaxed">
+                  {faq.answer}
+                </p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="py-16 lg:py-24 bg-gradient-to-b from-[#f8f9fa] to-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -406,8 +567,8 @@ export default function SolutionsPage() {
             Ready to find your solution?
           </h2>
           <p className="text-lg text-gray-600 mb-8">
-            Every nonprofit is unique. Let us show you how Kindora can be
-            configured to meet your specific needs.
+            Bring your workflow questions to a demo and confirm current product
+            functionality, data practices, and plan availability.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
@@ -469,7 +630,7 @@ export default function SolutionsPage() {
         
             {/* Last Updated */}
             <div className="py-6 text-center border-t border-gray-100 mt-8">
-                <LastUpdated date="2026-07-19" />
+                <LastUpdated date="2026-12-03" />
             </div></div>
       </section>
     </main>
