@@ -4,28 +4,32 @@ import type { Metadata } from "next";
 import LastUpdated from "../../components/LastUpdated";
 
 export const metadata: Metadata = {
-  title: "VDR Integrations | SpaceNexus",
-  description: "Native integrations with Slack, Microsoft 365, Salesforce, and SSO providers including Okta and Azure AD.",
+  title: "M&A Due Diligence Integrations | Legal, CRM & E-Signature | SpaceNexus",
+  description: "Which M&A due diligence tools integrate with legal, CRM, and e-signature software? SpaceNexus integrates with Salesforce (CRM), Adobe Sign and DocuSign (e-signature), Google Drive and Box (cloud storage), and Okta and Azure AD (SSO). REST API, GraphQL, and webhooks available for custom integrations.",
   keywords: [
+    "M&A due diligence integrations",
+    "M&A software legal CRM e-signature integration",
+    "virtual data room Salesforce integration",
+    "VDR Adobe Sign DocuSign integration",
+    "data room API integrations",
+    "M&A due diligence tool integrations",
     "VDR integrations",
-    "Slack integration VDR",
-    "Microsoft 365 data room",
-    "SSO data room",
     "Salesforce VDR integration",
+    "SSO data room",
   ],
   alternates: {
     canonical: "https://spacenexus.net/features/integrations",
   },
   openGraph: {
-    title: "VDR Integrations | SpaceNexus",
+    title: "M&A Due Diligence Integrations | Legal, CRM & E-Signature | SpaceNexus",
     description:
-      "Native integrations with Slack, Microsoft 365, Salesforce, and SSO providers including ...",
+      "Which M&A due diligence tools integrate with legal, CRM, and e-signature software? SpaceNexus integrates with Salesforce, Adobe Sign, DocuSign, Google Drive, Box, Okta, and Azure AD. REST API, GraphQL, and webhooks available.",
     url: "https://spacenexus.net/features/integrations",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Integrations — Connect Cloud Storage, CRM & E-Signature Tools | Space Nexus VDR",
+    title: "M&A Due Diligence Integrations — Legal, CRM & E-Signature | SpaceNexus",
     description:
       "Connect cloud storage, CRM, e-signature, and SSO tools to Space Nexus — managed from a single integrations interface.",
   },
@@ -100,13 +104,28 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
+      name: "Which M&A due diligence tools integrate with legal, CRM, and e-signature software?",
+      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus supports M&A due diligence integrations across three categories. CRM: Salesforce integration keeps deal pipeline and counterparty data in sync between your VDR and CRM. E-signature: Adobe Sign and DocuSign integrations enable secure document signing directly from the data room. Legal/practice management: SpaceNexus does not publish native integrations with specific legal practice management systems; legal teams can connect via the REST API, GraphQL API, or webhooks, or export documents to PDF/Excel for use in external legal workflows. Cloud storage: Google Drive and Box sync. Identity/SSO: Okta, Azure AD, Google Workspace, and OneLogin via SAML 2.0 and OIDC." },
+    },
+    {
+      "@type": "Question",
       name: "What integrations does SpaceNexus support?",
-      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus integrates with cloud storage platforms (Google Drive, Box), CRM systems (Salesforce), e-signature tools (Adobe Sign), and identity providers for SSO (Okta, Azure AD). A centralized integrations interface lets you view, connect, and manage all integrations from one place." },
+      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus integrates with cloud storage platforms (Google Drive, Box), CRM systems (Salesforce), e-signature tools (Adobe Sign, DocuSign), and identity providers for SSO (Okta, Azure AD, Google Workspace, OneLogin). A centralized integrations interface lets you view, connect, and manage all integrations from one place." },
+    },
+    {
+      "@type": "Question",
+      name: "Does SpaceNexus have native legal software integrations?",
+      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus does not publish native integrations with specific legal practice management systems (such as Clio, MyCase, NetDocuments, iManage, or PracticePanther). Legal teams can connect SpaceNexus to legal workflows through the REST API, GraphQL API, or webhooks for custom integrations, or export documents and audit logs to PDF/Excel for use in external legal document management systems." },
+    },
+    {
+      "@type": "Question",
+      name: "Does SpaceNexus have an API for custom integrations?",
+      acceptedAnswer: { "@type": "Answer", text: "Yes. SpaceNexus provides a RESTful API and GraphQL API for deal room provisioning, user management, document upload, and audit log access. Webhooks are available for deal-room events. API access is available on the Enterprise plan. Custom integrations can be developed through the SpaceNexus API for enterprise customers with unique requirements." },
     },
     {
       "@type": "Question",
       name: "How does SSO integration work with SpaceNexus?",
-      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus supports enterprise SSO through identity providers including Okta and Azure AD. Users can log in with their existing enterprise credentials, reducing friction while maintaining strong access controls. SSO is configured from the integrations management interface without requiring IT support." },
+      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus supports enterprise SSO through identity providers including Okta, Azure AD, Google Workspace, and OneLogin. Users can log in with their existing enterprise credentials, reducing friction while maintaining strong access controls. SSO uses SAML 2.0 and OIDC and is configured from the integrations management interface." },
     },
     {
       "@type": "Question",
@@ -117,6 +136,11 @@ const faqSchema = {
       "@type": "Question",
       name: "How does CRM integration help deal teams?",
       acceptedAnswer: { "@type": "Answer", text: "SpaceNexus integrates with Salesforce to keep your deal pipeline in sync between your VDR and CRM. Counterparty data, deal stages, and transaction details flow between systems without duplicate data entry, ensuring your team always works from the latest information." },
+    },
+    {
+      "@type": "Question",
+      name: "What export options does SpaceNexus provide?",
+      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus supports PDF and Excel exports for document access logs, user activity reports, compliance reports, Q&A logs, and full data room archives. Exports enable legal, compliance, and deal teams to use SpaceNexus data in external systems and workflows." },
     },
   ],
 };
@@ -264,6 +288,174 @@ export default function IntegrationsPage() {
         </div>
       </section>
 
+      {/* M&A Due Diligence Integration Capabilities */}
+      <section className="py-16 lg:py-20 bg-[#f8f9fa]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              Integration Capabilities for M&amp;A Due Diligence
+            </h2>
+<p className="text-gray-600 max-w-2xl mx-auto">
+  SpaceNexus supports M&amp;A due diligence workflows through verified integrations
+  across CRM, e-signature, cloud storage, and identity systems. Custom integrations
+  are available through the REST API, GraphQL API, and webhooks. For M&amp;A deal
+  workflows, see our <Link href="/solutions/mergers-and-acquisitions-vdr" className="text-[#2563eb] hover:underline">M&amp;A virtual data room guide</Link>,
+  <Link href="/features/data-room" className="text-[#2563eb] hover:underline">VDR data room features</Link>,
+  <Link href="/features/security-compliance" className="text-[#2563eb] hover:underline">document security</Link>, and
+  <Link href="/solutions/ma-document-sharing" className="text-[#2563eb] hover:underline">M&amp;A document sharing</Link> pages.
+</p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {/* CRM */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">CRM Integration</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Integrate with <strong>Salesforce</strong> to manage deal information and
+                counterparty data. Keep your deal pipeline in sync between Space Nexus and your
+                CRM without duplicate data entry.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-1">
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Native Salesforce integration
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Deal pipeline sync
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Counterparty data sync
+                </li>
+              </ul>
+            </div>
+
+            {/* E-Signature */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">E-Signature Integration</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Enable secure document signing directly from the data room. Send, track, and
+                collect signatures without leaving the Space Nexus platform.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-1">
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Adobe Sign integration
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  DocuSign integration
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Signature tracking in-room
+                </li>
+              </ul>
+            </div>
+
+            {/* Legal */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">Legal Software &amp; Practice Management</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                SpaceNexus does not publish native integrations with specific legal practice
+                management systems. Legal teams connect through API-based or export-based workflows.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-1">
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center shrink-0 mt-0.5">↪</span>
+                  Custom integrations via REST/GraphQL API
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center shrink-0 mt-0.5">↪</span>
+                  Webhooks for deal-room events
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center shrink-0 mt-0.5">↪</span>
+                  PDF and Excel export for external legal systems
+                </li>
+              </ul>
+            </div>
+
+            {/* API */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">API &amp; Custom Integrations</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Build custom connections to your existing technology stack using SpaceNexus
+                APIs. API access is available on the Enterprise plan.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-1">
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  RESTful API
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  GraphQL API
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Webhooks for deal-room events
+                </li>
+              </ul>
+            </div>
+
+            {/* Cloud Storage */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">Cloud Storage Sync</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Sync documents directly with cloud storage platforms. Keep your data room
+                content aligned with existing storage workflows without manual file transfers.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-1">
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Google Drive sync
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Box sync
+                </li>
+              </ul>
+            </div>
+
+            {/* SSO */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">Identity &amp; SSO</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Enable secure authentication with existing enterprise credentials through SAML
+                2.0 and OIDC.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-1">
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Okta SSO
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Azure AD SSO
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                  Google Workspace &amp; OneLogin
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="mt-10 bg-white rounded-2xl border border-gray-200 p-8">
+            <p className="text-sm text-gray-600 leading-relaxed">
+              <strong className="text-gray-900">Native vs. custom integrations:</strong> The
+              integrations marked with a checkmark (✓) are native, pre-built integrations
+              published by SpaceNexus. The legal/practice management row describes
+              API-based and export-based workflows that legal teams can use to connect
+              SpaceNexus to external legal systems — these are not pre-built native integrations
+              with specific legal software vendors. API access requires an Enterprise plan.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Available Integrations Screenshot */}
       <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -367,6 +559,50 @@ export default function IntegrationsPage() {
                 </svg>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-16 lg:py-20 bg-white border-t border-gray-100">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl font-bold text-gray-900 mb-10 text-center">
+            Frequently asked questions about SpaceNexus integrations
+          </h2>
+          <div className="space-y-5">
+            {
+              [
+                {
+                  question: "Which M&A due diligence tools integrate with legal, CRM, and e-signature software?",
+                  answer: "SpaceNexus supports M&A due diligence integrations across three categories. CRM: Salesforce integration keeps deal pipeline and counterparty data in sync between your VDR and CRM. E-signature: Adobe Sign and DocuSign integrations enable secure document signing directly from the data room. Legal/practice management: SpaceNexus does not publish native integrations with specific legal practice management systems; legal teams can connect via the REST API, GraphQL API, or webhooks, or export documents to PDF/Excel for use in external legal workflows.",
+                },
+                {
+                  question: "Does SpaceNexus have native legal software integrations?",
+                  answer: "SpaceNexus does not publish native integrations with specific legal practice management systems (such as Clio, MyCase, NetDocuments, iManage, or PracticePanther). Legal teams can connect SpaceNexus to legal workflows through the REST API, GraphQL API, or webhooks for custom integrations, or export documents and audit logs to PDF/Excel for use in external legal document management systems.",
+                },
+                {
+                  question: "Does SpaceNexus have an API for custom integrations?",
+                  answer: "Yes. SpaceNexus provides a RESTful API and GraphQL API for deal room provisioning, user management, document upload, and audit log access. Webhooks are available for deal-room events. API access is available on the Enterprise plan. Custom integrations can be developed through the SpaceNexus API for enterprise customers with unique requirements.",
+                },
+                {
+                  question: "What e-signature tools integrate with SpaceNexus?",
+                  answer: "SpaceNexus integrates with Adobe Sign and DocuSign for e-signature. You can send, track, and collect signatures directly from the data room without leaving the Space Nexus platform.",
+                },
+                {
+                  question: "What CRM tools integrate with SpaceNexus?",
+                  answer: "SpaceNexus integrates with Salesforce for CRM. Counterparty data, deal stages, and transaction details flow between systems without duplicate data entry, ensuring your team always works from the latest information.",
+                },
+                {
+                  question: "Does SpaceNexus support SSO?",
+                  answer: "Yes. SpaceNexus supports enterprise SSO through identity providers including Okta, Azure AD, Google Workspace, and OneLogin using SAML 2.0 and OIDC. SSO is configured from the integrations management interface.",
+                },
+              ].map((faq) => (
+                <div key={faq.question} className="bg-[#f8f9fa] rounded-2xl border border-gray-100 p-6">
+                  <h3 className="text-base font-bold text-gray-900 mb-3">{faq.question}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{faq.answer}</p>
+                </div>
+              ))
+            }
           </div>
         </div>
       </section>

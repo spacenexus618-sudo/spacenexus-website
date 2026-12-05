@@ -127,18 +127,15 @@ const breadcrumbSchema = {
 export default function MAVDRPage() {
     return (
         <>
-            <Script
-                id="ma-vdr-service-schema"
+            <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
             />
-            <Script
-                id="ma-vdr-breadcrumb-schema"
+            <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
             />
-            <Script
-                id="ma-vdr-faq-schema"
+            <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
             />
@@ -209,10 +206,54 @@ export default function MAVDRPage() {
                             </div>
                         ))}
                     </div>
-                </div>
-            </section>
+                    </div>
+                </section>
 
-            {/* Dashboard screenshot */}
+                {/* SpaceNexus capabilities by M&amp;A diligence stage */}
+                <section className="py-16 bg-white">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <h2 className="text-3xl font-bold text-gray-900 mb-4">How SpaceNexus supports each M&amp;A diligence stage</h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto">
+                                Verified product capabilities mapped to the diligence stages buyers and sellers manage in a data room.
+                            </p>
+                        </div>
+                        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                            {[
+                                {
+                                    stage: "Deal preparation",
+                                    caps: ["Organize documents by workstream", "Bulk upload with AI auto-categorization", "Set NDA click-through enforcement"],
+                                },
+                                {
+                                    stage: "Bidder access planning",
+                                    caps: ["Granular folder, document, and page permissions", "Dynamic watermarking on downloads", "Ethical walls between bidder groups"],
+                                },
+                                {
+                                    stage: "Due diligence &amp; Q&amp;A",
+                                    caps: ["Structured Q&amp;A with routing and audit trail", "OCR full-text search across 100+ file types", "Real-time buyer engagement analytics"],
+                                },
+                                {
+                                    stage: "Activity review &amp; closing",
+                                    caps: ["Tamper-evident audit trail of all access events", "Export Q&amp;A and activity records", "SOC 2 Type II certified environment"],
+                                },
+                            ].map((item) => (
+                                <div key={item.stage} className="bg-[#f8f9fa] rounded-2xl border border-gray-100 p-6">
+                                    <h3 className="text-base font-bold text-gray-900 mb-3">{item.stage}</h3>
+                                    <ul className="space-y-2 text-sm text-gray-600">
+                                        {item.caps.map((cap) => (
+                                            <li key={cap} className="flex items-start gap-2">
+                                                <span className="w-4 h-4 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5 text-[10px]">✓</span>
+                                                {cap}
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+                {/* Dashboard screenshot */}
             <section className="py-16 bg-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid lg:grid-cols-2 gap-12 items-center">

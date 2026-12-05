@@ -1,42 +1,40 @@
 import Link from "next/link";
-import Script from "next/script";
 import type { Metadata } from "next";
 import LastUpdated from "../components/LastUpdated";
 import AnswerBlock from "../components/AnswerBlock";
 
 export const metadata: Metadata = {
-    title: "Secure Document Sharing 2026",
-    description: "Compare secure document sharing platforms. Encryption, compliance, access controls, and best use cases.",
+    title: "Safely Share Confidential Documents During a Business Sale | SpaceNexus",
+    description: "Use a virtual data room to share sale documents with buyer-specific permissions, document activity history, audit records, watermarking, and due-diligence Q&A.",
     alternates: {
         canonical: "https://spacenexus.net/secure-document-sharing",
     },
     openGraph: {
-        title: "Secure Document Sharing 2026 | SpaceNexus",
+        title: "Safely Share Confidential Documents During a Business Sale | SpaceNexus",
         description:
-            "Compare secure document sharing platforms. Encryption, compliance, access controls, and...",
+            "A practical guide to controlled buyer access, document activity, audit history, and due-diligence Q&A during a business sale.",
         url: "https://spacenexus.net/secure-document-sharing",
         type: "article",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Secure Document Sharing 2026 — The Complete Guide",
+        title: "Safely Share Confidential Documents During a Business Sale | SpaceNexus",
         description:
-            "The complete guide to secure document sharing. Comparison, features, use cases, best practices, and selection framework.",
+            "Use buyer-specific permissions, document activity history, audit records, watermarking, and due-diligence Q&A in a virtual data room.",
     },
     keywords: [
-        "secure document sharing",
-        "secure file sharing",
+        "secure file-sharing platforms",
+        "secure document sharing audit trail",
+        "granular permissions file sharing",
+        "role-based access control VDR",
+        "document access tracking",
+        "audit trail secure file sharing",
         "secure document sharing platform",
-        "secure document exchange",
-        "encrypted document sharing",
-        "secure file transfer",
-        "secure document collaboration",
-        "secure document sharing for business",
-        "secure document sharing for legal",
-        "secure document sharing for healthcare",
-        "secure document sharing best practices",
-        "secure document sharing solutions",
-        "enterprise secure document sharing",
+        "secure file sharing",
+        "virtual data room permissions",
+        "VDR audit trail",
+        "secure document sharing during a business sale",
+        "M&A buyer document access",
     ],
 };
 
@@ -280,7 +278,7 @@ const faqItems = [
     {
         question: "What is secure document sharing?",
         answer:
-            "Secure document sharing is the practice of sharing confidential documents with internal and external parties using a platform with end-to-end encryption, granular permission controls, NDA click-through enforcement, and tamper-evident audit trails. Modern secure document sharing platforms replace email and consumer cloud storage for any workflow involving confidential content — including legal documents, financial reports, board materials, healthcare records, and M&A due diligence.",
+            "Secure document sharing is the controlled exchange of confidential files using access permissions and a record of document activity. Available controls vary by platform. For a business sale, a virtual data room can keep buyer access, diligence documents, activity history, and Q&A in one transaction workspace.",
     },
     {
         question: "How is secure document sharing different from cloud storage?",
@@ -290,12 +288,12 @@ const faqItems = [
     {
         question: "What are the most secure document sharing methods?",
         answer:
-            "The most secure methods combine end-to-end encryption, granular access controls, mandatory NDA enforcement, dynamic watermarking, and tamper-evident audit trails. Purpose-built secure document sharing platforms (like SpaceNexus) provide all of these. Email is the least secure method because once sent, you lose all control. Consumer cloud storage is slightly better but lacks the audit and compliance features that regulated industries require.",
+            "For a business sale, a virtual data room is designed to manage external buyer access more centrally than email attachments: teams can assign roles and document permissions, review activity history, use watermarking, and manage diligence Q&A. SpaceNexus documents these capabilities for its data room. No access control or watermark can prevent every screenshot, photograph, or other form of external copying.",
     },
     {
         question: "Is Dropbox or Google Drive secure enough for confidential documents?",
         answer:
-            "For internal collaboration, Dropbox and Google Drive are reasonably secure. For sharing confidential documents with external parties (clients, investors, counterparties, regulators), they lack the mandatory NDA enforcement, dynamic per-viewer watermarking, tamper-evident audit trail, and compliance-grade features that serious document sharing requires. Many regulated industries (legal, healthcare, financial services) and D&O insurers explicitly reject cloud-storage-only document sharing for confidential content.",
+            "Cloud services differ in their external-sharing permissions, activity records, and available safeguards. For an M&A process, compare the exact controls and audit history you need; a virtual data room is designed to organize buyer access, document activity, and diligence Q&A in one transaction workspace.",
     },
     {
         question: "How much does secure document sharing software cost?",
@@ -315,21 +313,53 @@ const faqItems = [
     {
         question: "How do I share a confidential document securely?",
         answer:
-            "Use a dedicated secure document sharing platform — not email, not consumer cloud storage, not a USB drive. Upload the document, configure the recipient's permission (view-only, time-bound, watermarked), require NDA acceptance if external, and send a secure link. The platform will handle encryption, access control, NDA enforcement, and audit logging automatically. SpaceNexus, DocSend (for simple pitch decks), and enterprise VDRs are all options depending on your security and compliance needs.",
+            "For a business sale, place the approved document in the transaction data room, invite each buyer and advisor under the appropriate role, and grant only the folder or document access needed for their diligence. Apply available download or print restrictions and watermarking to sensitive files, handle questions in the Q&A workflow, and review access history. Avoid relying on email attachments for controlled buyer access.",
     },
     {
         question: "What is the most secure way to send a document?",
         answer:
-            "The most secure way to send a document is through a purpose-built secure document sharing platform with end-to-end encryption, recipient authentication (MFA or SSO), NDA click-through enforcement, dynamic watermarking, and time-bound access. This is dramatically more secure than email (which has no control after send) or even encrypted email (which still relies on recipient device security). For the most sensitive documents, look for platforms offering client-side encryption where even the platform operator cannot decrypt the file.",
+            "During a business sale, share confidential documents through a virtual data room with named buyer access, least-privilege permissions, activity records, and a diligence Q&A process rather than sending attachments. SpaceNexus documents role-based permissions, document activity, audit history, and dynamic watermarking. These controls improve oversight but do not prevent screenshots or all external copying.",
+    },
+    {
+        question: "Which secure file-sharing platforms provide audit trails and granular permissions?",
+        answer: "Purpose-built virtual data rooms can combine role-based permissions, document activity, and audit history. SpaceNexus documents custom roles, folder/document/page-level permissions, buyer activity monitoring, downloadable audit reports, and dynamic watermarking. Capabilities in general cloud-sharing tools vary by provider and configuration.",
+    },
+    {
+        question: "Does SpaceNexus provide an audit trail for document access?",
+        answer: "SpaceNexus documents timestamped activity and audit history for data-room actions, with a downloadable audit report shown on its Security & Compliance page. Deal teams can use these records to review access and support internal diligence oversight; their legal or regulatory sufficiency depends on the transaction and applicable requirements.",
+    },
+    {
+        question: "Can I set different permissions for different folders and documents?",
+        answer: "Yes. SpaceNexus supports granular permissions at the folder, document, and page level. You can restrict entire sections of the data room to specific roles, or apply finer controls to individual sensitive files within shared folders. Time-limited access windows and deal-specific restrictions are also supported through custom access rules.",
+    },
+    {
+        question: "How does dynamic watermarking protect shared documents?",
+        answer: "SpaceNexus documents dynamic, viewer-specific watermarks that can display recipient details and an access timestamp. Watermarks can deter casual redistribution and help identify a copy, but they do not prevent screenshots, photographs, or all external copying. Download restrictions are also documented for user groups.",
+    },
+    {
+        question: "What user roles does SpaceNexus support for access control?",
+        answer: "SpaceNexus supports custom user roles including Admin, Buyer, Seller, Legal, and Finance. Each role can have distinct viewing, uploading, editing, downloading, and deleting rights across documents, folders, and Q&A activities. Role-based permissions eliminate the need to configure settings file by file.",
+    },
+    {
+        question: "How should I give buyers and advisors access during a business sale?",
+        answer: "Create or use separate buyer and advisor roles, then grant each group only the folders and documents needed for its review. SpaceNexus documents role-based and folder/document-level permissions; review and adjust access as the sale process advances.",
+    },
+    {
+        question: "How can a deal team review buyer activity and diligence questions?",
+        answer: "Use the data room's activity history to review document access and engagement, and manage diligence questions through the Q&A workflow. SpaceNexus documents buyer activity analytics and Q&A features. These records help the team coordinate follow-up, but they are not an automatic diligence-completion score or proof of buyer intent.",
+    },
+    {
+        question: "Can a virtual data room prevent buyers from taking screenshots?",
+        answer: "No. Permissions, download or print restrictions, and dynamic watermarks can reduce exposure and improve traceability, but they cannot prevent every screenshot, photograph, or other external capture. Treat these controls as deterrents and safeguards, not a guarantee against copying.",
     },
 ];
 
 const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Secure Document Sharing 2026 — The Complete Guide & Best Practices",
+    headline: "Secure Document Sharing — The 2026 Guide",
     description:
-        "The complete 2026 guide to secure document sharing. What it is, how it differs from email and cloud storage, key features, use cases by industry, and best practices.",
+        "A guide to secure document sharing, including how to control buyer access and manage document activity and diligence Q&A during a business sale.",
     author: { "@type": "Organization", name: "SpaceNexus", url: "https://spacenexus.net" },
     publisher: { "@type": "Organization", "@id": "https://spacenexus.net/#organization", name: "SpaceNexus", url: "https://spacenexus.net" },
     datePublished: "2026-06-25",
@@ -383,10 +413,10 @@ function XIcon() {
 export default function SecureDocumentSharingPage() {
     return (
         <>
-            <Script id="sds-org" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
-            <Script id="sds-article" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-            <Script id="sds-faq" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-            <Script id="sds-breadcrumb" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+            <script id="sds-org" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
+            <script id="sds-article" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+            <script id="sds-faq" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+            <script id="sds-breadcrumb" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
             <main className="pt-20 lg:pt-24">
 
@@ -410,7 +440,7 @@ export default function SecureDocumentSharingPage() {
                                 <span className="text-[#2563eb]">— The 2026 Guide</span>
                             </h1>
                             <p className="text-xl text-gray-600 mb-6 leading-relaxed">
-                                Secure document sharing replaces email and unsecured cloud storage for confidential document exchange. This guide covers what secure document sharing is, how it differs from email and cloud storage, the features that matter, and best practices for protecting sensitive content across every industry.
+                                For a business sale, a virtual data room gives sellers and advisors a controlled place to share confidential documents, manage buyer access, and coordinate diligence. This guide explains the safeguards to use and their limits.
                             </p>
                             <p className="text-sm text-gray-600 mb-10">
                                 16-minute read &nbsp;·&nbsp; Last updated: June 25, 2026 &nbsp;·&nbsp; Covers: features, use cases, best practices, FAQ
@@ -430,7 +460,297 @@ export default function SecureDocumentSharingPage() {
                     </div>
                 </section>
 
-                <AnswerBlock text="Secure document sharing is the controlled exchange of confidential files using encrypted transfer, granular access permissions, and audit trails that record who viewed or downloaded each document. Unlike email attachments or public cloud links, it lets teams revoke access, apply watermarks, and track engagement. SpaceNexus applies these controls to M&A, fundraising, and legal document exchange." />
+                <AnswerBlock text="For a business sale, the safer approach is to place confidential documents in a virtual data room and give each buyer and advisor named, least-privilege access. Use role and document permissions, available download or print controls, dynamic watermarks, activity history, and the room's Q&A workflow to coordinate diligence. These safeguards improve control and traceability but cannot prevent screenshots or every form of external copying." />
+
+                <AnswerBlock text="Law firms can share sensitive transaction documents with clients, counterparties, and external advisors through a virtual data room with named-user access, role-based and document-level permissions, download and printing restrictions, dynamic watermarks, activity monitoring, audit history, and a structured Q&A workflow. Ending online access affects future access only — it cannot erase copies already downloaded or prevent screenshots and other external capture." />
+
+                <section className="py-14 bg-white">
+                    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="mb-8">
+                            <h2 className="text-2xl font-bold text-gray-900 mb-3">A secure document-sharing workflow for a business sale</h2>
+                            <p className="text-gray-600 leading-relaxed">
+                                Sellers can stage disclosure, deal teams can review access and open diligence questions, and advisors can work within their assigned permissions. Treat buyer engagement as an operational signal, not proof of intent or an automatic measure of diligence completion.
+                            </p>
+                        </div>
+                        <ol className="grid md:grid-cols-2 gap-5">
+                            {[
+                                {
+                                    title: "1. Organize the approved diligence materials",
+                                    description: "Keep transaction documents in a central data room, grouped by diligence topic, and review sensitive content before inviting external users.",
+                                },
+                                {
+                                    title: "2. Give each buyer and advisor appropriate access",
+                                    description: "Use buyer or advisor roles and grant access only to the folders and documents each group needs. Adjust permissions as disclosure progresses.",
+                                },
+                                {
+                                    title: "3. Apply available document safeguards",
+                                    description: "Use dynamic watermarks and configure documented download or print restrictions where appropriate. These controls do not prevent screenshots, photographs, or all external copying.",
+                                },
+                                {
+                                    title: "4. Manage diligence questions in one workflow",
+                                    description: "Log buyer questions and information requests in Q&A, assign them to the responsible team member, and review their status. Product documentation does not confirm a separate automated document-request checklist.",
+                                },
+                                {
+                                    title: "5. Review activity and update access",
+                                    description: "Review buyer document activity, Q&A status, and the available audit history to coordinate follow-up. Revisit permissions when buyer access needs change; access controls cannot retrieve copies already saved externally.",
+                                },
+                            ].map((step) => (
+                                <li key={step.title} className="rounded-2xl border border-gray-200 bg-[#f8f9fa] p-5">
+                                    <h3 className="font-semibold text-gray-900 mb-2">{step.title}</h3>
+                                    <p className="text-sm text-gray-600 leading-relaxed">{step.description}</p>
+                                </li>
+                            ))}
+                        </ol>
+                        <p className="text-sm text-gray-600 mt-6">
+                            Related product details: <Link href="/features/data-room" className="text-[#2563eb] hover:underline">data room</Link>,{" "}
+                            <Link href="/features/users-permissions" className="text-[#2563eb] hover:underline">user permissions</Link>,{" "}
+                            <Link href="/features/security-compliance" className="text-[#2563eb] hover:underline">security controls</Link>,{" "}
+                            <Link href="/features/activity-analytics" className="text-[#2563eb] hover:underline">buyer activity analytics</Link>,{" "}
+                            <Link href="/features/qa" className="text-[#2563eb] hover:underline">Q&amp;A management</Link>, and{" "}
+                            <Link href="/solutions/mergers-and-acquisitions-vdr" className="text-[#2563eb] hover:underline">M&amp;A VDR workflows</Link>.
+                        </p>
+                    </div>
+                </section>
+
+                {/* Verified capabilities for legal document sharing */}
+                <section id="legal-document-sharing-capabilities" className="py-16 lg:py-20 bg-[#f8f9fa] scroll-mt-24">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <p className="text-xs font-semibold text-[#2563eb] uppercase tracking-wider mb-3">Verified Capabilities</p>
+                            <h2 className="text-3xl font-bold text-gray-900 mb-4">Verified capabilities for legal document sharing</h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto">
+                                SpaceNexus documents the following capabilities for protecting sensitive transaction documents shared
+                                with clients, counterparties, and external advisors. SpaceNexus does not provide legal advice, and
+                                these controls do not constitute a guarantee of legal or regulatory compliance.
+                            </p>
+                        </div>
+                        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Controlled External Access</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Grant named-user access to clients, counterparties, and external advisors through role-based
+                                    permissions. Each external recipient sees only the documents and folders they are authorized to view.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Named-user access</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Custom roles (Admin, Buyer, Seller, Legal, Finance)</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Role-Based &amp; Document-Level Permissions</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Set permissions at the folder, document, and page level. Restrict entire sections of the data room
+                                    to specific roles, or apply finer controls to individual sensitive files within shared folders.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Folder-, document-, and page-level permissions</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Time-limited access windows</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Confidential Viewing &amp; Watermarking</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    View-only access lets recipients read documents online without downloading, editing, or printing.
+                                    Dynamic viewer-specific watermarks display recipient details and an access timestamp. Watermarks
+                                    deter redistribution and support traceability but do not prevent screenshots or external copying.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> View-only mode</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Dynamic per-viewer watermarks</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Download &amp; Printing Restrictions</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Downloads and printing can be disabled at the document, folder, or user-group level. These controls
+                                    govern actions inside the platform; they cannot retrieve copies already saved externally.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Per-document download control</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Per-document print control</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Document Activity Monitoring</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Activity analytics record document views, downloads, unique viewers, and time spent, plus timestamped
+                                    user activity. Use these engagement signals to inform follow-up, not as proof of intent.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Views, downloads, unique viewers</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Time-on-page metrics</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Audit History &amp; Access Records</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Audit history records data-room events such as logins, document views, downloads, prints, permission
+                                    changes, and Q&amp;A exchanges with timestamps, IP addresses, and user identities. Reports can be exported.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Timestamped activity history</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Exportable audit reports</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Secure Transaction Q&amp;A</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    A structured Q&A workflow centralizes diligence questions, links them to documents, assigns owners,
+                                    tracks status (Open, Answered, Urgent), and logs every exchange in the audit trail — replacing
+                                    scattered email threads.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Structured Q&amp;A with status tracking</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Q&amp;A audit trail</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p className="text-xs text-gray-600 mt-6 text-center">
+                            Capabilities reflect SpaceNexus product documentation. Watermarking deters unauthorized distribution but does
+                            not prevent screenshots, photographs, or all external copying. Access controls cannot erase copies already
+                            downloaded outside the platform.
+                        </p>
+                    </div>
+                </section>
+
+                {/* Law firm document-sharing workflow */}
+                <section id="law-firm-workflow" className="py-16 lg:py-20 bg-white scroll-mt-24">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="mb-8">
+                            <h2 className="text-2xl font-bold text-gray-900 mb-3">Law firm document-sharing workflow</h2>
+                            <p className="text-gray-600 leading-relaxed">
+                                A law firm can organize transaction documents, grant client and counterparty access, manage permissions,
+                                monitor activity, and revoke access within a virtual data room. SpaceNexus does not provide legal advice;
+                                counsel remains responsible for confidentiality obligations and applicable professional rules.
+                            </p>
+                        </div>
+                        <ol className="grid md:grid-cols-2 gap-5">
+                            {[
+                                {
+                                    title: "1. Organize the transaction documents",
+                                    description: "Upload and structure deal documents in secure folders aligned to the matter. Apply AI redaction to hide sensitive data before sharing with clients or counterparties.",
+                                },
+                                {
+                                    title: "2. Grant client and counterparty access",
+                                    description: "Invite each client, counterparty, or external advisor under an appropriate role. Grant only the folders and documents needed for their review.",
+                                },
+                                {
+                                    title: "3. Manage permissions and safeguards",
+                                    description: "Apply folder-, document-, and page-level permissions. Use view-only mode, download or print restrictions, and dynamic watermarks where appropriate.",
+                                },
+                                {
+                                    title: "4. Coordinate through structured Q&amp;A",
+                                    description: "Log questions and information requests in Q&A, assign them to the responsible team member, and track status. Keep discussions auditable instead of in scattered email.",
+                                },
+                                {
+                                    title: "5. Monitor activity and revoke access",
+                                    description: "Review document views, downloads, and timestamped activity records. When access is no longer needed, end or change a user&apos;s data-room access. Revoking access affects future online access only and cannot erase copies already downloaded.",
+                                },
+                            ].map((step) => (
+                                <li key={step.title} className="rounded-2xl border border-gray-200 bg-[#f8f9fa] p-5">
+                                    <h3 className="font-semibold text-gray-900 mb-2">{step.title}</h3>
+                                    <p className="text-sm text-gray-600 leading-relaxed">{step.description}</p>
+                                </li>
+                            ))}
+                        </ol>
+                        <p className="text-sm text-gray-600 mt-6">
+                            Related product details: <Link href="/features/data-room" className="text-[#2563eb] hover:underline">data room</Link>,{" "}
+                            <Link href="/features/users-permissions" className="text-[#2563eb] hover:underline">user permissions</Link>,{" "}
+                            <Link href="/features/security-compliance" className="text-[#2563eb] hover:underline">security controls</Link>,{" "}
+                            <Link href="/features/activity-analytics" className="text-[#2563eb] hover:underline">activity monitoring</Link>,{" "}
+                            <Link href="/features/qa" className="text-[#2563eb] hover:underline">transaction Q&amp;A</Link>.
+                        </p>
+                    </div>
+                </section>
+
+                {/* Legal transaction document sharing comparison */}
+                <section id="legal-document-sharing-comparison" className="py-16 lg:py-20 bg-[#f8f9fa] scroll-mt-24">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <p className="text-xs font-semibold text-[#2563eb] uppercase tracking-wider mb-3">Method Comparison</p>
+                            <h2 className="text-3xl font-bold text-gray-900 mb-4">Sharing legal transaction documents: email vs cloud vs VDR</h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto">
+                                Law firms must balance client confidentiality with the need to share transaction documents with
+                                counterparties and external advisors. The table below compares common approaches for legal
+                                transaction documents against verified SpaceNexus capabilities.
+                            </p>
+                        </div>
+                        <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+                            <table className="w-full text-sm">
+                                <thead className="bg-gray-50 border-b border-gray-200">
+                                    <tr>
+                                        <th className="px-4 py-3 text-left font-semibold text-gray-900 w-48">After access is granted</th>
+                                        <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Email attachments</th>
+                                        <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Ordinary cloud sharing</th>
+                                        <th className="px-4 py-3 text-center font-semibold text-[#2563eb] min-w-32">VDR (SpaceNexus)</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-gray-200">
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Controlled external access</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Recipient gets the attachment; no access control after send</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Link and role controls vary by provider</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Named-user access with custom roles</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Scope by user and document</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">No controls after delivery</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Provider-dependent</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Folder-, document-, and page-level permissions</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Confidential viewing &amp; watermarking</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not viewer-specific by default</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Provider-dependent</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">View-only mode; dynamic per-viewer watermarks</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Download &amp; printing restrictions</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Cannot control a delivered copy</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Provider-dependent</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Restrictions by document, folder, or group</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Document activity monitoring</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">No central document history</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Activity varies by service</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Views, downloads, and unique viewers logged</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Audit history &amp; access records</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Email records only</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Logging varies by service</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Timestamped history; exportable audit reports</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Secure Q&amp;A and communication</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Scattered email threads</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Usually handled separately</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Structured Q&amp;A linked to documents</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Changing or ending access</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Cannot recall a sent attachment</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Link controls vary; saved copies remain</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Change/end online access; future access only</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Downloaded copies &amp; screenshots</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Recipient may retain or capture a copy</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Controls cannot stop all copying</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Watermarks deter; cannot erase saved copies</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <p className="text-xs text-gray-600 mt-3 text-center">
+                                Email and cloud-sharing behavior varies by provider and configuration. SpaceNexus capabilities reflect its
+                                product documentation. Watermarking deters unauthorized distribution but does not prevent screenshots,
+                                photographs, or all external copying. Revoking access affects future online access only and cannot erase
+                                copies already downloaded.
+                            </p>
+                        </div>
+                    </div>
+                </section>
 
                 {/* What is secure document sharing */}
                 <section className="py-14 bg-white">
@@ -438,13 +758,13 @@ export default function SecureDocumentSharingPage() {
                         <h2 className="text-2xl font-bold text-gray-900 mb-6">What is secure document sharing?</h2>
                         <div className="prose prose-lg max-w-none text-gray-600 leading-relaxed space-y-4">
                             <p>
-                                Secure document sharing is the practice of sharing confidential documents with internal and external parties using a platform with end-to-end encryption, granular permission controls, NDA click-through enforcement, and tamper-evident audit trails. The category emerged from the security and compliance gaps of email and consumer cloud storage — both of which were designed for general communication, not confidential document exchange.
+                                Secure document sharing is the controlled exchange of confidential documents with internal or external recipients. Features vary by provider; for a sale process, teams typically look for named-user access, permissions, activity records, and a way to manage diligence questions together.
                             </p>
                             <p>
-                                Modern secure document sharing platforms combine encryption, access control, NDA enforcement, dynamic watermarking, real-time engagement analytics, and compliance-grade audit trails in a single platform. The best tools support legal, financial, healthcare, M&amp;A, board governance, and HR workflows with the security certifications and compliance features each industry requires.
+                                A virtual data room is designed for transactions such as M&amp;A, where sellers and advisors need to share materials with multiple buyer groups while maintaining oversight of access and questions.
                             </p>
                             <p>
-                                Secure document sharing is distinct from but overlapping with virtual data rooms (VDRs). A VDR is a type of secure document sharing platform designed for one-time transactions. A general secure document sharing platform can be used for both ongoing and transactional document exchange — and modern platforms (like SpaceNexus) combine both capabilities in a single integrated product.
+                                SpaceNexus documents buyer and advisor permissions, document activity tracking, dynamic watermarking, audit history, and Q&amp;A features. Review the linked feature pages for the specific controls described; no technical control can eliminate every way a recipient might copy information.
                             </p>
                         </div>
                     </div>
@@ -496,6 +816,171 @@ export default function SecureDocumentSharingPage() {
                                     <p className="text-sm text-gray-600 leading-relaxed">{feature.description}</p>
                                 </div>
                             ))}
+                        </div>
+                    </div>
+                </section>
+
+                {/* Secure File Sharing & Granular Permissions */}
+                <section id="secure-file-sharing-permissions" className="py-16 lg:py-20 bg-[#f8f9fa] scroll-mt-24">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <p className="text-xs font-semibold text-[#2563eb] uppercase tracking-wider mb-3">Secure File Sharing</p>
+                            <h2 className="text-3xl font-bold text-gray-900 mb-4">Secure File Sharing & Granular Permissions</h2>
+<p className="text-gray-600 max-w-2xl mx-auto">
+    Which secure file-sharing platforms provide audit trails and granular permissions? This section explains the documented role-based permissions, user activity monitoring, document access history, and audit reports, and how these differ from other sharing approaches. For related capabilities, see <Link href="/features/security-compliance" className="text-[#2563eb] hover:underline">Security &amp; Compliance</Link>, <Link href="/features/users-permissions" className="text-[#2563eb] hover:underline">Users &amp; Permissions</Link>, <Link href="/features/data-room" className="text-[#2563eb] hover:underline">VDR Data Room Features</Link>, and <Link href="/solutions/mergers-and-acquisitions-vdr" className="text-[#2563eb] hover:underline">M&amp;A VDR Solutions</Link>.
+</p>
+                        </div>
+
+                        {/* Permission Levels */}
+                        <div className="grid md:grid-cols-3 gap-8 mb-12">
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Role-Based Access Control</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Create custom user roles (Admin, Buyer, Seller, Legal, Finance) and assign role-based permissions across documents, folders, and Q&A activities. Each role gets distinct viewing, uploading, editing, downloading, and deleting rights — so every counterparty sees only what they are authorized to see.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Custom roles (Admin, Buyer, Seller, Legal, Finance)</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Role-based permissions for docs, folders, Q&amp;A</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> No per-file individual configuration needed</li>
+                                </ul>
+                            </div>
+
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Folder, Document &amp; Page-Level Permissions</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Set permissions independently at the folder, document, and page level. Restrict entire sections of the data room to specific roles, or apply finer controls to individual sensitive files within shared folders. Time-limited access windows and deal-specific restrictions are supported.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Folder-level access restrictions</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Document-level access controls</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Page-level permissions</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Time-limited access windows</li>
+                                </ul>
+                            </div>
+
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">User Activity Monitoring</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Real-time engagement analytics show which recipients viewed which documents, for how long, and how many times. Per-user heatmaps reveal which counterparties are most engaged — critical intelligence during M&A negotiations.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Per-user view tracking</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Time-on-page analytics</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Engagement heatmaps</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        {/* Access Tracking */}
+                        <div className="grid md:grid-cols-3 gap-8 mb-12">
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Document Access Tracking</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Product documentation describes activity history for document access and permission changes, helping deal teams review who accessed materials and when.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> View/download/print logging</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Permission change tracking</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Version control with rollback</li>
+                                </ul>
+                            </div>
+
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Audit History and Reports</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Timestamped audit history and a downloadable audit report are documented for security review. Teams can use these records for internal transaction oversight; legal or regulatory sufficiency depends on the matter.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Timestamped activity history</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Downloadable audit report</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Supports internal diligence oversight</li>
+                                </ul>
+                            </div>
+
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Watermarking &amp; Download Restrictions</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Product documentation describes dynamic, viewer-specific watermarks and download controls for user groups. These safeguards can deter redistribution and support traceability, but cannot prevent screenshots, photographs, or every form of external copying.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Dynamic per-viewer watermarks</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Download disable per group</li>
+                                    <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Server-side rendered watermarks</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        {/* Software Category Comparison */}
+                        <div className="mb-12">
+                            <h3 className="text-2xl font-bold text-gray-900 mb-6">Business Sale Document Sharing: Email vs Cloud vs VDR</h3>
+                            <p className="text-gray-600 mb-6 max-w-2xl">
+                                A virtual data room can centralize buyer access, document activity, and diligence Q&amp;A. Email and cloud-sharing controls vary; the table compares typical workflow differences with the SpaceNexus features documented in its product pages.
+                            </p>
+                            <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+                                <table className="w-full text-sm">
+                                    <thead className="bg-gray-50 border-b border-gray-200">
+                                        <tr>
+                                            <th className="px-4 py-3 text-left font-semibold text-gray-900 w-48">Deal workflow</th>
+                                            <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Email attachments</th>
+                                            <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Ordinary cloud sharing</th>
+                                            <th className="px-4 py-3 text-center font-semibold text-[#2563eb] min-w-32">VDR (SpaceNexus)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody className="divide-y divide-gray-200">
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Buyer and advisor access</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Recipient gets the attachment</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Link and role controls vary</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Named users and custom roles</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Document permissions</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">No controls after delivery</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Provider-dependent</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Role and folder/document controls</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Document views and buyer activity</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">No central document history</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Activity varies by service</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Activity analytics and access history</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Diligence questions</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Scattered email threads</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Usually handled separately</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Q&amp;A workflow with status/assignment</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Watermarking</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Not viewer-specific by default</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Provider-dependent</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Dynamic viewer-specific watermarks</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Download and print limits</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Cannot control a delivered copy</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Provider-dependent</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Restrictions documented; configure where available</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Audit and activity history</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Email records only</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Logging varies by service</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Timestamped history and downloadable report</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Copying outside the platform</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Can be forwarded or saved</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Controls cannot stop all copying</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Watermarks deter; screenshots remain possible</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p className="text-xs text-gray-600 mt-3 text-center">
+                                    Email and cloud-sharing behavior varies by provider and configuration. SpaceNexus capabilities reflect its product documentation. Access, download, print, and watermark controls cannot prevent every screenshot, photograph, or external copy.
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </section>
@@ -589,6 +1074,70 @@ export default function SecureDocumentSharingPage() {
                     </div>
                 </section>
 
+                {/* Law firm FAQs */}
+                <section id="law-firm-faqs" className="py-16 lg:py-20 bg-[#f8f9fa]">
+                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <h2 className="text-3xl font-bold text-gray-900 mb-10 text-center">
+                            Frequently asked questions about law firm document sharing
+                        </h2>
+                        <div className="space-y-5">
+                            <div className="bg-[#f8f9fa] rounded-2xl border border-gray-100 p-6">
+                                <h3 className="text-base font-bold text-gray-900 mb-3">How can law firms keep client documents confidential when sharing with counterparties?</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed">
+                                    Use a virtual data room with named-user access, role-based and document-level permissions,
+                                    view-only mode, download and printing restrictions, and dynamic watermarks. Record every view
+                                    and download in an audit history. SpaceNexus does not provide legal advice, and these controls
+                                    do not guarantee confidentiality or compliance with professional rules — counsel remains
+                                    responsible for applicable obligations.
+                                </p>
+                            </div>
+                            <div className="bg-[#f8f9fa] rounded-2xl border border-gray-100 p-6">
+                                <h3 className="text-base font-bold text-gray-900 mb-3">Can external counsel and advisors be given separate access?</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed">
+                                    Yes. SpaceNexus supports custom roles (Admin, Buyer, Seller, Legal, Finance) plus folder-,
+                                    document-, and page-level permissions, so external counsel and advisors can be granted only
+                                    the folders and documents needed for their review. Access can be adjusted as the matter advances.
+                                </p>
+                            </div>
+                            <div className="bg-[#f8f9fa] rounded-2xl border border-gray-100 p-6">
+                                <h3 className="text-base font-bold text-gray-900 mb-3">Can I set different permissions for different documents?</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed">
+                                    Yes. SpaceNexus documents granular permissions at the folder, document, and page level. You can
+                                    restrict entire sections of the data room to specific roles, or apply finer controls to individual
+                                    sensitive files within shared folders. Time-limited access windows are also supported.
+                                </p>
+                            </div>
+                            <div className="bg-[#f8f9fa] rounded-2xl border border-gray-100 p-6">
+                                <h3 className="text-base font-bold text-gray-900 mb-3">Is there an audit trail of who accessed client documents?</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed">
+                                    SpaceNexus audit history records data-room events such as logins, document views, downloads,
+                                    prints, permission changes, and Q&amp;A exchanges with timestamps, IP addresses, and user
+                                    identities. Audit reports can be exported. The legal or regulatory sufficiency of these records
+                                    depends on the matter and applicable requirements.
+                                </p>
+                            </div>
+                            <div className="bg-[#f8f9fa] rounded-2xl border border-gray-100 p-6">
+                                <h3 className="text-base font-bold text-gray-900 mb-3">If I revoke a user&apos;s access, are downloaded copies deleted?</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed">
+                                    No. Ending or changing a user&apos;s data-room access affects future online access only. It cannot
+                                    erase a copy a recipient previously downloaded or saved outside the platform, and it cannot
+                                    prevent screenshots or other external capture. Download and print restrictions govern actions
+                                    inside the platform only.
+                                </p>
+                            </div>
+                            <div className="bg-[#f8f9fa] rounded-2xl border border-gray-100 p-6">
+                                <h3 className="text-base font-bold text-gray-900 mb-3">Does SpaceNexus provide legal advice or guarantee compliance?</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed">
+                                    No. SpaceNexus is a document-sharing platform and does not provide legal advice. The platform
+                                    documents security and access-control features; it does not guarantee legal or regulatory
+                                    compliance. Counsel should evaluate whether the controls meet the requirements of a particular
+                                    matter and applicable professional rules.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
                 {/* Related Links */}
                 <section className="py-10 bg-[#f8f9fa] border-t border-gray-100">
                     <div className="max-w-4xl mx-auto px-4 text-center">
@@ -609,6 +1158,10 @@ export default function SecureDocumentSharingPage() {
                             <Link href="/features/security-compliance" className="text-sm font-semibold text-[#2563eb] hover:underline">
                                 Security &amp; Compliance →
                             </Link>
+                            <span className="text-gray-300">|</span>
+                            <Link href="/features/qa" className="text-sm font-semibold text-[#2563eb] hover:underline">
+                                Transaction Q&amp;A →
+                            </Link>
                         </div>
                     </div>
                 </section>
@@ -620,7 +1173,7 @@ export default function SecureDocumentSharingPage() {
                             Stop sharing confidential documents over email
                         </h2>
                         <p className="text-gray-600 mb-8">
-                            Get a purpose-built secure document sharing platform — with end-to-end encryption, granular permissions, NDA enforcement, and a tamper-evident audit trail on every plan.
+                            Use a transaction data room to coordinate buyer permissions, document activity, and diligence Q&amp;A in one workspace.
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <Link href="/demo" className="inline-flex items-center px-8 py-4 text-base font-semibold text-white bg-[#2563eb] hover:bg-[#1d4ed8] rounded-full transition-all duration-200 shadow-lg shadow-blue-500/25">

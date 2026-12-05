@@ -137,6 +137,62 @@ const pricingFaqs = [
     question: "How does SpaceNexus pricing compare to Datasite or Intralinks?",
     answer: "SpaceNexus offers transparent, predictable pricing — typically 40–60% less than legacy providers like Datasite and Intralinks. Unlike per-page or per-user pricing models, SpaceNexus plans include unlimited pages and flexible user seats.",
   },
+  {
+    question: "What factors should I compare when evaluating VDR pricing for a mid-market transaction?",
+    answer: "Compare seven factors: (1) data storage and page-volume pricing; (2) number of users and external participants; (3) project or transaction duration and billing frequency; (4) Q&A and analytics features; (5) security and permissions; (6) implementation and support fees; and (7) contract terms, minimum commitments, and overage charges. SpaceNexus publishes plan details for Starter, Professional, and Enterprise tiers; competitor specifics should be confirmed directly with each vendor.",
+  },
+  {
+    question: "Are there hidden fees in VDR pricing?",
+    answer: "Hidden fees can include per-page charges, per-user overages, storage overages, setup and onboarding fees, mandatory CSM calls, priority support premiums, and exit penalties. SpaceNexus advertises no per-page fees and no per-user surprises, but buyers should confirm the full cost breakdown with any provider before signing.",
+  },
+  {
+    question: "How does storage pricing affect mid-market VDR costs?",
+    answer: "Storage pricing varies by provider. Some include a set amount of GB in the base price with overage charges beyond that; others charge per GB or per page uploaded. Mid-market deals often involve large document volumes, so confirm whether overage rates apply and whether unused storage rolls over. SpaceNexus Starter includes up to 10 GB; Professional includes up to 100 GB; Enterprise includes unlimited storage.",
+  },
+  {
+    question: "Should I choose per-deal, monthly, or annual VDR pricing?",
+    answer: "It depends on your transaction volume and timeline. Per-deal pricing suits single transactions; monthly billing fits teams running multiple deals; annual contracts may offer discounts but often carry exit penalties. SpaceNexus Starter is billed per deal, Professional is billed monthly (annually), and Enterprise offers custom volume pricing.",
+  },
+  {
+    question: "Do external buyer users count toward VDR seat limits?",
+    answer: "This varies by provider. Some count every external participant as a paid seat; others include unlimited guest or buyer access. Confirm whether buyers, advisors, and counterparties incur additional user fees. SpaceNexus Professional and Enterprise plans include unlimited users.",
+  },
+  {
+    question: "What should I ask about VDR contract terms before signing?",
+    answer: "Ask about minimum commitment, contract length, early termination penalties, overage charges for storage/users/pages, auto-renewal terms, and whether pricing scales if deal volume changes. Get all terms in writing before signing.",
+  },
+  {
+    question: "Is SpaceNexus the cheapest VDR for mid-market M&A?",
+    answer: "SpaceNexus does not claim to be the cheapest provider for every mid-market transaction. SpaceNexus advertises transparent published pricing with no per-page fees and no per-user surprises. Buyers should compare total cost of ownership across multiple providers based on their specific deal requirements. Competitor pricing should be confirmed directly with each vendor.",
+  },
+  {
+    question: "Does SpaceNexus offer a free trial?",
+    answer: "Yes — SpaceNexus offers a full-featured 14-day free trial with no credit card required. You get access to all features including data room setup, Q&A management, analytics, and user permissions.",
+  },
+  {
+    question: "Are there limitations on the SpaceNexus free trial?",
+    answer: "The SpaceNexus free trial includes full feature access for 14 days with no credit card required. Trial conditions and limitations — such as storage caps during the trial, conversion requirements, or what happens to your data room after the trial ends — should be confirmed directly with SpaceNexus before signing up.",
+  },
+  {
+    question: "How fast can SpaceNexus be set up for a new deal?",
+    answer: "SpaceNexus setup takes under 24 hours with optional CSM onboarding. Upload documents via bulk drag-and-drop, configure permission groups, set NDAs, invite buyers or sellers, and launch the data room within hours. This rapid setup is critical in competitive M&A processes where delays can cost deals.",
+  },
+  {
+    question: "Does SpaceNexus require mandatory onboarding calls?",
+    answer: "No — SpaceNexus onboarding calls are optional. Self-serve setup is available, and CSM onboarding can be requested if needed. This differs from some legacy providers that require dedicated customer success manager involvement for initial setup.",
+  },
+  {
+    question: "What support is available during SpaceNexus implementation?",
+    answer: "Support during implementation varies by plan: Starter includes email support, Professional includes priority email and chat support, and Enterprise includes 24/7 phone support. CSM onboarding is optional across all plans.",
+  },
+  {
+    question: "Do other VDR providers offer free trials?",
+    answer: "SpaceNexus does not publish verified trial terms for competitors like Datasite, Intralinks, Firmex, iDeals, or Ansarada. Buyers should contact each provider directly to ask about free trial availability, duration, credit card requirements, and feature access during the trial.",
+  },
+  {
+    question: "How do VDR implementation timelines compare across providers?",
+    answer: "SpaceNexus publishes a setup timeline of under 24 hours with optional CSM onboarding. Implementation timelines for Datasite, Intralinks, Firmex, iDeals, and Ansarada are not published or verified by SpaceNexus and should be confirmed directly with each vendor.",
+  },
 ];
 
 const breadcrumbSchema = {
@@ -320,7 +376,10 @@ export default function PricingPage() {
             </section>
 
             {/* AI Answer Block */}
-            <AnswerBlock text="SpaceNexus VDR pricing includes three tiers: Starter for single deals, Professional for teams, and Enterprise for large organizations. All plans feature transparent pricing with no per-page fees, a free 14-day trial, and include AI document processing, audit trails, and Q&A modules." />
+            <AnswerBlock text="Mid-market buyers should compare VDR pricing by looking beyond the headline rate. Evaluate seven factors: data storage and page-volume pricing, number of users and external participants, project or transaction duration, Q&A and analytics features, security and permissions, implementation and support fees, and contract terms including minimum commitments and overage charges. SpaceNexus publishes three tiers — Starter (single deal, per deal billed once), Professional (teams running multiple deals, per month billed annually), and Enterprise (large teams, custom volume pricing) — all with no per-page fees and no per-user surprises. Specific dollar amounts are not published; contact SpaceNexus for a quote tailored to your deal size." />
+
+            {/* Trials & Implementation Answer Block */}
+            <AnswerBlock text="Buyers comparing VDR providers on free trials and fast implementation should evaluate trial duration, trial conditions and limitations, setup timeline, what onboarding includes, and support availability during implementation. SpaceNexus offers a full-featured 14-day free trial with no credit card required, access to all features including data room setup, Q&A management, analytics, and user permissions, and setup in under 24 hours with optional CSM onboarding. Competitor trial terms and implementation timelines are not published or verified by SpaceNexus and should be confirmed directly with each vendor." />
 
             {/* Pricing Cards */}
             <section className="py-16">
@@ -369,6 +428,190 @@ export default function PricingPage() {
                                 </Link>
                             </div>
                         ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* Trials & Implementation */}
+            <section className="py-16 bg-[#f8f9fa] border-t border-gray-100">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center mb-12">
+                        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+                            Free Trials & Fast VDR Implementation
+                        </h2>
+                        <p className="text-gray-600 max-w-2xl mx-auto">
+                            Buyers comparing VDR providers on free trials and fast implementation should evaluate
+                            trial duration, trial conditions and limitations, setup timeline, what onboarding
+                            includes, and support availability during implementation. SpaceNexus details are
+                            published below; competitor terms are not publicly verified by SpaceNexus and should
+                            be confirmed directly with each vendor. For related feature details, see our{" "}
+                            <Link href="/features/data-room" className="text-[#2563eb] hover:underline">VDR data room features</Link>
+                            and{" "}
+                            <Link href="/vdr-comparison" className="text-[#2563eb] hover:underline">VDR provider comparison</Link>
+                            pages.
+                        </p>
+                    </div>
+
+                    {/* SpaceNexus Trial Details */}
+                    <div className="mb-12">
+                        <h3 className="text-xl font-bold text-gray-900 mb-6">SpaceNexus Free Trial & Implementation — Verified Details</h3>
+                        <div className="grid md:grid-cols-2 gap-6">
+                            <div className="bg-white rounded-xl border border-gray-200 p-6">
+                                <h4 className="text-base font-semibold text-gray-900 mb-3">Free Trial</h4>
+                                <ul className="text-sm text-gray-600 space-y-2">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">14-day free trial</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">No credit card required</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">Full access to all features</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">Data room setup included</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">Q&amp;A management included</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">Activity analytics included</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">User permissions included</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div className="bg-white rounded-xl border border-gray-200 p-6">
+                                <h4 className="text-base font-semibold text-gray-900 mb-3">Implementation & Onboarding</h4>
+                                <ul className="text-sm text-gray-600 space-y-2">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">Setup in under 24 hours</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">CSM onboarding optional</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">Self-serve setup available</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">Email support included (Starter)</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">Priority email &amp; chat (Professional)</span>
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        <span className="font-medium">24/7 phone support (Enterprise)</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p className="text-xs text-gray-600 mt-6 text-center">
+                            SpaceNexus trial and implementation details reflect published plan information.
+                            Trial conditions and limitations (such as feature restrictions, storage caps during
+                            trial, or conversion requirements) should be confirmed directly with SpaceNexus
+                            before signing up.
+                        </p>
+                    </div>
+
+                    {/* Trial & Implementation Comparison */}
+                    <div className="mb-12">
+                        <h3 className="text-xl font-bold text-gray-900 mb-6">Free Trial & Implementation Comparison Across Providers</h3>
+                        <p className="text-gray-600 mb-6 max-w-2xl">
+                            SpaceNexus does not publish verified trial terms or implementation timelines for
+                            competitors. Where competitor information is not publicly disclosed, it is marked
+                            accordingly. Contact each provider directly for current trial and onboarding terms.
+                        </p>
+                        <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+                            <table className="w-full text-sm">
+                                <thead className="bg-gray-50 border-b border-gray-200">
+                                    <tr>
+                                        <th className="px-4 py-3 text-left font-semibold text-gray-900 w-48">Factor</th>
+                                        <th className="px-4 py-3 text-center font-semibold text-[#2563eb] min-w-32">SpaceNexus</th>
+                                        <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Datasite</th>
+                                        <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Intralinks</th>
+                                        <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Firmex</th>
+                                        <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">iDeals</th>
+                                        <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Ansarada</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-gray-200">
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Free trial available</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Yes — 14 days</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Credit card required for trial</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✗ No</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Setup timeline</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Under 24 hours</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Contact provider</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Onboarding calls required</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✗ Optional</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Support during implementation</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">Email / chat / phone by tier</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Full feature access during trial</td>
+                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Yes</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                        <td className="px-4 py-3 text-center text-gray-600">Not publicly disclosed</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <p className="text-xs text-gray-600 mt-3 text-center mx-auto max-w-4xl">
+                            Competitor trial terms, setup timelines, and onboarding details are not published
+                            or verified by SpaceNexus and are marked &quot;Contact provider&quot; or
+                            &quot;Not publicly disclosed.&quot; Confirm all details directly with each vendor
+                            before signing.
+                        </p>
                     </div>
                 </div>
             </section>
@@ -426,6 +669,421 @@ export default function PricingPage() {
                                 ))}
                             </tbody>
                         </table>
+                    </div>
+                </div>
+            </section>
+
+            {/* Pricing Factors */}
+            <section className="py-16 bg-[#f8f9fa] border-t border-gray-100">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center mb-12">
+                        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+                            How to Compare VDR Pricing for Mid-Market Transactions
+                        </h2>
+                        <p className="text-gray-600 max-w-2xl mx-auto">
+                            Comparing virtual data room pricing requires looking beyond the headline rate.
+                            Mid-market buyers should evaluate the total cost of ownership across seven
+                            key factors before committing to a provider. For related feature details, see
+                            our <Link href="/features/data-room" className="text-[#2563eb] hover:underline">VDR data room features</Link>
+                            and <Link href="/features/qa" className="text-[#2563eb] hover:underline">transaction Q&amp;A</Link> pages.
+                        </p>
+                    </div>
+                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        {[
+                            {
+                                title: "Data Storage & Page-Volume Pricing",
+                                description:
+                                    "Check whether storage is included in the base price or charged per GB. Some providers charge per page uploaded, which can dramatically increase costs for document-heavy diligence. Ask about overage rates and whether unused storage rolls over.",
+                                items: ["Per-GB pricing", "Per-page fees", "Storage overages"],
+                            },
+                            {
+                                title: "Users & External Participants",
+                                description:
+                                    "Determine if pricing is per user, per admin, or includes unlimited seats. External buyers, advisors, and counterparties often need access — confirm whether guest users count toward seat limits or incur extra charges.",
+                                items: ["Per-user fees", "Guest access", "Seat limits"],
+                            },
+                            {
+                                title: "Project or Transaction Duration",
+                                description:
+                                    "Mid-market deals vary in length. Confirm whether pricing is per deal, per month, or annual. Ask about short-term options, extensions if the deal runs long, and whether unused time is refundable or transferable.",
+                                items: ["Per-deal billing", "Monthly billing", "Annual contracts"],
+                            },
+                            {
+                                title: "Q&A and Analytics Features",
+                                description:
+                                    "Structured Q&A workflows, buyer engagement analytics, and activity tracking may be included or sold as add-ons. Confirm which features are in each tier and whether advanced analytics require a higher plan.",
+                                items: ["Q&A module", "Engagement analytics", "Activity tracking"],
+                            },
+                            {
+                                title: "Security & Permissions",
+                                description:
+                                    "Granular permissions, dynamic watermarking, NDA enforcement, and audit trails may be standard or premium. Verify that SOC 2 Type II and ISO 27001 alignment are included, not extra, for regulated transactions.",
+                                items: ["Granular permissions", "Watermarking", "SOC 2 Type II"],
+                            },
+                            {
+                                title: "Implementation & Support Fees",
+                                description:
+                                    "Setup, onboarding, training, and priority support may be free or billed separately. Confirm whether setup requires mandatory CSM calls, and whether 24/7 support is included or costs extra.",
+                                items: ["Setup fees", "Onboarding", "Support tiers"],
+                            },
+                            {
+                                title: "Contract Terms & Overage Charges",
+                                description:
+                                    "Review minimum commitments, contract length, exit penalties, and overage charges for storage, users, or pages. Month-to-month flexibility reduces risk for mid-market transactions with uncertain timelines.",
+                                items: ["Minimum commitments", "Exit penalties", "Overage charges"],
+                            },
+                        ].map((factor) => (
+                            <div
+                                key={factor.title}
+                                className="bg-white rounded-xl border border-gray-200 p-6"
+                            >
+                                <h3 className="text-base font-bold text-gray-900 mb-2">
+                                    {factor.title}
+                                </h3>
+                                <p className="text-xs text-gray-600 leading-relaxed mb-3">
+                                    {factor.description}
+                                </p>
+                                <div className="flex flex-wrap gap-1.5">
+                                    {factor.items.map((item) => (
+                                        <span
+                                            key={item}
+                                            className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-100"
+                                        >
+                                            {item}
+                                        </span>
+                                    ))}
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* Comparison Framework */}
+            <section className="py-16 bg-white border-t border-gray-100">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center mb-12">
+                        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+                            VDR Pricing Comparison Framework
+                        </h2>
+                        <p className="text-gray-600 max-w-2xl mx-auto">
+                            Use this framework to evaluate providers side by side. SpaceNexus does not
+                            publish verified pricing for competitors; where competitor pricing is not
+                            publicly disclosed, it is marked accordingly. Contact each provider directly
+                            for current pricing and terms. For a broader feature comparison, see our{" "}
+                            <Link href="/vdr-comparison" className="text-[#2563eb] hover:underline">VDR provider comparison</Link>
+                            and <Link href="/merger-acquisition-software" className="text-[#2563eb] hover:underline">M&amp;A software guide</Link>.
+                        </p>
+                    </div>
+                    <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+                        <table className="w-full text-sm">
+                            <thead className="bg-gray-50 border-b border-gray-200">
+                                <tr>
+                                    <th className="px-4 py-3 text-left font-semibold text-gray-900 w-48">
+                                        Pricing Factor
+                                    </th>
+                                    <th className="px-4 py-3 text-center font-semibold text-[#2563eb] min-w-32">
+                                        SpaceNexus
+                                    </th>
+                                    <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">
+                                        Datasite
+                                    </th>
+                                    <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">
+                                        Intralinks
+                                    </th>
+                                    <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">
+                                        Firmex
+                                    </th>
+                                    <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">
+                                        iDeals
+                                    </th>
+                                    <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">
+                                        Ansarada
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-gray-200">
+                                <tr>
+                                    <td className="px-4 py-3 font-medium text-gray-800">
+                                        Pricing model
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">
+                                        Monthly subscription
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Quote + per-page
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Quote + per-page
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Per-project / Monthly
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Per-project / Monthly
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Monthly subscription
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td className="px-4 py-3 font-medium text-gray-800">
+                                        Per-page fees
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">
+                                        ✗ None
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ✓ Yes
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ✓ Yes
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ✗ None
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ✗ None
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ✗ None
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td className="px-4 py-3 font-medium text-gray-800">
+                                        Contract length
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">
+                                        Monthly, no lock-in
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Annual, exit penalties
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Annual, exit penalties
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Flexible
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Flexible
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Annual
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td className="px-4 py-3 font-medium text-gray-800">
+                                        Price transparency
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">
+                                        ✓ Published & clear
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ✗ Opaque
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ✗ Opaque
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ◐ Partial
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ◐ Partial
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        ◐ Partial
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td className="px-4 py-3 font-medium text-gray-800">
+                                        Starting price
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">
+                                        Contact Us
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Contact provider
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Contact provider
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Contact provider
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Contact provider
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Contact provider
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td className="px-4 py-3 font-medium text-gray-800">
+                                        User seat pricing
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">
+                                        Unlimited (Pro/Enterprise)
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td className="px-4 py-3 font-medium text-gray-800">
+                                        Storage included
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">
+                                        10–100 GB by plan
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td className="px-4 py-3 font-medium text-gray-800">
+                                        Setup & onboarding
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">
+                                        Under 24 hours, optional CSM
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                    <td className="px-4 py-3 text-center text-gray-600">
+                                        Not publicly disclosed
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p className="text-xs text-gray-600 mt-3 text-center mx-auto max-w-4xl">
+                            SpaceNexus pricing reflects its published plan information. Competitor pricing,
+                            certifications, and terms are not published or verified by SpaceNexus and are
+                            marked &quot;Contact provider&quot; or &quot;Not publicly disclosed.&quot; Confirm all details
+                            directly with each vendor before signing.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            {/* Vendor Questions */}
+            <section className="py-16 bg-[#f8f9fa] border-t border-gray-100">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center mb-12">
+                        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+                            Questions to Ask VDR Vendors Before Signing
+                        </h2>
+                        <p className="text-gray-600 max-w-2xl mx-auto">
+                            These practical questions help mid-market buyers uncover the total cost of
+                            ownership and avoid surprises after contract signature. For diligence workflow
+                            guidance, see our <Link href="/data-room-due-diligence" className="text-[#2563eb] hover:underline">data room due diligence guide</Link>,
+                            <Link href="/merger-acquisition-software" className="text-[#2563eb] hover:underline">M&amp;A software guide</Link>,
+                            and <Link href="/vdr-comparison" className="text-[#2563eb] hover:underline">VDR provider comparison</Link> pages.
+                        </p>
+                    </div>
+                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        {[
+                            {
+                                q: "Is pricing per page, per GB, per user, or flat-rate?",
+                                a:
+                                    "Confirm whether you will be charged for every page uploaded, every GB of storage, or every user seat. Flat-rate models are easier to budget for mid-market deals with uncertain document volumes.",
+                            },
+                            {
+                                q: "Are there overage charges for storage or users?",
+                                a:
+                                    "Ask what happens if you exceed your plan's storage limit or user cap. Overage fees can significantly increase the final cost, especially in competitive deals with many bidders.",
+                            },
+                            {
+                                q: "What is the minimum contract term?",
+                                a:
+                                    "Mid-market transactions vary in length. Confirm whether you are locked into an annual contract or can go month-to-month, and whether early termination carries exit penalties.",
+                            },
+                            {
+                                q: "Are Q&A and analytics included or add-ons?",
+                                a:
+                                    "Structured Q&A workflows and buyer engagement analytics may be premium features. Confirm which tier includes them and whether there are additional fees.",
+                            },
+                            {
+                                q: "Is setup and onboarding free?",
+                                a:
+                                    "Some providers charge for implementation, training, or mandatory CSM onboarding calls. Ask whether setup is included and how long it takes to get the data room live.",
+                            },
+                            {
+                                q: "What support is included at each tier?",
+                                a:
+                                    "Confirm whether email, chat, and phone support are included, and whether 24/7 support costs extra. Priority support may be reserved for higher-priced plans.",
+                            },
+                            {
+                                q: "Do you offer a free trial?",
+                                a:
+                                    "Ask whether the provider offers a free trial, how long it lasts, and whether a credit card is required. SpaceNexus offers a full-featured 14-day free trial with no credit card required.",
+                            },
+                            {
+                                q: "What features are included during the trial?",
+                                a:
+                                    "Confirm whether the trial gives access to all features or only a subset. Some providers limit storage, user seats, or advanced features during the trial period.",
+                            },
+                            {
+                                q: "How long does setup and implementation take?",
+                                a:
+                                    "Ask how long it takes to get the data room live and whether onboarding calls are mandatory. SpaceNexus setup takes under 24 hours with optional CSM onboarding.",
+                            },
+                            {
+                                q: "What support is available during implementation?",
+                                a:
+                                    "Confirm what support channels (email, chat, phone) are available during setup and whether implementation support is included or costs extra.",
+                            },
+                            {
+                                q: "What happens to my data room after the trial ends?",
+                                a:
+                                    "Ask whether trial data and configurations are preserved if you convert to a paid plan, or whether you need to rebuild your data room from scratch.",
+                            },
+                        ].map((item) => (
+                            <div
+                                key={item.q}
+                                className="bg-white rounded-xl border border-gray-200 p-6"
+                            >
+                                <h3 className="text-base font-bold text-gray-900 mb-2">
+                                    {item.q}
+                                </h3>
+                                <p className="text-sm text-gray-600 leading-relaxed">
+                                    {item.a}
+                                </p>
+                            </div>
+                        ))}
                     </div>
                 </div>
             </section>
