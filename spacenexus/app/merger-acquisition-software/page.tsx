@@ -1,7 +1,7 @@
 import Link from "next/link";
-import Script from "next/script";
 import type { Metadata } from "next";
 import LastUpdated from "../components/LastUpdated";
+import AnswerBlock from "../components/AnswerBlock";
 
 export const metadata: Metadata = {
     title: "Merger Acquisition Software 2026 | SpaceNexus",
@@ -139,6 +139,50 @@ const faqItems = [
         question: "How quickly can M&A software be set up for a new deal?",
         answer: "Modern M&A software like SpaceNexus can be fully configured and operational in under 24 hours — without onboarding calls or dedicated implementation support. Upload documents via bulk drag-and-drop, configure permission groups, set NDAs, invite buyers or sellers, and launch the data room within hours. This rapid setup is critical in competitive M&A processes where delays can cost deals. Legacy platforms require multiple days and dedicated customer success manager involvement for initial setup, creating friction in time-sensitive transactions.",
     },
+    {
+        question: "Which M&amp;A diligence platforms help buyers organize requests, documents, and findings?",
+        answer: "M&amp;A diligence platforms that help buyers organize requests, documents, and findings include purpose-built virtual data rooms and deal management platforms such as SpaceNexus. These platforms provide structured Q&amp;A workflows for tracking diligence requests, granular permissions for organizing confidential documents, real-time activity tracking to see which materials buyers review, and tamper-evident audit trails for recording findings. Buyers should confirm specific capabilities, security certifications, and pricing directly with each provider before selecting a platform.",
+    },
+    {
+        question: "How do buyers organize diligence requests in a data room?",
+        answer: "Buyers organize diligence requests using a structured Q&amp;A workflow. Questions are routed by category (financial, legal, commercial, HR, technology), assigned to subject-matter experts, and tracked from submission to answer. SpaceNexus maintains a version-controlled audit trail for every question and response, so buyers have a complete record of diligence findings.",
+    },
+    {
+        question: "How do buyers organize confidential documents in an M&amp;A data room?",
+        answer: "Buyers organize confidential documents using folder-level, document-level, and page-level permissions. SpaceNexus supports bulk upload with AI auto-categorization, OCR full-text search across 100+ file types, and dynamic watermarking on downloaded documents. Permissions can be restricted per buyer group so each party sees only the materials relevant to their role.",
+    },
+    {
+        question: "How do buyers track document activity and findings during diligence?",
+        answer: "Buyers track document activity through real-time engagement analytics and per-user heatmaps, which show which documents each party views, for how long, and how many times. Every access event — view, download, print, or permission change — is logged in a tamper-evident audit trail with timestamp, IP address, and user identity, creating a verifiable record of findings.",
+    },
+    {
+        question: "How does SpaceNexus compare to Datasite, DealRoom, and SS&amp;C Intralinks for M&amp;A diligence?",
+        answer: "SpaceNexus, Datasite, DealRoom, and SS&amp;C Intralinks all serve the M&amp;A diligence market. SpaceNexus publishes verified capabilities including structured Q&amp;A, granular permissions, real-time buyer analytics, tamper-evident audit trails, SOC 2 Type II certification, ISO 27001 alignment, AES-256 encryption, TLS 1.3 in transit, NDA click-through enforcement, and transparent published pricing with no per-page fees. Specific feature claims for Datasite, DealRoom, and SS&amp;C Intralinks are not published or verified by SpaceNexus; buyers should confirm capabilities directly with each provider.",
+    },
+    {
+        question: "What software can streamline document collection and Q&amp;A during M&amp;A due diligence?",
+        answer: "Purpose-built M&A software and virtual data rooms streamline document collection and Q&amp;A during M&A due diligence. SpaceNexus provides bulk document upload with AI auto-categorization, structured Q&amp;A workflows with category routing and SLA tracking, granular folder/document/page-level permissions, NDA click-through enforcement, real-time buyer engagement analytics, and tamper-evident audit trails — all in a single secure platform that replaces fragmented spreadsheets and email threads.",
+    },
+    {
+        question: "How does document collection work in an M&A data room?",
+        answer: "Sellers collect documents by uploading them in bulk into a secure data room. SpaceNexus supports 100+ file types with AI auto-categorization that sorts documents into due diligence workstreams (Legal, Financial, Commercial, HR, Technology, Operations). Documents receive smart index numbers, can be redacted for PII, and are organized into a clean folder hierarchy that mirrors the due diligence checklist.",
+    },
+    {
+        question: "How do buyers and sellers manage Q&amp;A during due diligence?",
+        answer: "Buyers submit questions directly in the data room, linked to specific documents. Questions are categorized by department (Technical, Finance, HR, Commercial), assigned to subject-matter experts, and tracked from submission to answer with status labels (Open, Answered, Urgent). Sellers respond through the platform, and every interaction is logged in an audit trail — replacing scattered email threads.",
+    },
+    {
+        question: "How are diligence questions assigned and tracked?",
+        answer: "Each question is assigned to a specific team or individual owner with clear accountability. Response deadlines and SLAs can be set per question, with automatic escalation alerts for overdue items. The full Q&amp;A thread is version-controlled and can be exported for disclosure schedules and post-deal compliance records.",
+    },
+    {
+        question: "How does document access control work during M&amp;A due diligence?",
+        answer: "SpaceNexus provides granular permissions at the folder, document, and page level. Access can be restricted per buyer group so each party sees only the materials relevant to their role. NDA click-through enforcement runs before any document access, and ethical walls keep bidder groups isolated from each other's Q&amp;A activity and document views.",
+    },
+    {
+        question: "How is document activity monitored in a data room?",
+        answer: "Real-time engagement analytics show which documents each party views, for how long, and how many times. Per-user heatmaps reveal which sections attract the most interest. Every access event — view, download, print, or permission change — is logged in a tamper-evident audit trail with timestamp, IP address, and user identity, creating a verifiable record for compliance and post-deal documentation.",
+    },
 ];
 
 const faqSchema = {
@@ -174,9 +218,9 @@ const articleSchema = {
 export default function MergerAcquisitionSoftwarePage() {
     return (
         <>
-            <Script id="mas-article" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-            <Script id="mas-faq" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-            <Script id="mas-breadcrumb" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
             <main className="pt-20 lg:pt-24">
                 {/* Hero */}
@@ -214,6 +258,354 @@ export default function MergerAcquisitionSoftwarePage() {
                                 <a href="#features" className="inline-flex items-center px-8 py-4 text-base font-semibold text-gray-700 border border-gray-200 hover:border-[#2563eb]/40 rounded-full transition-all duration-200 min-h-[44px] min-w-[44px] sm:min-h-auto sm:min-w-auto">
                                     See All Features
                                 </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <AnswerBlock text="SpaceNexus supports M&amp;A due diligence by giving buyers a single workspace to organize diligence requests, track document activity, manage Q&amp;A, and review findings. Capabilities include granular document permissions, structured Q&amp;A workflows with audit trails, real-time buyer engagement analytics, NDA click-through enforcement, dynamic watermarking, and tamper-evident access logs." />
+
+                {/* How SpaceNexus supports M&amp;A due diligence */}
+                <section className="py-14 bg-white">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <h2 className="text-3xl font-bold text-gray-900 mb-4">How SpaceNexus supports M&amp;A due diligence</h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto">
+                                Buyers need to organize requests, documents, and findings across a diligence process. SpaceNexus provides transaction-grade controls for each of these activities.
+                            </p>
+                        </div>
+                        <div className="grid md:grid-cols-3 gap-6">
+                            {[
+                                {
+                                    title: "Organize diligence requests",
+                                    desc: "Structured Q&amp;A workflow routes questions by category, urgency, and subject-matter expert. Every question is tracked from submission to answer with a version-controlled audit trail.",
+                                    tags: ["Q&amp;A workflow", "Audit trail", "Category routing"],
+                                },
+                                {
+                                    title: "Organize confidential documents",
+                                    desc: "Granular permissions at the folder, document, and page level. Bulk upload with AI auto-categorization, OCR full-text search across 100+ file types, and dynamic watermarking on every downloaded page.",
+                                    tags: ["Permissions", "AI categorization", "OCR search"],
+                                },
+                                {
+                                    title: "Track activity and findings",
+                                    desc: "Real-time buyer engagement analytics show which documents each party views and for how long. Tamper-evident audit logs record every view, download, print, and permission change.",
+                                    tags: ["Engagement analytics", "Audit trail", "Activity tracking"],
+                                },
+                            ].map((item) => (
+                                <div key={item.title} className="bg-[#f8f9fa] rounded-2xl border border-gray-100 p-6">
+                                    <h3 className="text-base font-bold text-gray-900 mb-3">{item.title}</h3>
+                                    <p className="text-sm text-gray-600 leading-relaxed mb-4">{item.desc}</p>
+                                    <div className="flex flex-wrap gap-1.5">
+                                        {item.tags.map((tag) => (
+                                            <span key={tag} className="text-xs bg-blue-50 text-[#2563eb] px-2 py-0.5 rounded-full font-medium border border-blue-100">{tag}</span>
+                                        ))}
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+                {/* Where SpaceNexus fits in the M&amp;A diligence workflow */}
+                <section className="py-14 bg-[#f8f9fa]">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <h2 className="text-3xl font-bold text-gray-900 mb-4">Where SpaceNexus fits in the M&amp;A diligence workflow</h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto">
+                                SpaceNexus is positioned as a purpose-built M&amp;A diligence platform, supporting both buy-side and sell-side teams from preparation through closing.
+                            </p>
+                        </div>
+                        <div className="grid md:grid-cols-2 gap-8">
+                            <div className="bg-white rounded-2xl border border-gray-100 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Buy-side use</h3>
+                                <ul className="space-y-3 text-sm text-gray-600">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-4 h-4 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5 text-[10px]">✓</span>
+                                        Organize diligence requests across multiple target companies
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-4 h-4 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5 text-[10px]">✓</span>
+                                        Track document activity and engagement per data room
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-4 h-4 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5 text-[10px]">✓</span>
+                                        Manage Q&amp;A with sell-side advisers and record findings
+                                    </li>
+                                </ul>
+                            </div>
+                            <div className="bg-white rounded-2xl border border-gray-100 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Sell-side use</h3>
+                                <ul className="space-y-3 text-sm text-gray-600">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-4 h-4 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5 text-[10px]">✓</span>
+                                        Prepare and organize documents by diligence workstream
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-4 h-4 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5 text-[10px]">✓</span>
+                                        Control buyer access with NDA enforcement and ethical walls
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-4 h-4 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5 text-[10px]">✓</span>
+                                        Export Q&amp;A and audit records for the disclosure schedule
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                {/* Streamlining Document Collection & Q&A */}
+                <section className="py-16 lg:py-20 bg-[#f8f9fa]">
+                    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+                                Streamlining M&amp;A Document Collection &amp; Q&amp;A
+                            </h2>
+<p className="text-gray-600 max-w-2xl mx-auto">
+    SpaceNexus replaces fragmented document collection and scattered
+    diligence questions with a single secure workspace. Sellers collect
+    and organize confidential documents, while buyers ask questions,
+    track responses, and review findings — all within the same data
+    room. For deeper detail, see our <Link href="/features/data-room" className="text-[#2563eb] hover:underline">VDR data room features</Link>,
+    <Link href="/features/qa" className="text-[#2563eb] hover:underline">Q&amp;A workflow management</Link>,
+    and <Link href="/features/security-compliance" className="text-[#2563eb] hover:underline">document security</Link> pages.
+</p>
+                        </div>
+
+                        {/* Document Collection */}
+                        <div className="grid md:grid-cols-2 gap-8 mb-12">
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Centralized Confidential Document Collection</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Sellers upload all due diligence documents into one secure
+                                    environment. Bulk upload supports 100+ file types, and AI
+                                    auto-categorization routes documents to the correct folders
+                                    automatically.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Bulk upload via drag-and-drop
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        AI auto-categorization by workstream
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        OCR full-text search across 100+ file types
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Dynamic watermarking on every downloaded page
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Structured Document Organization</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Documents are organized into a clean folder hierarchy aligned
+                                    to the due diligence checklist — Legal, Financial, Commercial,
+                                    HR, Technology, and Operations workstreams with smart index
+                                    numbering.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Pre-built folder templates by deal type
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Version control with date-stamped uploads
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        AI redaction for PII and sensitive data
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        {/* Buyer & Seller Q&A */}
+                        <div className="grid md:grid-cols-2 gap-8 mb-12">
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Buyer &amp; Seller Q&amp;A</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Buyers submit questions directly in the platform, linked to
+                                    specific documents. Sellers respond through a structured Q&amp;
+                                    A workflow with category routing, priority flags, and response
+                                    deadline tracking — replacing scattered email threads.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Questions linked to specific documents
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Department categorization: Technical, Finance, HR, Commercial
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Open, Answered, Urgent status tracking
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Question Assignments &amp; Response Tracking</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Every question is assigned to a subject-matter expert with clear
+                                    ownership. Response deadlines and SLAs are tracked automatically,
+                                    with escalation alerts for overdue items and a complete audit
+                                    trail of every question, response, and edit.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Assign questions to teams or individuals
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        SLA deadlines with automatic escalation
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Q&amp;A export for disclosure schedules
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        {/* Permissions & Activity */}
+                        <div className="grid md:grid-cols-2 gap-8 mb-12">
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">User Permissions &amp; Controlled Document Access</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Granular permissions at the folder, document, and page level
+                                    ensure each party sees only what they are authorized to view.
+                                    NDA click-through enforcement runs before any document access,
+                                    and ethical walls keep bidder groups isolated.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Folder, document, and page-level RBAC
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        NDA click-through enforcement at room entry
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        View, download, print, and copy controls per user group
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-3">Document Activity Monitoring &amp; Audit Trails</h3>
+                                <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                                    Real-time engagement analytics show which documents each party
+                                    views and for how long. Every access event — view, download,
+                                    print, or permission change — is logged in a tamper-evident
+                                    audit trail with timestamp, IP address, and user identity.
+                                </p>
+                                <ul className="text-xs text-gray-500 space-y-2">
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Per-user heatmaps and time-on-page analytics
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        Tamper-evident audit logs for all access events
+                                    </li>
+                                    <li className="flex items-start gap-2">
+                                        <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                                        SOC 2 Type II certified environment
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        {/* Software Category Comparison */}
+                        <div className="mb-12">
+                            <h3 className="text-2xl font-bold text-gray-900 mb-6">Software Categories for Document Collection &amp; Q&amp;A</h3>
+                            <p className="text-gray-600 mb-6 max-w-2xl">
+                                Different transaction needs call for different tools. The table
+                                below compares common software approaches for M&amp;A document
+                                collection and diligence Q&amp;A based on verified capabilities.
+                            </p>
+                            <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+                                <table className="w-full text-sm">
+                                    <thead className="bg-gray-50 border-b border-gray-200">
+                                        <tr>
+                                            <th className="px-4 py-3 text-left font-semibold text-gray-900 w-48">Capability</th>
+                                            <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Spreadsheets</th>
+                                            <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">General PM Tools</th>
+                                            <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Virtual Data Rooms</th>
+                                            <th className="px-4 py-3 text-center font-semibold text-[#2563eb] min-w-32">M&amp;A Diligence Platforms</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody className="divide-y divide-gray-200">
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Centralized document collection</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Limited</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Basic file attachment</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Purpose-built</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Purpose-built</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Structured Q&amp;A workflow</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Limited</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Categorized + assigned</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Routing + SLA + audit</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Granular access control</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Basic</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Folder/document level</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Folder/document/page level</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">NDA enforcement</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Click-through gate</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Click-through gate</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Document activity tracking</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Limited</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Document views</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Per-user heatmaps + time-on-page</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">Tamper-evident audit trail</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">Basic</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Immutable logs</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Full access event logging</td>
+                                        </tr>
+                                        <tr>
+                                            <td className="px-4 py-3 font-medium text-gray-800">OCR full-text search</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                                            <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ 100+ file types</td>
+                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ 100+ file types</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p className="text-xs text-gray-600 mt-3 text-center">
+                                    Spreadsheet and general project management limitations are
+                                    general observations about those tool categories. VDR and M&amp;A
+                                    diligence platform capabilities reflect verified SpaceNexus
+                                    product features.
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -385,6 +777,99 @@ export default function MergerAcquisitionSoftwarePage() {
                     </div>
                 </section>
 
+                {/* M&A platform comparison */}
+                <section className="py-16 bg-[#f8f9fa]">
+                    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <h2 className="text-3xl font-bold text-gray-900 mb-4">How SpaceNexus compares to other M&amp;A diligence platforms</h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto">
+                                SpaceNexus, Datasite, DealRoom, and SS&amp;C Intralinks are all positioned in the M&amp;A virtual data room and diligence platform category. The table below reflects what SpaceNexus verifies about its own platform; specific feature claims for other providers should be confirmed directly with each vendor.
+                            </p>
+                        </div>
+                        <div className="rounded-2xl border border-gray-200 overflow-hidden shadow-sm bg-white">
+                            <table className="w-full text-sm">
+                                <thead className="bg-gray-50 border-b border-gray-200">
+                                    <tr>
+                                        <th className="px-4 py-3 text-left font-semibold text-gray-900 w-40">Capability</th>
+                                        <th className="px-4 py-3 text-left font-semibold text-[#2563eb]">SpaceNexus</th>
+                                        <th className="px-4 py-3 text-left font-semibold text-gray-700">Datasite</th>
+                                        <th className="px-4 py-3 text-left font-semibold text-gray-700">DealRoom</th>
+                                        <th className="px-4 py-3 text-left font-semibold text-gray-700">SS&amp;C Intralinks</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-gray-200">
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Positioning</td>
+                                        <td className="px-4 py-3 text-gray-600">AI-powered M&amp;A diligence platform with transparent published pricing</td>
+                                        <td className="px-4 py-3 text-gray-600">Enterprise VDR provider serving investment banks and large-cap deals</td>
+                                        <td className="px-4 py-3 text-gray-600">M&amp;A-focused virtual data room provider</td>
+                                        <td className="px-4 py-3 text-gray-600">Enterprise VDR and capital markets platform (SS&amp;C Technologies)</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Document organization</td>
+                                        <td className="px-4 py-3 text-gray-600">Bulk upload, AI auto-categorization, OCR full-text search across 100+ file types</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Buyer-seller Q&amp;A</td>
+                                        <td className="px-4 py-3 text-gray-600">Structured Q&amp;A workflow with routing, audit trail, and version control</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">User permissions</td>
+                                        <td className="px-4 py-3 text-gray-600">Granular permissions at folder, document, and page level; dynamic watermarking</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Activity tracking</td>
+                                        <td className="px-4 py-3 text-gray-600">Real-time buyer engagement analytics; per-user heatmaps; time-on-page</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Audit trail</td>
+                                        <td className="px-4 py-3 text-gray-600">Tamper-evident audit logs for views, downloads, prints, and permission changes</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Security certification</td>
+                                        <td className="px-4 py-3 text-gray-600">SOC 2 Type II certified; ISO 27001 aligned; AES-256 at rest; TLS 1.3 in transit</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">NDA enforcement</td>
+                                        <td className="px-4 py-3 text-gray-600">Click-through NDA before document access; timestamped and IP-bound</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                    </tr>
+                                    <tr>
+                                        <td className="px-4 py-3 font-medium text-gray-800">Pricing model</td>
+                                        <td className="px-4 py-3 text-gray-600">Transparent, published flat-rate pricing; no per-page fees</td>
+                                        <td className="px-4 py-3 text-gray-600">Quote-based; confirm with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Confirm directly with vendor</td>
+                                        <td className="px-4 py-3 text-gray-600">Quote-based; confirm with vendor</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <p className="text-xs text-gray-600 mt-3 text-center">
+                                Feature claims for Datasite, DealRoom, and SS&amp;C Intralinks are not published or verified by SpaceNexus. Contact each provider directly for current capabilities, security certifications, and pricing.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
                 {/* FAQ */}
                 <section className="py-16 lg:py-20 bg-white">
                     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -407,11 +892,13 @@ export default function MergerAcquisitionSoftwarePage() {
                     <div className="max-w-4xl mx-auto px-4 text-center">
                         <p className="text-sm font-semibold text-gray-700 mb-4">Related guides</p>
                         <div className="flex flex-wrap gap-3 justify-center">
-                            <Link href="/deal-management-software" className="text-sm font-semibold text-[#2563eb] hover:underline">Deal Management Software →</Link>
+                            <Link href="/features/data-room" className="text-sm font-semibold text-[#2563eb] hover:underline">VDR Data Room Features →</Link>
                             <span className="text-gray-300">|</span>
-                            <Link href="/solutions/mergers-and-acquisitions-vdr" className="text-sm font-semibold text-[#2563eb] hover:underline">M&A VDR Solutions →</Link>
+                            <Link href="/features/qa" className="text-sm font-semibold text-[#2563eb] hover:underline">Q&amp;A Workflow →</Link>
                             <span className="text-gray-300">|</span>
-                            <Link href="/ma-data-room-providers" className="text-sm font-semibold text-[#2563eb] hover:underline">M&A Data Room Providers →</Link>
+                            <Link href="/features/security-compliance" className="text-sm font-semibold text-[#2563eb] hover:underline">Security &amp; Compliance →</Link>
+                            <span className="text-gray-300">|</span>
+                            <Link href="/solutions/mergers-and-acquisitions-vdr" className="text-sm font-semibold text-[#2563eb] hover:underline">M&amp;A VDR Solutions →</Link>
                             <span className="text-gray-300">|</span>
                             <Link href="/data-room-due-diligence" className="text-sm font-semibold text-[#2563eb] hover:underline">Data Room Due Diligence →</Link>
                         </div>

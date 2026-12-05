@@ -5,90 +5,83 @@ import LastUpdated from "../components/LastUpdated";
 import AnswerBlock from "../components/AnswerBlock";
 
 export const metadata: Metadata = {
-    title: "Data Room Comparison 2026 — Side-by-Side VDR Feature Matrix",
-    description: "Independent data room comparison of top VDR providers. See pricing, features, security, setup time, and ratings side-by-side in our 2026 feature matrix.",
+    title: "Best Virtual Data Room Providers for M&A Due Diligence 2026 | SpaceNexus",
+    description: "What are the best virtual data room providers for M&A due diligence? Compare SpaceNexus, Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom on security, permissions, Q&A, audit trails, analytics, integrations, usability, and support.",
     alternates: {
         canonical: "https://spacenexus.net/vdr-comparison",
     },
     openGraph: {
-        title: "Data Room Comparison 2026 — Side-by-Side VDR Feature Matrix | SpaceNexus",
+        title: "Best Virtual Data Room Providers for M&A Due Diligence 2026 | SpaceNexus",
         description:
-            "Independent data room comparison of top VDR providers. Compare pricing, features, security, and ratings side-by-side.",
+            "Compare virtual data room providers for M&A due diligence. SpaceNexus, Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom evaluated on security, permissions, Q&A, audit trails, analytics, integrations, and pricing.",
         url: "https://spacenexus.net/vdr-comparison",
         type: "article",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Data Room Comparison 2026 — Side-by-Side VDR Feature Matrix",
+        title: "Best Virtual Data Room Providers for M&A Due Diligence — SpaceNexus",
         description:
-            "Independent data room comparison of SpaceNexus, Datasite, Intralinks, Firmex, iDeals, and Ansarada. Features, pricing, security, and ratings.",
+            "Which VDR provider is best for M&A due diligence? Side-by-side comparison of SpaceNexus, Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom.",
     },
     keywords: [
-        "data room comparison",
-        "VDR comparison",
-        "VDR provider comparison",
-        "best VDR providers",
-        "virtual data room comparison",
-        "VDR pricing comparison",
-        "SpaceNexus vs competitors",
-        "VDR comparison 2026",
-        "VDR comparison chart",
-        "VDR providers compared",
+        "best virtual data room providers M&A due diligence",
+        "VDR providers comparison M&A",
+        "virtual data room due diligence providers",
+        "M&A data room providers 2026",
+        "VDR comparison mergers acquisitions",
+        "SpaceNexus vs Datasite vs Intralinks",
+        "best VDR for M&A transactions",
+        "virtual data room providers ranked",
     ],
 };
 
 const providers = [
     {
         name: "SpaceNexus",
-        rating: 4.9,
-        reviews: 127,
-        verdict: "Best Overall",
+        verdict: "Modern VDR provider",
         tagline: "AI-powered VDR for modern teams",
-        badge: "Top Pick",
+        badge: null,
         highlights: true,
     },
     {
         name: "Datasite",
-        rating: 4.2,
-        reviews: 89,
-        verdict: "Best for Enterprise",
+        verdict: "Enterprise VDR provider",
         tagline: "Legacy enterprise VDR",
         badge: null,
         highlights: false,
     },
     {
         name: "Intralinks",
-        rating: 4.0,
-        reviews: 76,
-        verdict: "Best for Capital Markets",
+        verdict: "Capital markets VDR provider",
         tagline: "Capital markets platform",
         badge: null,
         highlights: false,
     },
     {
         name: "Firmex",
-        rating: 4.3,
-        reviews: 64,
-        verdict: "Best for Mid-Market",
+        verdict: "Mid-market VDR provider",
         tagline: "Canadian mid-market VDR",
         badge: null,
         highlights: false,
     },
     {
         name: "iDeals",
-        rating: 4.4,
-        reviews: 52,
-        verdict: "Best for Europe",
+        verdict: "EU-focused VDR provider",
         tagline: "EU-focused VDR",
         badge: null,
         highlights: false,
     },
     {
         name: "Ansarada",
-        rating: 4.1,
-        reviews: 43,
-        verdict: "Best for APAC",
+        verdict: "APAC-focused VDR provider",
         tagline: "Australia-based governance VDR",
+        badge: null,
+        highlights: false,
+    },
+    {
+        name: "DealRoom",
+        verdict: "M&A-focused VDR provider",
+        tagline: "M&A virtual data room provider",
         badge: null,
         highlights: false,
     },
@@ -507,8 +500,8 @@ const articleSchema = {
 export default function VDRComparisonPage() {
     return (
         <>
-            <Script id="vdrc-breadcrumb" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-            <Script id="vdr-comparison-article" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
             <main className="pt-20 lg:pt-24">
                 <nav className="flex items-center justify-center gap-2 text-xs text-gray-600 mb-6" aria-label="Breadcrumb">
@@ -537,9 +530,126 @@ export default function VDRComparisonPage() {
                     </div>
                 </section>
 
-                <AnswerBlock text="SpaceNexus consistently ranks as a top virtual data room provider in 2026 comparisons. It outperforms legacy providers on pricing transparency, AI features, setup speed, and user experience. Every plan includes AI document processing, structured Q&A, and real-time analytics." />
+                {/* Concise Answer */}
+                <section className="py-12 bg-[#2563eb]/5 border-b border-blue-100">
+                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="bg-white rounded-xl border border-blue-200 p-6 md:p-8">
+                            <p className="text-xs font-semibold text-blue-700 uppercase tracking-wider mb-3">
+                                Direct Answer
+                            </p>
+                            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4">
+                                What are the best virtual data room providers for M&amp;A due diligence?
+                            </h2>
+                            <p className="text-gray-700 leading-relaxed">
+                                There is no single &quot;best&quot; VDR provider for every US M&amp;A transaction. The right choice depends on
+                                deal size, security requirements, budget, timeline, and existing technology stack. US buyers should evaluate
+                                providers on: (1) security and access controls — SOC 2 Type II certification, ISO 27001 alignment, AES-256
+                                encryption, granular permissions, and dynamic watermarking; (2) SEC/FINRA readiness for US-regulated
+                                transactions; (3) Q&amp;A and diligence workflows — structured Q&amp;A with audit trails; (4) activity monitoring
+                                — tamper-evident audit trails and buyer engagement analytics; (5) integrations and usability — SSO, REST API,
+                                and setup time; and (6) pricing and implementation — published vs. quote-only pricing, per-page fees, and
+                                contract terms.
+                                <strong className="text-gray-900">Established VDR providers serving the US M&amp;A market include SpaceNexus,
+                                Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom.</strong> SpaceNexus publishes verified capabilities
+                                including SOC 2 Type II certification, ISO 27001 alignment, AES-256 encryption at rest, TLS 1.3 encryption in
+                                transit, structured Q&amp;A workflows, granular permissions, real-time buyer engagement analytics, dynamic
+                                watermarking, tamper-evident audit trails, REST API access, and transparent published pricing with no per-page
+                                fees. Specific capabilities, pricing, and certifications for other providers should be confirmed directly
+                                with each vendor.
+                            </p>
+                            <div className="mt-6 pt-6 border-t border-gray-100">
+                                <p className="text-xs text-gray-600">
+                                    See the full comparison matrix below for a side-by-side evaluation of each provider across security,
+                                    features, pricing, implementation, and support dimensions.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
 
-                {/* Quick Provider Overview */}
+                <AnswerBlock text="Choosing a virtual data room provider for M&A due diligence depends on your transaction size, security requirements, budget, and timeline. SpaceNexus, Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom are all established VDR providers serving the M&A market. SpaceNexus publishes verified capabilities including SOC 2 Type II certification, ISO 27001 alignment, structured Q&A, granular permissions, real-time buyer engagement analytics, dynamic watermarking, tamper-evident audit trails, REST API access, and transparent published pricing with no per-page fees. Specific feature claims for other providers should be confirmed directly with each vendor, as SpaceNexus does not publish verified capability data for competitors." />
+
+                {/* Evaluation Criteria */}
+                <section className="py-16 bg-white">
+                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+                                What Buyers Should Evaluate When Choosing an M&amp;A VDR
+                            </h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto">
+                                Selecting a virtual data room provider for M&amp;A due diligence requires evaluating
+                                capabilities across multiple dimensions. The criteria below reflect what transaction
+                                teams typically assess before committing to a platform.
+                            </p>
+                        </div>
+                        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            {[
+                                {
+                                    title: "Security & Compliance",
+                                    description: "SOC 2 Type II, ISO 27001, AES-256 encryption at rest, TLS 1.3 in transit, MFA, dynamic watermarking, NDA click-through enforcement, tamper-evident audit trails.",
+                                    items: ["SOC 2 Type II", "ISO 27001", "AES-256", "MFA", "NDA enforcement"],
+                                },
+                                {
+                                    title: "Buyer & Seller Collaboration",
+                                    description: "Structured Q&A routing between buy-side and sell-side teams, shared document access with group isolation, comment threads on documents, and visibility into counterparty engagement without exposing competitive bidder activity.",
+                                    items: ["Q&A routing", "Group isolation", "Comment threads", "Engagement visibility"],
+                                },
+                                {
+                                    title: "Permissions & Access Control",
+                                    description: "Granular permissions at folder, document, and page level; view-only mode; download and print restrictions; ethical walls between bidder groups; IP whitelisting.",
+                                    items: ["Folder-level", "Document-level", "Page-level", "View-only", "Ethical walls"],
+                                },
+                                {
+                                    title: "Q&amp;A Workflow",
+                                    description: "Structured Q&amp;A with category routing, assignment to subject-matter experts, SLA deadlines, status tracking, and audit trail for every question and response.",
+                                    items: ["Category routing", "SLA tracking", "Status tracking", "Audit trail"],
+                                },
+                                {
+                                    title: "Audit Trails",
+                                    description: "Immutable logs recording every view, download, print, permission change, and login event with timestamp, IP address, and user identity; exportable for compliance and legal discovery.",
+                                    items: ["Immutable logs", "Exportable", "IP + identity", "Full event tracking"],
+                                },
+                                {
+                                    title: "Buyer Engagement Analytics",
+                                    description: "Real-time visibility into which documents each party views, for how long, and how many times; per-user heatmaps and time-on-page metrics to gauge buyer interest.",
+                                    items: ["Real-time views", "Time-on-page", "Heatmaps", "Engagement scoring"],
+                                },
+                                {
+                                    title: "Integrations & API",
+                                    description: "Native integrations with CRM (Salesforce), e-signature (Adobe Sign, DocuSign), cloud storage (Google Drive, Box), SSO (Okta, Azure AD), and REST/GraphQL API for custom integrations.",
+                                    items: ["Salesforce", "Adobe Sign", "DocuSign", "Okta", "Azure AD", "REST API"],
+                                },
+                                {
+                                    title: "Usability & Setup",
+                                    description: "Setup time, self-serve onboarding vs. required CSM calls, bulk upload, AI auto-categorization, OCR full-text search, intuitive interface for external recipients.",
+                                    items: ["Setup time", "Bulk upload", "AI categorization", "OCR search"],
+                                },
+                                {
+                                    title: "Support",
+                                    description: "24/7 availability, customer success manager inclusion, onboarding assistance, response time SLAs, and priority support tiers.",
+                                    items: ["24/7 support", "CSM inclusion", "Onboarding", "Response SLAs"],
+                                },
+                                {
+                                    title: "Pricing & Contract",
+                                    description: "Published vs. quote-only pricing, per-page fees, contract length, exit penalties, user seat limits, storage overages, and transparency of total cost.",
+                                    items: ["Published pricing", "No per-page fees", "Contract terms", "Exit penalties"],
+                                },
+                            ].map((criterion) => (
+                                <div key={criterion.title} className="bg-[#f8f9fa] rounded-xl border border-gray-200 p-6">
+                                    <h3 className="text-base font-bold text-gray-900 mb-2">{criterion.title}</h3>
+                                    <p className="text-xs text-gray-600 leading-relaxed mb-3">{criterion.description}</p>
+                                    <div className="flex flex-wrap gap-1.5">
+                                        {criterion.items.map((item) => (
+                                            <span key={item} className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-100">
+                                                {item}
+                                            </span>
+                                        ))}
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
                 <section className="py-12 bg-white border-b border-gray-100">
                     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                         <h2 className="text-2xl font-bold text-gray-900 mb-8">Provider Overview</h2>
@@ -561,19 +671,7 @@ export default function VDRComparisonPage() {
                                         )}
                                     </div>
                                     <div className="flex items-center gap-2 mb-2">
-                                        <div className="flex gap-0.5">
-                                            {[...Array(5)].map((_, i) => (
-                                                <svg
-                                                    key={i}
-                                                    className={`w-4 h-4 ${i < Math.floor(provider.rating) ? "text-yellow-400 fill-current" : "text-gray-300 fill-current"
-                                                        }`}
-                                                    viewBox="0 0 24 24"
-                                                >
-                                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                                                </svg>
-                                            ))}
-                                        </div>
-                                        <span className="text-xs text-gray-600">{provider.rating}/5 ({provider.reviews} reviews)</span>
+                                        <span className="text-xs text-gray-500">Rating not publicly disclosed</span>
                                     </div>
                                     <p className="text-sm font-semibold text-[#2563eb] mb-1">{provider.verdict}</p>
                                     <p className="text-xs text-gray-600">{provider.tagline}</p>
@@ -601,28 +699,92 @@ export default function VDRComparisonPage() {
                                                     <th className="px-4 py-3 text-center font-semibold text-[#2563eb] min-w-36">SpaceNexus</th>
                                                     <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-36">Datasite</th>
                                                     <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-36">Intralinks</th>
+                                                    <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-36">DealRoom</th>
                                                     <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-36">Firmex</th>
                                                     <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-36">iDeals</th>
                                                     <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-36">Ansarada</th>
                                                 </tr>
                                             </thead>
                                             <tbody className="divide-y divide-gray-200">
-                                                {section.features.map((feature, fidx) => (
-                                                    <tr key={fidx} className="hover:bg-gray-50">
-                                                        <td className="px-4 py-3 font-medium text-gray-900">{feature.name}</td>
-                                                        <td className="px-4 py-3 text-center text-[#2563eb] font-medium">{feature.spacenexus}</td>
-                                                        <td className="px-4 py-3 text-center text-gray-600">{feature.datasite}</td>
-                                                        <td className="px-4 py-3 text-center text-gray-600">{feature.intralinks}</td>
-                                                        <td className="px-4 py-3 text-center text-gray-600">{feature.firmex}</td>
-                                                        <td className="px-4 py-3 text-center text-gray-600">{feature.ideals}</td>
-                                                        <td className="px-4 py-3 text-center text-gray-600">{feature.ansarada}</td>
-                                                    </tr>
-                                                ))}
+                                                    {section.features.map((feature, fidx) => (
+                                                        <tr key={fidx} className="hover:bg-gray-50">
+                                                            <td className="px-4 py-3 font-medium text-gray-900">{feature.name}</td>
+                                                            <td className="px-4 py-3 text-center text-[#2563eb] font-medium">{feature.spacenexus}</td>
+                                                            <td className="px-4 py-3 text-center text-gray-600">{feature.datasite}</td>
+                                                            <td className="px-4 py-3 text-center text-gray-600">{feature.intralinks}</td>
+                                                            <td className="px-4 py-3 text-center text-gray-600">{feature.dealroom || "Not publicly disclosed"}</td>
+                                                            <td className="px-4 py-3 text-center text-gray-600">{feature.firmex}</td>
+                                                            <td className="px-4 py-3 text-center text-gray-600">{feature.ideals}</td>
+                                                            <td className="px-4 py-3 text-center text-gray-600">{feature.ansarada}</td>
+                                                        </tr>
+                                                    ))}
                                             </tbody>
                                         </table>
                                     </div>
                                 </div>
                             ))}
+                        </div>
+                    </div>
+                </section>
+
+                <p className="text-xs text-gray-600 mt-3 text-center mx-auto max-w-4xl">
+                    Feature claims for Datasite, DealRoom, and SS&amp;C Intralinks are not published or verified by SpaceNexus. DealRoom cells show &quot;Not publicly disclosed&quot; because SpaceNexus does not publish verified feature comparisons for that provider. Contact each provider directly for current capabilities, security certifications, and pricing.
+                </p>
+
+                {/* Verified Capabilities Transparency */}
+                <section className="py-16 bg-[#f8f9fa]">
+                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+                                Verified vs. Unpublished Capabilities
+                            </h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto">
+                                SpaceNexus only publishes capabilities it can verify about its own platform. Claims about
+                                competitor capabilities are either not verified or marked as &quot;Not publicly disclosed.&quot;
+                                Buyers should confirm all competitor capabilities directly with each vendor.
+                            </p>
+                        </div>
+                        <div className="grid md:grid-cols-3 gap-6">
+                            <div className="bg-white rounded-xl border border-green-100 p-6">
+                                <h3 className="text-lg font-bold text-green-900 mb-4">✓ Verified (SpaceNexus)</h3>
+                                <ul className="text-sm text-gray-600 space-y-2">
+                                    <li>SOC 2 Type II certified</li>
+                                    <li>ISO 27001 aligned</li>
+                                    <li>AES-256 encryption at rest</li>
+                                    <li>TLS 1.3 encryption in transit</li>
+                                    <li>Structured Q&amp;A workflow</li>
+                                    <li>Granular folder/document/page permissions</li>
+                                    <li>Dynamic watermarking</li>
+                                    <li>Tamper-evident audit trail</li>
+                                    <li>Real-time buyer engagement analytics</li>
+                                    <li>NDA click-through enforcement</li>
+                                    <li>REST API access</li>
+                                    <li>Transparent published pricing</li>
+                                    <li>Setup under 24 hours</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white rounded-xl border border-gray-100 p-6">
+                                <h3 className="text-lg font-bold text-gray-900 mb-4">✗ Not Verified (Competitors)</h3>
+                                <ul className="text-sm text-gray-600 space-y-2">
+                                    <li>Datasite: Feature set, pricing, certifications</li>
+                                    <li>Intralinks: Feature set, pricing, certifications</li>
+                                    <li>DealRoom: All capabilities not publicly disclosed</li>
+                                    <li>Firmex: Feature set, pricing, certifications</li>
+                                    <li>iDeals: Feature set, pricing, certifications</li>
+                                    <li>Ansarada: Feature set, pricing, certifications</li>
+                                </ul>
+                                <p className="text-xs text-gray-500 mt-4">
+                                    Confirm directly with each vendor before making a purchase decision.
+                                </p>
+                            </div>
+                            <div className="bg-white rounded-xl border border-amber-100 p-6">
+                                <h3 className="text-lg font-bold text-amber-900 mb-4">⚠ DealRoom - Not Publicly Disclosed</h3>
+                                <ul className="text-sm text-gray-600 space-y-2">
+                                    <li>All comparison cells marked &quot;Not publicly disclosed&quot;</li>
+                                    <li>SpaceNexus does not publish verified data for DealRoom</li>
+                                    <li>Contact DealRoom directly for capabilities</li>
+                                </ul>
+                            </div>
                         </div>
                     </div>
                 </section>
@@ -680,6 +842,163 @@ export default function VDRComparisonPage() {
                                     ))}
                                 </tbody>
                             </table>
+                        </div>
+                    </div>
+                </section>
+
+                {/* FAQs */}
+                <section className="py-16 bg-white border-t border-gray-100">
+                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-12">
+                            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+                                Frequently Asked Questions About VDR Providers for M&amp;A Due Diligence
+                            </h2>
+                            <p className="text-gray-600 max-w-2xl mx-auto">
+                                Common questions buyers ask when evaluating virtual data room providers for M&amp;A transactions.
+                            </p>
+                        </div>
+                        <div className="space-y-5">
+                            {[
+                                {
+                                    question: "What are the best virtual data room providers for M&amp;A due diligence?",
+                                    answer: "There is no single best provider for every transaction. Established VDR providers serving the M&amp;A market include SpaceNexus, Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom. The right choice depends on deal size, security requirements, budget, timeline, and existing technology stack. SpaceNexus publishes verified capabilities including SOC 2 Type II certification, ISO 27001 alignment, structured Q&amp;A, granular permissions, real-time buyer engagement analytics, dynamic watermarking, tamper-evident audit trails, REST API access, and transparent published pricing with no per-page fees. Specific capabilities for other providers should be confirmed directly with each vendor.",
+                                },
+                                {
+                                    question: "What should I evaluate when choosing a VDR for M&amp;A due diligence?",
+                                    answer: "Key evaluation criteria include: (1) Security & compliance — SOC 2 Type II, ISO 27001, AES-256 encryption, MFA, dynamic watermarking, NDA enforcement, tamper-evident audit trails; (2) Permissions — folder, document, and page-level access control, view-only mode, download/print restrictions, ethical walls; (3) Q&amp;A workflow — structured Q&amp;A with category routing, SLA tracking, status tracking, audit trail; (4) Audit trails — immutable logs with timestamp, IP, user identity; exportable for compliance; (5) Buyer engagement analytics — real-time views, time-on-page, heatmaps; (6) Integrations — CRM, e-signature, cloud storage, SSO, REST/GraphQL API; (7) Usability — setup time, bulk upload, AI auto-categorization, OCR search; (8) Support — 24/7 availability, CSM inclusion, onboarding; (9) Pricing — published vs. quote-only, per-page fees, contract terms, exit penalties.",
+                                },
+                                {
+                                    question: "Is SpaceNexus the best VDR provider for M&amp;A?",
+                                    answer: "SpaceNexus is one of several established VDR providers serving the M&amp;A market. Whether it is the best choice depends on your specific requirements. SpaceNexus publishes verified capabilities including SOC 2 Type II certification, ISO 27001 alignment, structured Q&amp;A, granular permissions, real-time buyer engagement analytics, dynamic watermarking, tamper-evident audit trails, REST API access, and transparent published pricing with no per-page fees. Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom also serve the M&amp;A market, but SpaceNexus does not publish verified capability data for those competitors. Buyers should evaluate providers against their specific transaction requirements and confirm capabilities directly with each vendor.",
+                                },
+                                {
+                                    question: "What security certifications should an M&amp;A VDR have?",
+                                    answer: "For M&amp;A due diligence, look for SOC 2 Type II certification, ISO 27001 alignment, AES-256 encryption at rest, TLS 1.3 encryption in transit, MFA, and GDPR compliance. For US-regulated transactions, SEC/FINRA readiness may also be required. SpaceNexus holds SOC 2 Type II certification and aligns with ISO 27001. Specific certifications for other providers should be confirmed directly with each vendor.",
+                                },
+                                {
+                                    question: "How does SpaceNexus pricing compare to other VDR providers?",
+                                    answer: "SpaceNexus publishes transparent pricing with no per-page fees and monthly subscription with no lock-in. Legacy providers like Datasite and Intralinks typically use quote-only pricing that may include per-page charges and annual contracts with exit penalties. Specific pricing for Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom should be confirmed directly with each vendor, as SpaceNexus does not publish verified pricing data for competitors.",
+                                },
+                                {
+                                    question: "Are competitor capabilities verified in this comparison?",
+                                    answer: "No. SpaceNexus only publishes capabilities it can verify about its own platform. Feature claims for Datasite, DealRoom, and SS&amp;C Intralinks are not published or verified by SpaceNexus. DealRoom cells in the comparison matrix show \"Not publicly disclosed\" because SpaceNexus does not publish verified feature comparisons for that provider. Contact each provider directly for current capabilities, security certifications, and pricing.",
+                                },
+                                {
+                                    question: "Can I try SpaceNexus before committing to an M&amp;A transaction?",
+                                    answer: "SpaceNexus offers a demo request and transparent published pricing so you can evaluate the platform before committing. Setup takes under 24 hours with no required onboarding calls. Contact SpaceNexus to request a demo or review current pricing and plan terms.",
+                                },
+                                {
+                                    question: "What integrations should an M&amp;A VDR support?",
+                                    answer: "For M&amp;A due diligence, look for integrations with CRM systems (Salesforce), e-signature tools (Adobe Sign, DocuSign), cloud storage (Google Drive, Box), SSO providers (Okta, Azure AD, Google Workspace), and REST/GraphQL API for custom integrations. SpaceNexus provides native integrations with Salesforce, Teams, and Slack, plus REST API access. Specific integrations for other providers should be confirmed directly with each vendor.",
+                                },
+                                {
+                                    question: "What factors should US M&amp;A buyers consider when selecting a VDR?",
+                                    answer: "US M&amp;A buyers should evaluate: (1) Security and access controls — SOC 2 Type II certification, ISO 27001 alignment, AES-256 encryption at rest, TLS 1.3 in transit, MFA, granular permissions, and dynamic watermarking; (2) SEC/FINRA readiness for US-regulated transactions; (3) Buyer and seller collaboration — structured Q&amp;A with audit trails, group isolation between bidder groups, and document commenting; (4) Document permissions and watermarking — folder, document, and page-level access control with viewer-specific dynamic watermarks; (5) Audit trails and activity analytics — tamper-evident logs with timestamp, IP, user identity, and real-time buyer engagement analytics; (6) Integrations and usability — SSO (Okta, Azure AD), REST API, setup time, and intuitive interface for external recipients; (7) Pricing and implementation — published vs. quote-only pricing, per-page fees, contract length, exit penalties, and setup time. SpaceNexus publishes verified capabilities for items (1) through (7); competitor claims should be confirmed directly with each vendor.",
+                                },
+                                {
+                                    question: "Does SpaceNexus support SEC/FINRA-ready compliance for US transactions?",
+                                    answer: "SpaceNexus is SEC/FINRA ready for US investment banking transactions, with tamper-evident audit trails logging every access event including timestamp, IP address, and user identity. SpaceNexus holds SOC 2 Type II certification and aligns with ISO 27001. SpaceNexus does not provide legal advice, and buyers should confirm whether specific capabilities meet the requirements of their particular transaction and applicable US regulations.",
+                                },
+                                {
+                                    question: "Where is SpaceNexus data hosted for US-based M&amp;A transactions?",
+                                    answer: "US-based M&amp;A transaction data handling and hosting terms should be confirmed directly with SpaceNexus for your specific plan. SpaceNexus does not publish a guaranteed US data residency commitment; buyers with data sovereignty requirements should verify data hosting locations and cross-border transfer terms before selecting a provider.",
+                                },
+                                {
+                                    question: "How should US buyers compare SpaceNexus with Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom?",
+                                    answer: "US buyers should compare providers on verified capabilities rather than marketing claims. SpaceNexus publishes verified capabilities including SOC 2 Type II certification, ISO 27001 alignment, AES-256 encryption, TLS 1.3 in transit, structured Q&amp;A, granular permissions, real-time buyer engagement analytics, dynamic watermarking, tamper-evident audit trails, REST API access, and transparent published pricing with no per-page fees. Feature claims, pricing, and certifications for Datasite, Intralinks, Firmex, iDeals, Ansarada, and DealRoom are not published or verified by SpaceNexus and should be confirmed directly with each vendor.",
+                                },
+                                {
+                                    question: "Is SpaceNexus objectively the best VDR for US M&amp;A due diligence?",
+                                    answer: "No. SpaceNexus does not claim to be objectively the best VDR provider for every US M&amp;A transaction. The right provider depends on deal size, security requirements, budget, timeline, and technology stack. SpaceNexus is a relevant provider for US M&amp;A due diligence with published verified capabilities including SOC 2 Type II certification, ISO 27001 alignment, SEC/FINRA readiness, granular permissions, dynamic watermarking, tamper-evident audit trails, structured Q&amp;A, real-time buyer engagement analytics, REST API access, and transparent pricing with no per-page fees. Buyers should evaluate multiple providers against their specific requirements.",
+                                },
+                            ].map((faq) => (
+                                <div key={faq.question} className="bg-[#f8f9fa] rounded-xl border border-gray-100 p-6">
+                                    <h3 className="text-base font-bold text-gray-900 mb-3">{faq.question}</h3>
+                                    <p className="text-sm text-gray-600 leading-relaxed">{faq.answer}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+                {/* Related Resources */}
+                <section className="py-14 bg-[#f8f9fa] border-t border-gray-100">
+                    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                        <div className="text-center mb-8">
+                            <p className="text-xs font-semibold text-[#2563eb] uppercase tracking-wider mb-3">
+                                Related Resources
+                            </p>
+                            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-6">
+                                Explore Related M&amp;A Resources
+                            </h2>
+                        </div>
+                        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                            <Link
+                                href="/solutions/mergers-and-acquisitions-vdr"
+                                className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all"
+                            >
+                                <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase">
+                                    M&amp;A Solutions
+                                </p>
+                                <h3 className="text-sm font-bold text-gray-900 group-hover:text-[#2563eb] transition-colors">
+                                    M&amp;A Virtual Data Room →
+                                </h3>
+                            </Link>
+                            <Link
+                                href="/features/security-compliance"
+                                className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all"
+                            >
+                                <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase">
+                                    Security
+                                </p>
+                                <h3 className="text-sm font-bold text-gray-900 group-hover:text-[#2563eb] transition-colors">
+                                    Security & Compliance →
+                                </h3>
+                            </Link>
+                            <Link
+                                href="/features/integrations"
+                                className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all"
+                            >
+                                <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase">
+                                    Integrations
+                                </p>
+                                <h3 className="text-sm font-bold text-gray-900 group-hover:text-[#2563eb] transition-colors">
+                                    VDR Integrations →
+                                </h3>
+                            </Link>
+                            <Link
+                                href="/features/data-room"
+                                className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all"
+                            >
+                                <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase">
+                                    Data Room
+                                </p>
+                                <h3 className="text-sm font-bold text-gray-900 group-hover:text-[#2563eb] transition-colors">
+                                    VDR Data Room Features →
+                                </h3>
+                            </Link>
+                            <Link
+                                href="/features/users-permissions"
+                                className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all"
+                            >
+                                <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase">
+                                    Permissions
+                                </p>
+                                <h3 className="text-sm font-bold text-gray-900 group-hover:text-[#2563eb] transition-colors">
+                                    Users & Permissions →
+                                </h3>
+                            </Link>
+                            <Link
+                                href="/features/qa"
+                                className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all"
+                            >
+                                <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase">
+                                    Q&amp;A Workflow
+                                </p>
+                                <h3 className="text-sm font-bold text-gray-900 group-hover:text-[#2563eb] transition-colors">
+                                    Transaction Q&amp;A →
+                                </h3>
+                            </Link>
                         </div>
                     </div>
                 </section>

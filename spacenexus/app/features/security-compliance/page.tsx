@@ -5,31 +5,33 @@ import type { Metadata } from "next";
 import LastUpdated from "../../components/LastUpdated";
 
 export const metadata: Metadata = {
-  title: "Security & Compliance Features | SpaceNexus",
-  description: "SOC 2 Type II, ISO 27001, GDPR, HIPAA, SEC 17a-4. Enterprise-grade security for sensitive deal documents.",
+  title: "Secure Document Watermarking & Restricted Viewing | SpaceNexus",
+  description: "Which secure document-sharing software supports watermarking and restricted viewing? Dynamic watermarks, view-only access, download restrictions, and print controls.",
   keywords: [
-    "VDR security",
-    "SOC 2 data room",
-    "ISO 27001 VDR",
-    "HIPAA compliant data room",
-    "secure virtual data room",
-    "data room compliance",
+    "secure document watermarking",
+    "restricted document viewing VDR",
+    "dynamic watermarking data room",
+    "view-only document access",
+    "download restrictions VDR",
+    "print restrictions document sharing",
+    "secure document-sharing software watermarking",
+    "VDR document protection",
   ],
   alternates: {
     canonical: "https://spacenexus.net/features/security-compliance",
   },
   openGraph: {
-    title: "Security & Compliance Features | SpaceNexus",
+    title: "Secure Document Watermarking & Restricted Viewing | SpaceNexus",
     description:
-      "SOC 2 Type II, ISO 27001, GDPR, HIPAA, SEC 17a-4. Enterprise-grade security for sensiti...",
+      "Dynamic watermarks, view-only access, download restrictions, and print controls for secure document sharing.",
     url: "https://spacenexus.net/features/security-compliance",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Security & Compliance — SOC 2, SEC & FINRA Compliant | SpaceNexus",
+    title: "Secure Document Watermarking & Restricted Viewing | SpaceNexus",
     description:
-      "MFA, watermarking, encrypted storage, session controls, and US regulatory compliance (SEC, FINRA, CCPA) for secure M&A data rooms.",
+      "Which secure document-sharing software supports watermarking and restricted viewing? Dynamic watermarks, view-only access, and download restrictions.",
   },
 };
 
@@ -112,6 +114,26 @@ const secCompFaqs = [
   {
     question: "Does SpaceNexus support IP whitelisting and geo-restrictions?",
     answer: "Yes. Enterprise plans include IP whitelisting, geo-based access restrictions, and device management policies. You can restrict data room access to specific office networks, countries, or approved devices for maximum security.",
+  },
+  {
+    question: "Which secure document-sharing software supports watermarking and restricted viewing?",
+    answer: "Secure document-sharing software that supports both dynamic watermarking and restricted viewing includes purpose-built virtual data rooms like SpaceNexus. Consumer file-sharing tools (Dropbox, Google Drive, OneDrive) lack viewer-specific watermarks, view-only access modes, download restrictions, and print controls. SpaceNexus applies server-side dynamic watermarks displaying the viewer&apos;s name, email, IP address, and access timestamp on every document page, and enforces view-only access, download restrictions, and printing restrictions at the document, folder, or user-group level.",
+  },
+  {
+    question: "How does dynamic watermarking protect shared documents?",
+    answer: "SpaceNexus applies dynamic watermarks that display the viewer&apos;s name, email, IP address, and access timestamp on every document page. Watermarks are rendered server-side and cannot be removed, deterring unauthorized sharing and providing forensic traceability if a document leaks. Watermarking deters unauthorized distribution but does not prevent screenshots or external capture by determined users.",
+  },
+  {
+    question: "Can I restrict documents to view-only access?",
+    answer: "Yes. SpaceNexus supports view-only access at the document, folder, or user-group level. View-only recipients can read documents online within the secure viewer but cannot download, edit, or print them. This is ideal for confidential materials that should be reviewed but not redistributed outside the platform.",
+  },
+  {
+    question: "Can I disable downloads and printing for specific documents?",
+    answer: "Yes. Download and printing can be disabled independently at the document, folder, or user-group level. When printing is permitted, dynamic watermarks still appear on printed pages, maintaining traceability even for hard copies. Recipients with view-only access cannot download or print at all.",
+  },
+  {
+    question: "What user-level permissions does SpaceNexus support for document viewing?",
+    answer: "SpaceNexus supports granular permissions at the folder, document, and page level. Custom roles (Admin, Buyer, Seller, Legal, Finance) can be assigned distinct viewing, downloading, editing, and printing rights. Each user sees only the documents and actions they are authorized to access, enforced at every level of the platform.",
   },
 ];
 
@@ -260,6 +282,191 @@ export default function SecurityCompliancePage() {
         </div>
       </section>
 
+      {/* Watermarking & Restricted Viewing */}
+      <section id="watermarking-restricted-viewing" className="py-16 lg:py-20 bg-[#f8f9fa] scroll-mt-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <p className="text-xs font-semibold text-[#2563eb] uppercase tracking-wider mb-3">Document Protection</p>
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Dynamic Watermarking & Restricted Document Viewing</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Which secure document-sharing software supports watermarking and restricted viewing? SpaceNexus applies
+              dynamic, viewer-specific watermarks to every document page and enforces view-only access, download
+              restrictions, and print controls — so confidential documents stay protected even after they&apos;re shared.
+              For related capabilities, see <Link href="/features/users-permissions" className="text-[#2563eb] hover:underline">Users &amp; Permissions</Link>,
+              <Link href="/features/data-room" className="text-[#2563eb] hover:underline">Secure Data Room</Link>, and
+              <Link href="/secure-document-sharing" className="text-[#2563eb] hover:underline">Secure Document Sharing</Link>.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8 mb-12">
+            {/* Dynamic Watermarking */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">Dynamic Document Watermarking</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Every document a recipient views or downloads is automatically stamped with their name, email,
+                IP address, and access timestamp. Watermarks are rendered server-side and cannot be removed,
+                deterring unauthorized distribution and enabling forensic traceability if a document leaks.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-2">
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Name, email, IP, timestamp on every page</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Server-side rendered — cannot be removed</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Visible and invisible watermark options</li>
+              </ul>
+            </div>
+
+            {/* Viewer-Specific Watermarking */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">Viewer-Specific Watermarking</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Watermarks are unique to each viewer, so if a document is shared outside the data room,
+                administrators can trace it back to the specific recipient who accessed it. This creates
+                accountability without disrupting the legitimate review process.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-2">
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Unique watermark per viewer</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Leak source traceability</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> No impact on document readability</li>
+              </ul>
+            </div>
+
+            {/* View-Only Access */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">View-Only Document Access</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Administrators can grant view-only access to sensitive documents, preventing recipients from
+                downloading, editing, or printing. This is ideal for confidential materials that should be
+                reviewed but not redistributed outside the platform.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-2">
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> View-only mode per document or folder</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Download disabled for view-only recipients</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Print disabled for view-only recipients</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8 mb-12">
+            {/* Download Restrictions */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">Download Restrictions</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Download can be disabled at the document, folder, or user-group level. Recipients can still
+                view documents online within the secure viewer, but cannot save local copies. Download
+                permissions can be toggled per recipient role.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-2">
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Per-document download control</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Per-folder download control</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Per-user-group download control</li>
+              </ul>
+            </div>
+
+            {/* Printing Restrictions */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">Printing Restrictions</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Print can be disabled for specific documents, folders, or recipient groups. When printing
+                is permitted, dynamic watermarks still appear on printed pages, maintaining traceability
+                even for hard copies.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-2">
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Per-document print control</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Watermarks on printed pages</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Per-recipient-group print control</li>
+              </ul>
+            </div>
+
+            {/* User-Level Permissions */}
+            <div className="bg-white rounded-2xl border border-gray-200 p-6">
+              <h3 className="text-lg font-bold text-gray-900 mb-3">User-Level Permissions</h3>
+              <p className="text-sm text-gray-600 leading-relaxed mb-4">
+                Granular permissions at the folder, document, and page level ensure each user sees only
+                what they are authorized to view. Custom roles (Admin, Buyer, Seller, Legal, Finance) can
+                be assigned distinct viewing, downloading, editing, and printing rights.
+              </p>
+              <ul className="text-xs text-gray-500 space-y-2">
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Folder-level permissions</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Document-level permissions</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Page-level permissions</li>
+                <li className="flex items-start gap-2"><span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span> Custom role-based access</li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Comparison Table */}
+          <div className="mb-12">
+            <h3 className="text-2xl font-bold text-gray-900 mb-6">Ordinary File Sharing vs VDR Document Protection</h3>
+            <p className="text-gray-600 mb-6 max-w-2xl">
+              Consumer file-sharing tools make documents easy to share but hard to control. Virtual data
+              rooms apply document-level protection that follows the file wherever it goes. The comparison
+              below reflects verified SpaceNexus capabilities versus general observations about other tool
+              categories.
+            </p>
+            <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+              <table className="w-full text-sm">
+                <thead className="bg-gray-50 border-b border-gray-200">
+                  <tr>
+                    <th className="px-4 py-3 text-left font-semibold text-gray-900 w-48">Capability</th>
+                    <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Consumer File-Sharing</th>
+                    <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">General Secure Sharing</th>
+                    <th className="px-4 py-3 text-center font-semibold text-[#2563eb] min-w-32">VDR (SpaceNexus)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-200">
+                  <tr>
+                    <td className="px-4 py-3 font-medium text-gray-800">Dynamic watermarking</td>
+                    <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                    <td className="px-4 py-3 text-center text-gray-600">Limited</td>
+                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Viewer-specific, server-side</td>
+                  </tr>
+                  <tr>
+                    <td className="px-4 py-3 font-medium text-gray-800">View-only access</td>
+                    <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                    <td className="px-4 py-3 text-center text-gray-600">Basic</td>
+                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Per document/folder/group</td>
+                  </tr>
+                  <tr>
+                    <td className="px-4 py-3 font-medium text-gray-800">Download restrictions</td>
+                    <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                    <td className="px-4 py-3 text-center text-gray-600">Basic</td>
+                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Per document/folder/group</td>
+                  </tr>
+                  <tr>
+                    <td className="px-4 py-3 font-medium text-gray-800">Printing restrictions</td>
+                    <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                    <td className="px-4 py-3 text-center text-gray-600">Limited</td>
+                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Per document/folder/group</td>
+                  </tr>
+                  <tr>
+                    <td className="px-4 py-3 font-medium text-gray-800">Viewer-specific traceability</td>
+                    <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                    <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Per-viewer watermarks</td>
+                  </tr>
+                  <tr>
+                    <td className="px-4 py-3 font-medium text-gray-800">Document access monitoring</td>
+                    <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                    <td className="px-4 py-3 text-center text-gray-600">Basic</td>
+                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Views, downloads, prints logged</td>
+                  </tr>
+                  <tr>
+                    <td className="px-4 py-3 font-medium text-gray-800">Tamper-evident audit trail</td>
+                    <td className="px-4 py-3 text-center text-gray-600">✗ No</td>
+                    <td className="px-4 py-3 text-center text-gray-600">Basic</td>
+                    <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Immutable + exportable</td>
+                  </tr>
+                </tbody>
+              </table>
+              <p className="text-xs text-gray-600 mt-3 text-center">
+                Consumer file-sharing and general secure sharing limitations are general observations about those
+                tool categories. VDR capabilities reflect verified SpaceNexus product features. Watermarking deters
+                unauthorized distribution but does not prevent screenshots or external capture by determined users.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Compliance Standards */}
       <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -343,6 +550,7 @@ export default function SecurityCompliancePage() {
             {[
               { title: "Users & Permissions — Access Control", href: "/features/users-permissions" },
               { title: "Secure Data Room — Document Management", href: "/features/data-room" },
+              { title: "Secure Document Sharing — Platform Guide", href: "/secure-document-sharing" },
               { title: "Reports — Audit Trails & Compliance Logs", href: "/features/reports" },
             ].map((link) => (
               <Link

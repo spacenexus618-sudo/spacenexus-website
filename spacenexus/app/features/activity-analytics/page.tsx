@@ -1,35 +1,35 @@
 import Link from "next/link";
-import Script from "next/script";
 import type { Metadata } from "next";
 import LastUpdated from "../../components/LastUpdated";
 
 export const metadata: Metadata = {
-  title: "Activity & Engagement Analytics | SpaceNexus",
-  description: "Real-time engagement analytics: per-user document views, time spent, download tracking, and Q&A SLAs.",
+  title: "Track Buyer Activity & Diligence Progress | SpaceNexus",
+  description: "How can a deal team track buyer activity and diligence progress in one system? SpaceNexus VDR provides real-time engagement analytics, document view tracking, Q&A progress monitoring, and tamper-evident audit trails for M&A deal teams.",
   keywords: [
-    "VDR analytics",
-    "buyer engagement tracking",
-    "data room analytics",
-    "deal insights software",
-    "document view tracking VDR",
+    "track buyer activity M&A due diligence",
+    "buyer engagement tracking VDR",
+    "diligence progress tracking",
+    "deal team activity monitoring",
+    "document view tracking data room",
+    "M&A deal workflow tracking",
+    "VDR activity analytics",
+    "diligence progress monitoring",
   ],
   alternates: {
     canonical: "https://spacenexus.net/features/activity-analytics",
   },
   openGraph: {
-    title:
-      "Activity & Engagement Analytics | SpaceNexus",
+    title: "Track Buyer Activity & Diligence Progress | SpaceNexus",
     description:
-      "Real-time engagement analytics: per-user document views, time spent, download tracking,...",
+      "How can a deal team track buyer activity and diligence progress in one system? Real-time engagement analytics, document view tracking, Q&A progress monitoring, and audit trails.",
     url: "https://spacenexus.net/features/activity-analytics",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title:
-      "Activity & Analytics — Buyer Engagement & Deal Insights | Space Nexus VDR",
+    title: "Track Buyer Activity & Diligence Progress | SpaceNexus",
     description:
-      "Real-time activity tracking, engagement heatmaps, buyer monitoring, and exportable analytics reports for M&A deal teams.",
+      "How can a deal team track buyer activity and diligence progress in one system? SpaceNexus VDR provides real-time engagement analytics and audit trails for M&A deal teams.",
   },
 };
 
@@ -103,7 +103,7 @@ const features = [
   {
     title: "Buyer Engagement Monitoring",
     description:
-      "Monitor buyer participation levels across the deal. Compare engagement between bidder groups to identify the most serious parties and prioritize your dealmaking efforts.",
+      "Review buyer participation and engagement scores between bidder groups. Use these activity signals to inform follow-up, not as a definitive measure of buyer intent.",
     icon: (
       <svg
         className="w-6 h-6"
@@ -123,7 +123,7 @@ const features = [
   {
     title: "Engagement Heatmaps",
     description:
-      "Visualize activity patterns with engagement heatmaps. See when users are most active, which time periods drive the most document access, and where deal momentum is building.",
+      "Visualize activity patterns with engagement heatmaps to see when users are active and which time periods have the most data-room activity.",
     icon: (
       <svg
         className="w-6 h-6"
@@ -194,28 +194,48 @@ const galleryScreenshots = [
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "How does engagement analytics help M&A deal teams?",
-      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus engagement analytics reveals which buyers are most serious by tracking per-user document views, time spent, download activity, and repeat visits. Document heatmaps show which sections attract the most interest, giving deal teams critical intelligence for negotiations and follow-up prioritization." },
-    },
-    {
-      "@type": "Question",
-      name: "What activity metrics can I track in SpaceNexus?",
-      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus tracks total views, downloads, unique viewers, time spent per document, most-viewed documents, most active users, and engagement trends over time. Per-user activity logs capture every upload, download, and document view with timestamps, giving you complete visibility into deal activity." },
-    },
-    {
-      "@type": "Question",
-      name: "Can I see which documents buyers view the most?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes. The document popularity report ranks every document by views, downloads, and total time spent. This helps you identify which materials are driving buyer interest, which sections need more attention, and which counterparties are conducting the most thorough due diligence." },
-    },
-    {
-      "@type": "Question",
-      name: "How does user activity tracking help during due diligence?",
-      acceptedAnswer: { "@type": "Answer", text: "User activity tracking shows exactly who did what and when across your entire data room. During due diligence, this reveals which bidder groups are most engaged, flags unusual access patterns for security review, and provides the engagement intelligence needed to prioritize follow-ups with the most serious counterparties." },
-    },
-  ],
+};
+
+const faqItems = [
+  {
+    question: "How can a deal team track buyer activity and diligence progress in one system?",
+    answer:
+      "Use SpaceNexus to review document activity and engagement analytics, manage diligence Q&A, and check deal-stage and open-question information in the deal dashboard. Activity records provide an audit history, while permissions help keep buyer groups' access separate. It does not replace a separately maintained document-request checklist or automatically certify diligence completion.",
+  },
+  {
+    question: "What buyer document activity can SpaceNexus show?",
+    answer:
+      "Activity & Analytics covers views, downloads, unique viewers, time spent, document popularity, buyer participation, and engagement heatmaps. User activity records uploads, downloads, and views with timestamps, and analytics reports can be exported. These are engagement signals for follow-up, not proof of a buyer's intent.",
+  },
+  {
+    question: "How can deal teams follow diligence questions and answers?",
+    answer:
+      "The structured Q&A area centralizes deal questions, tracks statuses such as Open, Answered, and Urgent, groups questions by department, and lets teams assign questions to a person or team. Responses and changes are part of the activity history.",
+  },
+  {
+    question: "Can SpaceNexus track outstanding document requests or calculate diligence completion?",
+    answer:
+      "The published feature set supports document engagement, structured Q&A, and a deal dashboard with deal-stage and open-Q&A visibility. It does not document a separate document-request tracker or an automatically calculated diligence-completion percentage, so teams should keep any request checklist they use in its existing workflow.",
+  },
+  {
+    question: "How do sellers, deal teams, and advisors collaborate?",
+    answer:
+      "Deal teams can use assigned Q&A questions to coordinate responses, review buyer and team activity, and use role-based permissions to control access to deal materials. Advisors can review activity history and export reports for transaction records.",
+  },
+  {
+    question: "What does the activity history record?",
+    answer:
+      "SpaceNexus audit history records data-room events such as logins, document views, downloads, prints, permission changes, and Q&A exchanges with timestamps, IP addresses, and user identities. Audit logs and activity reports can be reviewed or exported for compliance and legal review.",
+  },
+];
+
+const pageFaqSchema = {
+  ...faqSchema,
+  mainEntity: faqItems.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+  })),
 };
 
 const breadcrumbSchema = {
@@ -231,40 +251,14 @@ const breadcrumbSchema = {
 export default function ActivityAnalyticsPage() {
   return (
     <main className="pt-20 lg:pt-24">
-      <Script
-        id="activity-analytics-faq-schema"
+      <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(pageFaqSchema) }}
       />
       {/* Breadcrumb JSON-LD */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              {
-                "@type": "ListItem",
-                position: 1,
-                name: "Home",
-                item: "https://spacenexus.net",
-              },
-              {
-                "@type": "ListItem",
-                position: 2,
-                name: "Features",
-                item: "https://spacenexus.net/features",
-              },
-              {
-                "@type": "ListItem",
-                position: 3,
-                name: "Activity & Analytics",
-                item: "https://spacenexus.net/features/activity-analytics",
-              },
-            ],
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
       {/* Hero Section */}
@@ -382,7 +376,80 @@ export default function ActivityAnalyticsPage() {
         </div>
       </section>
 
-      {/* Features Grid */}
+      {/* Concise Answer */}
+      <section id="track-buyer-activity" className="py-12 bg-[#2563eb]/5 border-b border-blue-100 scroll-mt-24">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-white rounded-xl border border-blue-200 p-6 md:p-8">
+            <p className="text-xs font-semibold text-blue-700 uppercase tracking-wider mb-3">
+              Direct Answer
+            </p>
+            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4">
+              How can a deal team track buyer activity and diligence progress in one system?
+            </h2>
+            <p className="text-gray-700 leading-relaxed">
+              A deal team tracks buyer activity and diligence progress in SpaceNexus through a single
+              platform that combines real-time engagement analytics, document view tracking, Q&amp;A
+              progress monitoring, and tamper-evident audit logs. Instead of piecing together
+              information from email threads, spreadsheets, and consumer file-sharing tools, sellers,
+              deal teams, and advisors can review document activity, unanswered Q&amp;A, and deal-stage
+              information alongside the transaction&apos;s audit history. Recorded access events include
+              timestamps, IP addresses, and user identities. SpaceNexus does not document a native
+              document-request checklist or automatic diligence-completion score, so teams should
+              manage those items in their established workflow.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Capabilities */}
+      <section className="py-16 lg:py-20 bg-[#f8f9fa]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              Connecting Buyer Analytics to Diligence Work
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Beyond document engagement, SpaceNexus provides structured Q&A, deal-stage
+              visibility, and activity history to support the diligence process.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              {
+                title: "Q&A Tracking & Progress",
+                description:
+                  "Manage diligence questions in the structured Q&A area. Questions can be categorized, assigned, and tracked by status through response.",
+                items: ["Question status", "Department categories", "Team or user assignment", "Response history"],
+              },
+              {
+                title: "Deal Stage & Open Q&A Overview",
+                description:
+                  "Use the deal dashboard to review the transaction stage and open Q&A. A separate document-request checklist remains in the team's existing workflow.",
+                items: ["Deal-stage overview", "Open Q&A visibility", "Transaction status", "Separate request-list workflow"],
+              },
+              {
+                title: "Audit Logs & Activity History",
+                description:
+                  "Audit history records data-room events such as views, downloads, prints, permission changes, and Q&A exchanges. Reports can be exported for review.",
+                items: ["Timestamped activity history", "Exportable logs and reports", "Permission change tracking", "Q&A exchange logging"],
+              },
+            ].map((cap) => (
+              <div key={cap.title} className="bg-white rounded-2xl border border-gray-200 p-6">
+                <h3 className="text-base font-bold text-gray-900 mb-3">{cap.title}</h3>
+                <p className="text-sm text-gray-600 leading-relaxed mb-4">{cap.description}</p>
+                <ul className="text-xs text-gray-500 space-y-1">
+                  {cap.items.map((item) => (
+                    <li key={item} className="flex items-start gap-1.5">
+                      <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       <section className="py-16 lg:py-24 bg-[#f8f9fa]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -415,7 +482,150 @@ export default function ActivityAnalyticsPage() {
         </div>
       </section>
 
-      {/* Screenshot Gallery */}
+      {/* Practical Section */}
+      <section className="py-16 lg:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              How These Capabilities Help Manage an M&amp;A Transaction
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Sellers, deal teams, and advisors can use recorded buyer activity,
+              structured Q&A, deal-stage visibility, and audit history to coordinate
+              diligence. Engagement data is a signal to inform follow-up, not a
+              substitute for judgment or a separate request checklist.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6 mb-12">
+            {[
+              {
+                role: "Sellers",
+                description:
+                  "Review document engagement and open Q&A to understand what buyers are reviewing and where questions remain. Use those signals to inform follow-up conversations, not as a definitive measure of buyer intent.",
+                scenarios: [
+                  "Review document views and downloads",
+                  "See questions awaiting responses",
+                  "Use engagement data to guide follow-up",
+                ],
+              },
+              {
+                role: "Deal Teams",
+                description:
+                  "Coordinate Q&A responses, review buyer and team activity, and check the deal stage and open questions in the dashboard. Keep document-request checklists in the workflow your team already uses.",
+                scenarios: [
+                  "Assign questions to owners",
+                  "Review activity history",
+                  "Check deal stage and open Q&A",
+                ],
+              },
+              {
+                role: "Advisors",
+                description:
+                  "Review recorded buyer activity and deal-room history with clients. Export activity reports for transaction records and use engagement patterns as one input to deal discussions.",
+                scenarios: [
+                  "Review timestamped activity records",
+                  "Export reports for transaction records",
+                  "Coordinate access through permissions",
+                ],
+              },
+            ].map((role) => (
+              <div key={role.role} className="bg-[#f8f9fa] rounded-2xl border border-gray-200 p-6">
+                <h3 className="text-base font-bold text-gray-900 mb-2">{role.role}</h3>
+                <p className="text-sm text-gray-600 leading-relaxed mb-4">{role.description}</p>
+                <ul className="text-xs text-gray-500 space-y-1">
+                  {role.scenarios.map((s) => (
+                    <li key={s} className="flex items-start gap-1.5">
+                      <span className="w-3 h-3 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                      {s}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Comparison Table */}
+      <section className="py-16 lg:py-20 bg-[#f8f9fa]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              Tracking Deal Progress: Spreadsheets/Email vs Virtual Data Room
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Spreadsheets and email can track checklist items, but activity, questions,
+              and access history may be spread across separate tools. SpaceNexus brings
+              data-room activity, structured Q&amp;A, and deal-stage visibility together;
+              teams should keep a separate document-request checklist if their process
+              requires one.
+            </p>
+          </div>
+          <div className="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+            <table className="w-full text-sm">
+              <thead className="bg-gray-50 border-b border-gray-200">
+                <tr>
+                  <th className="px-4 py-3 text-left font-semibold text-gray-900 w-48">Capability</th>
+                  <th className="px-4 py-3 text-center font-semibold text-gray-700 min-w-32">Spreadsheets &amp; Email</th>
+                  <th className="px-4 py-3 text-center font-semibold text-[#2563eb] min-w-32">SpaceNexus VDR</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-200">
+                <tr>
+                  <td className="px-4 py-3 font-medium text-gray-800">Document view tracking</td>
+                  <td className="px-4 py-3 text-center text-gray-600">Often manual or fragmented</td>
+                  <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Per-user view logs</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-gray-800">Time spent per document</td>
+                  <td className="px-4 py-3 text-center text-gray-600">Not consistently captured</td>
+                  <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Time-on-page metrics</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-gray-800">Download tracking</td>
+                  <td className="px-4 py-3 text-center text-gray-600">Scattered across tools</td>
+                  <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Download event logging</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-gray-800">Q&amp;A progress tracking</td>
+                  <td className="px-4 py-3 text-center text-gray-600">Scattered email threads</td>
+                  <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Structured Q&amp;A workflow</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-gray-800">Deal stage &amp; open Q&amp;A overview</td>
+                  <td className="px-4 py-3 text-center text-gray-600">Manual status updates</td>
+                  <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Dashboard visibility</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-gray-800">Document-request checklist</td>
+                  <td className="px-4 py-3 text-center text-gray-600">Manual checklist</td>
+                  <td className="px-4 py-3 text-center text-gray-600">Keep in existing workflow</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-gray-800">Audit trail</td>
+                  <td className="px-4 py-3 text-center text-gray-600">May be fragmented</td>
+                  <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Tamper-evident logs</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-gray-800">Buyer engagement comparison</td>
+                  <td className="px-4 py-3 text-center text-gray-600">Manual comparison</td>
+                  <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ Buyer participation &amp; activity</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-medium text-gray-800">Exportable reports</td>
+                  <td className="px-4 py-3 text-center text-gray-600">Manual compilation</td>
+                  <td className="px-4 py-3 text-center text-[#2563eb] font-medium">✓ One-click export</td>
+                </tr>
+              </tbody>
+            </table>
+            <p className="text-xs text-gray-600 mt-3 text-center">
+              The comparison describes general workflow differences. SpaceNexus does
+              not document a native document-request checklist or automatic diligence
+              completion score.
+            </p>
+          </div>
+        </div>
+      </section>
       <section className="py-16 lg:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -423,8 +633,7 @@ export default function ActivityAnalyticsPage() {
               See Analytics in Detail
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Every view of your deal&apos;s activity — from document-level
-              engagement to buyer-by-buyer participation.
+              See examples of document activity, buyer insights, and engagement reporting.
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -452,13 +661,35 @@ export default function ActivityAnalyticsPage() {
         </div>
       </section>
 
+      {/* FAQ Section */}
+      <section className="py-16 lg:py-20 bg-white border-t border-gray-100">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">
+              Frequently Asked Questions
+            </h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Common questions about tracking buyer activity and diligence progress with SpaceNexus.
+            </p>
+          </div>
+          <div className="space-y-5">
+            {faqItems.map((faq) => (
+              <div key={faq.question} className="bg-[#f8f9fa] rounded-xl border border-gray-100 p-6">
+                <h3 className="text-base font-bold text-gray-900 mb-3">{faq.question}</h3>
+                <p className="text-sm text-gray-600 leading-relaxed">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Related Features */}
       <section className="py-12 bg-[#f8f9fa] border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-xs font-semibold text-cyan-600 uppercase tracking-wider mb-4">
             Explore More Features
           </p>
-          <div className="grid md:grid-cols-3 gap-4">
+          <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             {[
               {
                 title: "Dashboard — Deal Command Center",
@@ -469,6 +700,9 @@ export default function ActivityAnalyticsPage() {
                 href: "/features/reports",
               },
               { title: "Q&A Management — Due Diligence", href: "/features/qa" },
+              { title: "Security & Compliance", href: "/features/security-compliance" },
+              { title: "VDR Data Room Features", href: "/features/data-room" },
+              { title: "Users & Permissions", href: "/features/users-permissions" },
             ].map((link) => (
               <Link
                 key={link.href}
