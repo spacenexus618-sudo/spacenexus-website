@@ -99,6 +99,7 @@ const comparisonMatrix = [
                 firmex: "Quote-based",
                 ideals: "Quote-based",
                 ansarada: "Quote-based",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Pricing Model",
@@ -108,6 +109,7 @@ const comparisonMatrix = [
                 firmex: "Per-project / Monthly",
                 ideals: "Per-project / Monthly",
                 ansarada: "Monthly subscription",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Per-Page Fees",
@@ -117,6 +119,7 @@ const comparisonMatrix = [
                 firmex: "✗ None",
                 ideals: "✗ None",
                 ansarada: "✗ None",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Contract Length",
@@ -126,6 +129,7 @@ const comparisonMatrix = [
                 firmex: "Flexible",
                 ideals: "Flexible",
                 ansarada: "Annual",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Price Transparency",
@@ -135,6 +139,7 @@ const comparisonMatrix = [
                 firmex: "◐ Partial",
                 ideals: "◐ Partial",
                 ansarada: "◐ Partial",
+                dealroom: "Not publicly disclosed",
             },
         ],
     },
@@ -149,6 +154,7 @@ const comparisonMatrix = [
                 firmex: "✗ No",
                 ideals: "✗ No",
                 ansarada: "✗ No",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "AI Auto-Categorization",
@@ -158,6 +164,7 @@ const comparisonMatrix = [
                 firmex: "✗ No",
                 ideals: "✗ No",
                 ansarada: "✗ No",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Buyer Engagement Analytics",
@@ -167,6 +174,7 @@ const comparisonMatrix = [
                 firmex: "◐ Basic",
                 ideals: "✓ Included",
                 ansarada: "✓ Included",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Structured Q&A Workflow",
@@ -176,6 +184,7 @@ const comparisonMatrix = [
                 firmex: "◐ Basic",
                 ideals: "✓ Full featured",
                 ansarada: "✓ Full featured",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Dynamic Watermarking",
@@ -185,6 +194,7 @@ const comparisonMatrix = [
                 firmex: "✓ Yes",
                 ideals: "✓ Yes",
                 ansarada: "✓ Yes",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "NDA Click-Through Gate",
@@ -194,6 +204,7 @@ const comparisonMatrix = [
                 firmex: "✓ Yes",
                 ideals: "✓ Yes",
                 ansarada: "✓ Yes",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Document Versioning",
@@ -203,6 +214,7 @@ const comparisonMatrix = [
                 firmex: "✓ Yes",
                 ideals: "✓ Yes",
                 ansarada: "✓ Yes",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Ethical Walls / Privilege Management",
@@ -212,6 +224,7 @@ const comparisonMatrix = [
                 firmex: "✗ No",
                 ideals: "✗ No",
                 ansarada: "◐ Limited",
+                dealroom: "Not publicly disclosed",
             },
         ],
     },
@@ -226,6 +239,7 @@ const comparisonMatrix = [
                 firmex: "✓ Yes",
                 ideals: "✓ Yes",
                 ansarada: "✓ Yes",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "ISO 27001",
@@ -235,6 +249,7 @@ const comparisonMatrix = [
                 firmex: "✓ Yes",
                 ideals: "✓ Yes",
                 ansarada: "✓ Yes",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "SEC/FINRA Ready",
@@ -244,6 +259,7 @@ const comparisonMatrix = [
                 firmex: "✗ No",
                 ideals: "✗ No",
                 ansarada: "✗ No",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "GDPR Compliant",
@@ -253,6 +269,7 @@ const comparisonMatrix = [
                 firmex: "✓ Yes",
                 ideals: "✓ Yes (native EU)",
                 ansarada: "✓ Yes",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "AES-256 Encryption",
@@ -262,6 +279,7 @@ const comparisonMatrix = [
                 firmex: "✓ At rest & in transit",
                 ideals: "✓ At rest & in transit",
                 ansarada: "✓ At rest & in transit",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Multi-Factor Authentication",
@@ -271,6 +289,7 @@ const comparisonMatrix = [
                 firmex: "✓ Standard",
                 ideals: "✓ Standard",
                 ansarada: "✓ Standard",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Tamper-Evident Audit Trail",
@@ -280,6 +299,7 @@ const comparisonMatrix = [
                 firmex: "✓ Full audit logs",
                 ideals: "✓ Full audit logs",
                 ansarada: "✓ Full audit logs",
+                dealroom: "Not publicly disclosed",
             },
         ],
     },
@@ -294,6 +314,7 @@ const comparisonMatrix = [
                 firmex: "< 24 hours",
                 ideals: "< 24 hours",
                 ansarada: "1–2 days",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Onboarding Calls Required",
@@ -303,6 +324,7 @@ const comparisonMatrix = [
                 firmex: "✗ Optional",
                 ideals: "✗ Optional",
                 ansarada: "◐ Sometimes",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Customer Success Manager",
@@ -312,6 +334,7 @@ const comparisonMatrix = [
                 firmex: "✗ No",
                 ideals: "✗ No",
                 ansarada: "✓ Enterprise only",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "24/7 Support",
@@ -321,6 +344,7 @@ const comparisonMatrix = [
                 firmex: "◐ Business hours",
                 ideals: "◐ Business hours",
                 ansarada: "✗ No",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "API Available",
@@ -330,6 +354,7 @@ const comparisonMatrix = [
                 firmex: "✗ No",
                 ideals: "◐ Limited",
                 ansarada: "✗ No",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Integrations (native)",
@@ -339,6 +364,7 @@ const comparisonMatrix = [
                 firmex: "Basic integrations",
                 ideals: "Basic integrations",
                 ansarada: "Basic integrations",
+                dealroom: "Not publicly disclosed",
             },
         ],
     },
@@ -353,6 +379,7 @@ const comparisonMatrix = [
                 firmex: "Per-project limit",
                 ideals: "Plan-dependent",
                 ansarada: "Plan-dependent",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Maximum Users",
@@ -362,6 +389,7 @@ const comparisonMatrix = [
                 firmex: "Plan-dependent",
                 ideals: "Unlimited (premium)",
                 ansarada: "Plan-dependent",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Concurrent Users",
@@ -371,6 +399,7 @@ const comparisonMatrix = [
                 firmex: "Plan-dependent",
                 ideals: "Unlimited",
                 ansarada: "Plan-dependent",
+                dealroom: "Not publicly disclosed",
             },
             {
                 name: "Document Upload Size",
@@ -380,6 +409,7 @@ const comparisonMatrix = [
                 firmex: "Up to 1GB per file",
                 ideals: "Up to 1GB per file",
                 ansarada: "Up to 500MB per file",
+                dealroom: "Not publicly disclosed",
             },
         ],
     },
