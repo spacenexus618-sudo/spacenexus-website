@@ -1,25 +1,26 @@
 import Link from "next/link";
-import Script from "next/script";
 import type { Metadata } from "next";
 import LastUpdated from "../../components/LastUpdated";
 
 export const metadata: Metadata = {
-  title: "Users & Permissions | SpaceNexus",
-  description: "Granular per-user, per-folder, per-document permissions. RBAC, dynamic watermarking, IP whitelisting.",
+  title: "Manage External User Access & Permissions | SpaceNexus",
+  description: "Manage buyer and advisor roles, document permissions, time-limited access, and review external user activity in a SpaceNexus data room.",
   keywords: [
     "VDR permissions",
     "role-based access control VDR",
     "data room access management",
     "document level permissions",
     "IP whitelisting VDR",
+    "external user access controls",
+    "buyer permission management",
   ],
   alternates: {
     canonical: "https://spacenexus.net/features/users-permissions",
   },
   openGraph: {
-    title: "Users & Permissions | SpaceNexus",
+    title: "Manage External User Access & Permissions | SpaceNexus",
     description:
-      "Granular per-user, per-folder, per-document permissions. RBAC, dynamic watermarking, IP...",
+      "Manage buyer and advisor roles, document permissions, time-limited access, and review external user activity in a SpaceNexus data room.",
     url: "https://spacenexus.net/features/users-permissions",
     type: "website",
   },
@@ -94,31 +95,67 @@ const features = [
   },
 ];
 
+const faqItems = [
+  {
+    question: "Can I revoke a buyer's access after inviting them?",
+    answer:
+      "SpaceNexus documentation describes changing role and document permissions and setting time-limited access windows. The pages reviewed do not specify a dedicated one-click user-revocation workflow, so confirm the exact deactivation process before relying on it. Permission changes affect future data-room access, not copies already downloaded.",
+  },
+  {
+    question: "Does revoking data-room access delete files already downloaded?",
+    answer:
+      "No. Ending or changing access to the data room does not erase a file a recipient previously downloaded or copied elsewhere. Download and print restrictions apply to actions within the platform; they cannot retrieve external copies.",
+  },
+  {
+    question: "Do dynamic watermarks prevent screenshots or copying?",
+    answer:
+      "No. SpaceNexus documents viewer-specific watermarks intended to deter redistribution and support traceability. Watermarks do not prevent screenshots, photographs, or every form of external copying.",
+  },
+  {
+    question: "How can I monitor external buyer and advisor activity?",
+    answer:
+      "SpaceNexus documents activity analytics for document views and downloads, including unique viewers and time spent, plus timestamped user activity and audit history. Deal teams can use these records to review engagement and coordinate follow-up; they are not proof of buyer intent.",
+  },
+  {
+    question: "Can I restrict downloads and printing for external users?",
+    answer:
+      "SpaceNexus product documentation describes download and print controls at document, folder, and user-group levels. These restrictions govern access through the data room and do not prevent screenshots or control copies saved outside the platform.",
+  },
+  {
+    question: "How do buyers and sellers collaborate securely in a VDR?",
+    answer:
+      "Buyers and sellers collaborate through role-based access, structured Q&amp;A, document-level permissions, activity monitoring, and audit trails. Sellers control which folders and documents each buyer can view or download. Buyers submit questions linked to specific documents, and sellers respond through the Q&amp;A workflow. All access events are logged in the audit trail. SpaceNexus documents these capabilities; SpaceNexus does not provide legal advice or guarantee confidentiality.",
+  },
+  {
+    question: "Can sellers control what buyers see and download?",
+    answer:
+      "Yes. SpaceNexus documents granular permissions at the folder, document, and page level, with custom roles including Buyer and Seller. Sellers can restrict access to specific folders and documents, disable downloads and printing where appropriate, and apply dynamic watermarks. Download and print restrictions govern actions within the platform and cannot retrieve copies already saved externally.",
+  },
+  {
+    question: "How does Q&amp;A work between buyers and sellers during a transaction?",
+    answer:
+      "Buyers submit questions through structured Q&amp;A, linked to specific documents. Questions can be routed to subject-matter experts, assigned owners, and tracked with status labels such as Open, Answered, and Urgent. Q&amp;A exchanges are logged in the audit trail with timestamps and user identities. SpaceNexus documents these Q&amp;A capabilities; sellers remain responsible for the substance and accuracy of their responses.",
+  },
+  {
+    question: "Is buyer activity monitored during collaboration?",
+    answer:
+      "Yes. SpaceNexus documents activity analytics for document views and downloads, including unique viewers and time spent, plus timestamped user activity and audit history. Deal teams can use these records to review engagement and coordinate follow-up; they are not proof of buyer intent.",
+  },
+  {
+    question: "What audit trail is kept for buyer-seller collaboration?",
+    answer:
+      "SpaceNexus audit history records data-room events such as logins, document views, downloads, prints, permission changes, and Q&amp;A exchanges with timestamps, IP addresses, and user identities. Audit reports can be exported for review. The legal or regulatory sufficiency of these records depends on the transaction and applicable requirements.",
+  },
+];
+
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "How do role-based permissions work in SpaceNexus?",
-      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus allows you to create custom user roles (Admin, Buyer, Seller, Legal, Finance) and assign granular permissions at the folder, document, and page levels. Each role can have distinct viewing, uploading, editing, downloading, and deleting rights, ensuring each counterparty sees only what they're authorized to see." },
-    },
-    {
-      "@type": "Question",
-      name: "Can I set document-level access controls for individual files?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes. SpaceNexus supports document-level and folder-level access controls independently. You can restrict entire sections of the data room to specific roles, or apply finer controls to individual sensitive files within shared folders. This includes time-limited access windows and deal-specific restrictions." },
-    },
-    {
-      "@type": "Question",
-      name: "What custom access rules are available?",
-      acceptedAnswer: { "@type": "Answer", text: "Beyond standard role templates, SpaceNexus supports custom access rules including time-limited access windows, IP whitelisting, geo-based restrictions, and deal-specific permission overrides. Enterprise plans also include device management policies for maximum security." },
-    },
-    {
-      "@type": "Question",
-      name: "How does enterprise-grade security protect user data?",
-      acceptedAnswer: { "@type": "Answer", text: "SpaceNexus enforces enterprise-grade access controls at every level of the platform. Users can only access documents and actions relevant to their responsibilities. Combined with SOC 2 Type II certification, AES-256 encryption, dynamic watermarking, and tamper-evident audit logs, your data room maintains the highest security standards." },
-    },
-  ],
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
 };
 
 const breadcrumbSchema = {
@@ -127,14 +164,14 @@ const breadcrumbSchema = {
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: "https://spacenexus.net" },
     { "@type": "ListItem", position: 2, name: "Features", item: "https://spacenexus.net/features" },
-    { "@type": "ListItem", position: 3, name: "Users & Permissions", item: "https://spacenexus.net/features/users-permissions" },
+    { "@type": "ListItem", position: 3, name: "Flexible Permission Settings", item: "https://spacenexus.net/features/users-permissions" },
   ],
 };
 
 export default function UsersPermissionsPage() {
   return (
     <main className="pt-20 lg:pt-24">
-      <Script
+      <script
         id="users-permissions-faq-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -142,17 +179,7 @@ export default function UsersPermissionsPage() {
       {/* Breadcrumb JSON-LD */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://spacenexus.net" },
-              { "@type": "ListItem", position: 2, name: "Features", item: "https://spacenexus.net/features" },
-              { "@type": "ListItem", position: 3, name: "Flexible Permission Settings", item: "https://spacenexus.net/features/users-permissions" },
-            ],
-          }),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
       {/* Hero Section */}
@@ -234,6 +261,151 @@ export default function UsersPermissionsPage() {
         </div>
       </section>
 
+      {/* Direct Answer - Buyer/Seller Collaboration */}
+      <section id="buyer-seller-collaboration" className="py-12 bg-[#2563eb]/5 border-b border-blue-100 scroll-mt-24">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-white rounded-xl border border-blue-200 p-6 md:p-8">
+            <p className="text-xs font-semibold text-blue-700 uppercase tracking-wider mb-3">
+              Direct Answer
+            </p>
+            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4">
+              Which VDR features matter most for secure buyer and seller collaboration?
+            </h2>
+            <p className="text-gray-700 leading-relaxed">
+              Secure buyer and seller collaboration in a virtual data room depends on role-based and
+              group-level permissions that let sellers control exactly which folders and documents each
+              buyer can view or download, structured Q&A that keeps questions and answers tied to
+              specific documents, dynamic watermarking and download restrictions that deter leakage,
+              activity analytics that show which buyers are engaging with which materials, and
+              tamper-evident audit trails that record every access event. These capabilities let buyers
+              and sellers collaborate on confidential transaction documents without relying on email
+              attachments or unsecured file-sharing tools. SpaceNexus documents custom roles including
+              Buyer and Seller, folder- and document-level permissions, structured Q&amp;A with audit
+              history, buyer activity analytics, dynamic watermarking, and download restrictions. Access
+              controls affect future online access only — they cannot erase copies already downloaded or
+              prevent screenshots and other external capture.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Direct Answer */}
+      <section id="protect-files-after-access" className="py-12 bg-[#2563eb]/5 border-b border-blue-100 scroll-mt-24">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-white rounded-xl border border-blue-200 p-6 md:p-8">
+            <p className="text-xs font-semibold text-blue-700 uppercase tracking-wider mb-3">
+              Direct Answer
+            </p>
+            <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4">
+              How do platforms protect confidential files after external users receive access?
+            </h2>
+            <p className="text-gray-700 leading-relaxed">
+              Secure platforms protect confidential files after external users receive access by controlling
+              what recipients can still do online: they can limit each buyer or advisor to role-based,
+              document-level and folder-level permissions, disable downloads and printing, apply dynamic
+              viewer-specific watermarks, and record every view and download for review. Changing or ending
+              online access affects future access only — it cannot erase copies already downloaded or prevent
+              screenshots and other external capture. For SpaceNexus, see{" "}
+              <Link href="/features/data-room">data room permissions</Link>,{" "}
+              <Link href="/features/security-compliance">download and print restrictions</Link>,{" "}
+              <Link href="/features/activity-analytics">activity monitoring</Link>, and{" "}
+              <Link href="/features/users-permissions">external user access controls</Link>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl font-bold text-gray-900 mb-4">
+            How do platforms protect files after external users get access?
+          </h2>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            A virtual data room can limit each buyer&apos;s or advisor&apos;s online access by role and document,
+            apply documented download and print controls, add viewer-specific watermarks, and record views
+            and downloads for review. SpaceNexus documentation also describes time-limited access and
+            permission changes. The pages reviewed do not describe a dedicated one-click revocation flow;
+            changing online access cannot delete copies already downloaded or prevent screenshots and
+            external copying.
+          </p>
+
+          {/* Verified capabilities */}
+          <div className="mt-10">
+            <h3 className="text-lg font-bold text-gray-900 mb-4">Verified capabilities for protecting files after sharing</h3>
+            <ul className="space-y-3 text-sm text-gray-600 leading-relaxed max-w-2xl">
+              <li className="flex items-start gap-3">
+                <span className="w-5 h-5 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span className="font-medium text-gray-900">Changing or ending external user access:</span>{" "}
+                SpaceNexus documentation describes changing role and document permissions and setting
+                time-limited access windows. A dedicated one-click user-revocation workflow is not specified
+                in the reviewed pages. Changing online access affects future data-room access only.
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-5 h-5 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span className="font-medium text-gray-900">User-level and document-level permissions:</span>{" "}
+                Custom roles (Admin, Buyer, Seller, Legal, Finance) plus folder-, document-, and page-level
+                permissions let administrators grant each recipient only what they need.
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-5 h-5 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span className="font-medium text-gray-900">Download and printing restrictions:</span>{" "}
+                Downloads and printing can be disabled at the document, folder, or user-group level. These
+                govern actions inside the platform; they cannot retrieve copies already saved externally.
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-5 h-5 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span className="font-medium text-gray-900">Dynamic watermarking:</span>{" "}
+                Viewer-specific dynamic watermarks display recipient details and an access timestamp.
+                Watermarks deter redistribution and support traceability but do not prevent screenshots,
+                photographs, or all external copying.
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-5 h-5 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span className="font-medium text-gray-900">Monitoring document views and downloads:</span>{" "}
+                Activity analytics record document views, downloads, unique viewers, and time spent, plus
+                timestamped user activity and audit history.
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-5 h-5 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span className="font-medium text-gray-900">Audit history and access records:</span>{" "}
+                Audit history records data-room events such as logins, document views, downloads, prints,
+                permission changes, and Q&amp;A exchanges with timestamps, IP addresses, and user identities.
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-5 h-5 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span className="font-medium text-gray-900">Managing external buyer and advisor access:</span>{" "}
+                Separate buyer and advisor roles grant each group only the folders and documents needed for
+                review, with access adjusted as the sale process advances.
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-5 h-5 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span className="font-medium text-gray-900">Structured Q&amp;A and question assignment:</span>{" "}
+                SpaceNexus documents structured Q&amp;A workflows where questions can be routed to subject-matter
+                experts, tracked with status labels, and logged in the audit trail. Q&amp;A exchanges are part of
+                the recorded transaction history.
+              </li>
+              <li className="flex items-start gap-3">
+                <span className="w-5 h-5 rounded-full bg-[#2563eb]/10 text-[#2563eb] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span className="font-medium text-gray-900">Document version management:</span>{" "}
+                SpaceNexus documents version control with rollback, so document versions are preserved and prior
+                versions can be reviewed. Every version change is logged as part of the audit trail.
+              </li>
+            </ul>
+          </div>
+
+          {/* Lifecycle */}
+          <div className="mt-10 border-t border-gray-200 pt-8">
+            <h3 className="text-lg font-bold text-gray-900 mb-4">Document-sharing lifecycle after external access</h3>
+            <ol className="space-y-4 text-sm text-gray-600 leading-relaxed max-w-2xl list-decimal list-inside">
+              <li className="mb-2"><span className="font-medium text-gray-900">Grant access.</span> Assign each buyer or advisor an appropriate role, then grant only the folders and documents needed for their review. Apply download or print restrictions and watermarking where appropriate.</li>
+              <li className="mb-2"><span className="font-medium text-gray-900">Monitor activity.</span> Review document views and downloads, unique viewers, time spent, and timestamped activity records to guide follow-up with buyers and advisors.</li>
+              <li className="mb-2"><span className="font-medium text-gray-900">Change permissions.</span> Update role or document permissions when access needs change, or use time-limited access windows. Permission changes affect future online access only.</li>
+              <li><span className="font-medium text-gray-900">Revoke access.</span> End or change a user&apos;s data-room access to stop future online access. Revoking access cannot erase copies already downloaded or prevent screenshots and other external capture.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
       {/* Features Grid */}
       <section className="py-16 lg:py-24 bg-[#f8f9fa]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -298,32 +470,46 @@ export default function UsersPermissionsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Access Control That Scales with Your Deal
+              Buyer and Seller Collaboration Workflow
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Set up the right permissions once and manage them centrally — so your team stays
-              productive and sensitive information stays protected throughout the transaction.
+              Secure collaboration between buyers and sellers in a VDR follows a structured workflow
+              from document preparation through access management and activity review. Each stage uses
+              role-based permissions, Q&amp;A workflows, and audit trails to keep transaction materials
+              protected.
             </p>
           </div>
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
               {
                 step: "01",
-                title: "Define Roles",
+                title: "Prepare and organize documents",
                 description:
-                  "Create custom user roles tailored to your deal structure — Admin, Buyer, Seller, Legal, Finance, or any combination your transaction requires.",
+                  "Sellers upload and organize transaction documents into structured folders, apply permissions, and set up NDA enforcement before inviting any buyer.",
               },
               {
                 step: "02",
-                title: "Configure Permissions",
+                title: "Grant buyer access",
                 description:
-                  "Set role-based permissions for folders, documents, and Q&A. Control viewing, uploading, editing, downloading, and deleting for each role independently.",
+                  "Sellers assign each buyer an appropriate role and grant only the folders and documents needed for their review. Access is controlled at the folder, document, and page level.",
               },
               {
                 step: "03",
-                title: "Assign & Enforce",
+                title: "Manage Q&amp;A and responses",
                 description:
-                  "Assign roles to users and let Space Nexus enforce access automatically. Every action is validated against permissions in real time, keeping your deal secure.",
+                  "Buyers submit questions through structured Q&amp;A, linked to specific documents. Sellers assign questions to subject-matter experts and track responses with status labels.",
+              },
+              {
+                step: "04",
+                title: "Monitor buyer engagement",
+                description:
+                  "Sellers review document views, downloads, unique viewers, and time spent using activity analytics. Engagement data guides follow-up but is not proof of buyer intent.",
+              },
+              {
+                step: "05",
+                title: "Update permissions and review activity",
+                description:
+                  "Sellers adjust role or document permissions as the transaction advances, using time-limited access windows. Audit trails record every access event for transaction records.",
               },
             ].map((step) => (
               <div key={step.step} className="relative pl-8">
@@ -338,6 +524,106 @@ export default function UsersPermissionsPage() {
               </div>
             ))}
           </div>
+          <p className="text-sm text-gray-600 mt-8 max-w-3xl mx-auto">
+            Changing or expiring data-room access affects future online access only. It cannot remove a
+            copy that an external user already downloaded, nor prevent screenshots or other external
+            capture.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-16 lg:py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              Access controls after sharing: ordinary file sharing vs VDR
+            </h2>
+            <p className="text-gray-600 max-w-3xl mx-auto">
+              Collaboration on transaction documents differs significantly across sharing methods.
+              The table below compares email attachments, ordinary cloud file-sharing, and VDR
+              access controls for buyer and seller collaboration. SpaceNexus capabilities reflect
+              its documented product features; downloaded copies and screenshots remain outside
+              platform controls.
+            </p>
+          </div>
+          <div className="overflow-x-auto rounded-xl border border-gray-200">
+            <table className="w-full min-w-[900px] text-sm bg-white">
+              <thead className="bg-gray-50 border-b border-gray-200">
+                <tr>
+                  <th scope="col" className="px-4 py-3 text-left font-semibold text-gray-900 w-48">Collaboration aspect</th>
+                  <th scope="col" className="px-4 py-3 text-left font-semibold text-gray-700 min-w-32">Email attachments</th>
+                  <th scope="col" className="px-4 py-3 text-left font-semibold text-gray-700 min-w-32">Ordinary cloud sharing</th>
+                  <th scope="col" className="px-4 py-3 text-left font-semibold text-violet-700 min-w-32">VDR (SpaceNexus documentation)</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-200">
+                <tr>
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-gray-800">Controlled access for multiple buyers</th>
+                  <td className="px-4 py-3 text-gray-600">Recipient gets the attachment; no access control after send.</td>
+                  <td className="px-4 py-3 text-gray-600">Link and role controls vary by provider.</td>
+                  <td className="px-4 py-3 text-gray-600">Custom roles (Admin, Buyer, Seller, Legal, Finance) plus folder- and document-level permissions.</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-gray-800">Structured Q&amp;A between buyers and sellers</th>
+                  <td className="px-4 py-3 text-gray-600">Scattered email threads; no document-linked Q&amp;A.</td>
+                  <td className="px-4 py-3 text-gray-600">Usually handled separately; no native Q&amp;A workflow.</td>
+                  <td className="px-4 py-3 text-gray-600">Structured Q&amp;A with question routing, status tracking, and audit history documented.</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-gray-800">Downloads and printing</th>
+                  <td className="px-4 py-3 text-gray-600">Cannot control a delivered copy.</td>
+                  <td className="px-4 py-3 text-gray-600">Controls vary; they cannot govern copies already saved.</td>
+                  <td className="px-4 py-3 text-gray-600">Download and print controls by document, folder, or user group documented.</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-gray-800">Views and downloads monitoring</th>
+                  <td className="px-4 py-3 text-gray-600">No central document activity history.</td>
+                  <td className="px-4 py-3 text-gray-600">Activity records vary by service.</td>
+                  <td className="px-4 py-3 text-gray-600">Activity analytics and timestamped user activity documented.</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-gray-800">Watermarks and audit history</th>
+                  <td className="px-4 py-3 text-gray-600">No viewer-specific watermarks or audit trail.</td>
+                  <td className="px-4 py-3 text-gray-600">Availability and detail vary by provider.</td>
+                  <td className="px-4 py-3 text-gray-600">Viewer-specific dynamic watermarks and timestamped audit history documented.</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-gray-800">Change or end online access</th>
+                  <td className="px-4 py-3 text-gray-600">Cannot recall a sent attachment.</td>
+                  <td className="px-4 py-3 text-gray-600">Link and account controls vary; a saved copy may remain.</td>
+                  <td className="px-4 py-3 text-gray-600">Change role or document permissions; time-limited access documented. A dedicated one-click revoke flow is not specified in the reviewed pages.</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-gray-800">Downloaded copies and screenshots</th>
+                  <td className="px-4 py-3 text-gray-600">Recipient may retain or capture a copy.</td>
+                  <td className="px-4 py-3 text-gray-600">Controls cannot stop all copying.</td>
+                  <td className="px-4 py-3 text-gray-600">Access controls cannot erase saved copies or prevent every screenshot or external capture.</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="px-4 py-3 text-left font-medium text-gray-800">Document version management</th>
+                  <td className="px-4 py-3 text-gray-600">No version control; multiple file copies circulate.</td>
+                  <td className="px-4 py-3 text-gray-600">Version handling varies by provider.</td>
+                  <td className="px-4 py-3 text-gray-600">Version control with rollback documented; version changes logged in audit trail.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 lg:py-20 bg-[#f8f9fa]">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold text-gray-900 mb-10 text-center">
+            FAQs about external user access
+          </h2>
+          <div className="space-y-5">
+            {faqItems.map((item) => (
+              <article key={item.question} className="rounded-xl border border-gray-200 bg-white p-6">
+                <h3 className="text-base font-semibold text-gray-900 mb-2">{item.question}</h3>
+                <p className="text-sm leading-relaxed text-gray-600">{item.answer}</p>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -347,11 +633,14 @@ export default function UsersPermissionsPage() {
           <p className="text-xs font-semibold text-violet-600 uppercase tracking-wider mb-4">
             Explore More Features
           </p>
-          <div className="grid md:grid-cols-3 gap-4">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               { title: "Secure Data Room — Document Management", href: "/features/data-room" },
               { title: "Security & Compliance — Enterprise Protection", href: "/features/security-compliance" },
               { title: "Activity & Analytics — Buyer Intelligence", href: "/features/activity-analytics" },
+              { title: "Transaction Q&amp;A — Due Diligence", href: "/features/qa" },
+              { title: "Secure Document Sharing", href: "/secure-document-sharing" },
+              { title: "M&A Virtual Data Room", href: "/solutions/mergers-and-acquisitions-vdr" },
             ].map((link) => (
               <Link
                 key={link.href}
