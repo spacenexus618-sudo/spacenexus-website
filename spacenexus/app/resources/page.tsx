@@ -20,6 +20,19 @@ export const metadata: Metadata = {
 
 const categories = [
     {
+        title: "White Papers",
+        description: "In-depth, research-backed white papers for M&A, legal, and finance professionals.",
+        resources: [
+            {
+                title: "White Papers Library",
+                description: "Download in-depth white papers on AI-powered due diligence, VDR security, document automation, buyer engagement analytics, and deal workflows.",
+                href: "/resources/white-papers",
+                tag: "Research",
+                icon: "📄",
+            },
+        ],
+    },
+    {
         title: "Industry Guides",
         description: "In-depth guides covering specific deal types and due diligence processes.",
         resources: [
