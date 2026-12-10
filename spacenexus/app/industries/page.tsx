@@ -6,13 +6,27 @@ import AnswerBlock from "../components/AnswerBlock";
 
 export const metadata: Metadata = {
   title: "Industries — VDR Solutions by Sector",
-  description: "Explore virtual data room workflows and evaluation considerations for investment banking, private equity, legal, real estate, life sciences, technology, and energy transactions.",
+  description: "Explore virtual data room workflows and evaluation considerations across supply chains, manufacturing, transportation, warehousing, rail logistics, mining, oil & gas, ports, road traffic, passenger terminals, business processes, asset management, marketing, social processes, defense, and transaction-oriented sectors.",
   keywords: [
     "VDR industry solutions",
     "virtual data room by industry",
     "data room sector solutions",
     "industry-specific VDR",
-    "M&A data room industries",
+    "supply chain data room",
+    "manufacturing data room",
+    "transportation data room",
+    "warehouse operations data room",
+    "rail logistics data room",
+    "mining and metals data room",
+    "oil and gas data room",
+    "ports and terminals data room",
+    "road traffic data room",
+    "passenger terminals data room",
+    "business processes data room",
+    "asset management data room",
+    "marketing data room",
+    "social processes data room",
+    "defense data room",
   ],
   alternates: {
     canonical: "https://spacenexus.net/industries",
@@ -20,7 +34,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Industries — VDR Solutions by Sector | SpaceNexus",
     description:
-      "Explore virtual data room workflows and evaluation considerations for investment banking, private equity, legal, real estate, life sciences, technology, and energy transactions.",
+      "Explore virtual data room workflows and evaluation considerations across supply chains, manufacturing, transportation, warehousing, rail logistics, mining, oil & gas, ports, road traffic, passenger terminals, business processes, asset management, marketing, social processes, defense, and transaction-oriented sectors.",
     url: "https://spacenexus.net/industries",
     type: "website",
   },
@@ -203,6 +217,336 @@ const industries = [
     ),
     color: "indigo",
   },
+  {
+    name: "Supply Chains",
+    href: "/industries/supply-chains",
+    description:
+      "Review document-sharing and diligence considerations across logistics, procurement, and end-to-end supply chain transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M3 12.75c0 1.268.48 2.438 1.242 3.293.79.89 1.858 1.395 3.007 1.395h.014c1.134 0 2.202-.504 2.993-1.395C10.678 15.188 11.16 14.017 11.25 12.75c0-1.268-.482-2.438-1.243-3.293-.79-.89-1.858-1.395-3.007-1.395h-.014c-1.134 0-2.202.504-2.993 1.395C2.482 10.312 2 11.483 2 12.75zM16.5 6.75c0-1.268.482-2.438 1.243-3.293.79-.89 1.858-1.395 3.007-1.395h.014c1.134 0 2.202.504 2.993 1.395.79.89 1.243 2.025 1.243 3.293s-.482 2.438-1.243 3.293c-.79.89-1.858 1.395-3.007 1.395h-.014c-1.134 0-2.202-.504-2.993-1.395-.761-.855-1.243-2.025-1.243-3.293zM21 12.75c0 1.268-.48 2.438-1.242 3.293-.79.89-1.858 1.395-3.007 1.395h-.014c-1.134 0-2.202-.504-2.993-1.395C13.322 15.188 12.84 14.017 12.75 12.75c0-1.268.482-2.438 1.243-3.293.79-.89 1.858-1.395 3.007-1.395h.014c1.134 0 2.202.504 2.993 1.395C20.518 10.312 21 11.483 21 12.75z"
+        />
+      </svg>
+    ),
+    color: "slate",
+  },
+  {
+    name: "Manufacturing",
+    href: "/industries/manufacturing",
+    description:
+      "Explore document workflows for manufacturing plant acquisitions, supplier agreements, and industrial equipment transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M13 10V3L4 14h7v7l9-11h-7z"
+        />
+      </svg>
+    ),
+    color: "gray",
+  },
+  {
+    name: "Transportation",
+    href: "/industries/transportation",
+    description:
+      "Review document access and review needs across freight, fleet, and transportation company transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M4 16.5V13.75c0-.621.778-1.125 1.75-1.125h.213c2.227 0 3.227 1.014 3.227 1.125v2.75c0 .621-.778 1.125-1.75 1.125h-.213c-.972 0-1.75-.504-1.75-1.125zM12 7.25c.227 0 .42.091.557.23l.222.222a1 1 0 011.444 0l2.556 2.556c.39.39.39 1.024 0 1.414a1 1 0 01-1.414 0l-.222-.222a1 1 0 00-1.444 0L10 9.922a1 1 0 00-.444-.23c-.227 0-.42-.091-.557-.23l-2.5-2.5c-.39-.39-.39-1.024 0-1.414A1 1 0 017.5 4.75c.227 0 .42.091.557.23L10 7.25z"
+        />
+      </svg>
+    ),
+    color: "zinc",
+  },
+  {
+    name: "Warehouse Operations",
+    href: "/industries/warehouse-operations",
+    description:
+      "Explore document-sharing considerations for warehouse acquisitions, logistics-center transactions, and inventory operations.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M13 10V3L4 14h7v7l9-11h-7z"
+        />
+      </svg>
+    ),
+    color: "stone",
+  },
+  {
+    name: "Rail Logistics",
+    href: "/industries/rail-logistics",
+    description:
+      "Review diligence topics for rail operator transactions, freight corridors, and infrastructure agreements.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+        />
+      </svg>
+    ),
+    color: "red",
+  },
+  {
+    name: "Mining & Metals",
+    href: "/industries/mining-metals",
+    description:
+      "Explore document workflows for mining assets, mineral rights, and metals processing transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+        />
+      </svg>
+    ),
+    color: "green",
+  },
+  {
+    name: "Oil & Gas",
+    href: "/industries/oil-gas",
+    description:
+      "Review document-sharing and compliance needs across oil, gas, and energy-resource transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+        />
+      </svg>
+    ),
+    color: "lime",
+  },
+  {
+    name: "Ports & Terminals",
+    href: "/industries/ports-terminals",
+    description:
+      "Explore document workflows for port authority transactions, terminal concessions, and maritime logistics.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21-3.582 4-8 4S0 9.21 0 7V7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 0c0-2.21-3.582-4-8-4S0 9.21 0 7V7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 0c0 2.21-3.582 4-8 4S4 9.21 4 7z"
+        />
+      </svg>
+    ),
+    color: "yellow",
+  },
+  {
+    name: "Road Traffic",
+    href: "/industries/road-traffic",
+    description:
+      "Review diligence considerations for road infrastructure, tolling, and traffic-management transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M9 17v-2m0 0V5m0 7h6m-6 0h.01M9 16h.01"
+        />
+      </svg>
+    ),
+    color: "fuchsia",
+  },
+  {
+    name: "Passenger Terminals",
+    href: "/industries/passenger-terminals",
+    description:
+      "Explore document-sharing needs for airport terminal, station, and transit-hub concession transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+        />
+      </svg>
+    ),
+    color: "pink",
+  },
+  {
+    name: "Business Processes",
+    href: "/industries/business-processes",
+    description:
+      "Review process-documentation and workflow-review considerations across operational transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"
+        />
+      </svg>
+    ),
+    color: "violet",
+  },
+  {
+    name: "Asset Management",
+    href: "/industries/asset-management",
+    description:
+      "Explore document workflows for asset fund transactions, portfolio reporting, and investor reporting.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+        />
+      </svg>
+    ),
+    color: "teal",
+  },
+  {
+    name: "Marketing",
+    href: "/industries/marketing",
+    description:
+      "Review document-sharing and campaign-documentation considerations for marketing-agency transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+        />
+      </svg>
+    ),
+    color: "sky",
+  },
+  {
+    name: "Social Processes",
+    href: "/industries/social-processes",
+    description:
+      "Explore document-sharing considerations for community, membership, and social-impact transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+        />
+      </svg>
+    ),
+    color: "orange",
+  },
+  {
+    name: "Defense",
+    href: "/industries/defense",
+    description:
+      "Review document-handling and security considerations for defense and government contracting transactions.",
+    icon: (
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={1.5}
+          d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+        />
+      </svg>
+    ),
+    color: "cyan",
+  },
 ];
 
 const colorClasses: Record<
@@ -237,6 +581,71 @@ const colorClasses: Record<
     text: "text-indigo-600",
     border: "border-indigo-200",
   },
+  slate: {
+    bg: "bg-slate-50",
+    text: "text-slate-600",
+    border: "border-slate-200",
+  },
+  gray: {
+    bg: "bg-gray-50",
+    text: "text-gray-600",
+    border: "border-gray-200",
+  },
+  zinc: {
+    bg: "bg-zinc-50",
+    text: "text-zinc-600",
+    border: "border-zinc-200",
+  },
+  stone: {
+    bg: "bg-stone-50",
+    text: "text-stone-600",
+    border: "border-stone-200",
+  },
+  red: {
+    bg: "bg-red-50",
+    text: "text-red-600",
+    border: "border-red-200",
+  },
+  green: {
+    bg: "bg-green-50",
+    text: "text-green-600",
+    border: "border-green-200",
+  },
+  lime: {
+    bg: "bg-lime-50",
+    text: "text-lime-600",
+    border: "border-lime-200",
+  },
+  yellow: {
+    bg: "bg-yellow-50",
+    text: "text-yellow-600",
+    border: "border-yellow-200",
+  },
+  fuchsia: {
+    bg: "bg-fuchsia-50",
+    text: "text-fuchsia-600",
+    border: "border-fuchsia-200",
+  },
+  pink: {
+    bg: "bg-pink-50",
+    text: "text-pink-600",
+    border: "border-pink-200",
+  },
+  violet: {
+    bg: "bg-violet-50",
+    text: "text-violet-600",
+    border: "border-violet-200",
+  },
+  teal: {
+    bg: "bg-teal-50",
+    text: "text-teal-600",
+    border: "border-teal-200",
+  },
+  sky: {
+    bg: "bg-sky-50",
+    text: "text-sky-600",
+    border: "border-sky-200",
+  },
 };
 
 const serviceSchema = {
@@ -265,7 +674,7 @@ const breadcrumbSchema = {
 const faqs = [
   {
     question: "Which industries are covered by these guides?",
-    answer: "The guides cover investment banking, private equity, venture capital, law firms, corporate development, life sciences, technology, real estate, and energy-related transactions. They describe common workflows, not a guarantee of product fit.",
+    answer: "The guides cover investment banking, private equity, venture capital, law firms, corporate development, life sciences, technology, real estate, energy, supply chains, manufacturing, transportation, warehousing, rail logistics, mining, oil & gas, ports, road traffic, passenger terminals, business processes, asset management, marketing, social processes, and defense. They describe common workflows, not a guarantee of product fit.",
   },
   {
     question: "Does SpaceNexus provide industry-specific templates?",
@@ -348,7 +757,7 @@ export default function IndustriesPage() {
         </div>
       </section>
 
-      <AnswerBlock text="SpaceNexus publishes guides to virtual data room workflows across investment banking, private equity, venture capital, legal, corporate development, and other transaction contexts. The guides help teams identify what to evaluate; confirm product capabilities, security evidence, and terms directly." />
+      <AnswerBlock text="SpaceNexus publishes guides to virtual data room workflows across investment banking, private equity, venture capital, legal, corporate development, life sciences, technology, real estate, energy, supply chains, manufacturing, transportation, warehousing, rail logistics, mining, oil & gas, ports, road traffic, passenger terminals, business processes, asset management, marketing, social processes, and defense. The guides help teams identify what to evaluate; confirm product capabilities, security evidence, and terms directly." />
 
       {/* Industries Grid */}
       <section className="py-16 lg:py-24 bg-[#f8f9fa]">

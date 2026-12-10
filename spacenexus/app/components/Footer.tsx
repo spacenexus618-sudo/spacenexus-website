@@ -34,6 +34,7 @@ const footerColumns: FooterColumn[] = [
       { name: "Settings", href: "/features/settings" },
       { name: "Support", href: "/features/support" },
       { name: "Pricing", href: "/pricing" },
+      { name: "Purchase", href: "/purchase" },
       { name: "Lead Generation", href: "/lead-generation" },
     ],
   },
@@ -108,6 +109,7 @@ const footerColumns: FooterColumn[] = [
       { name: "DD Checklist", href: "/checklists/due-diligence-checklist" },
       { name: "Investor DD Checklist", href: "/checklists/investor-data-room" },
       { name: "Templates", href: "/checklists/templates" },
+      { name: "Training & Events", href: "/resources/training-events" },
       { name: "Video Tutorials", href: "/tutorials" },
       { name: "Setup Walkthrough", href: "/tutorials/data-room-setup-walkthrough" },
       { name: "Managing Bidder Access", href: "/tutorials/managing-bidder-access" },
@@ -127,6 +129,9 @@ const footerColumns: FooterColumn[] = [
       { name: "Startup Case Studies", href: "/startup-fundraising-case-studies" },
       { name: "Reviews", href: "/reviews" },
       { name: "NPL Guide", href: "/resources/npl-guide" },
+      { name: "White Papers", href: "/resources/white-papers" },
+      { name: "Academia", href: "/resources/academia" },
+      { name: "Articles", href: "/resources/articles" },
     ],
   },
   {
@@ -208,6 +213,7 @@ const footerColumns: FooterColumn[] = [
   {
     title: "Company",
     links: [
+      { name: "Help Center", href: "/help" },
       { name: "About", href: "/about" },
       { name: "Newsroom", href: "/newsroom" },
       { name: "Careers", href: "/careers" },

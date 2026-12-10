@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { route: "/pricing", priority: 0.9, changeFrequency: "monthly" as const },
     { route: "/security", priority: 0.8, changeFrequency: "monthly" as const },
     { route: "/about", priority: 0.7, changeFrequency: "monthly" as const },
+    { route: "/help", priority: 0.8, changeFrequency: "monthly" as const },
     { route: "/blog", priority: 0.9, changeFrequency: "weekly" as const },
     // Phase 2: Content Strategy pages
     { route: "/glossary", priority: 0.8, changeFrequency: "monthly" as const },

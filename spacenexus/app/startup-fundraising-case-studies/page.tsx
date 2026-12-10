@@ -346,7 +346,7 @@ export default function StartupFundraisingCaseStudiesPage() {
                         </div>
                         <div className="space-y-8">
                             {caseStudies.map((cs, i) => (
-                                <article key={i} className="bg-gradient-to-br from-white to-[#f8f9fa] rounded-2xl border border-gray-200 p-7 lg:p-8 shadow-sm">
+                                <article id={`case-study-${i + 1}`} key={i} className="scroll-mt-28 bg-gradient-to-br from-white to-[#f8f9fa] rounded-2xl border border-gray-200 p-7 lg:p-8 shadow-sm">
                                     <div className="flex flex-col lg:flex-row lg:items-start gap-6 mb-6">
                                         <div className="shrink-0 lg:w-48">
                                             <div className="text-xs font-bold text-[#2563eb] uppercase tracking-wider mb-1">Case Study {String(i + 1).padStart(2, "0")}</div>

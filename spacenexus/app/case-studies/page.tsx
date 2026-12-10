@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import Script from "next/script";
 import LastUpdated from "../components/LastUpdated";
+import CaseStudyExplorer, { type CaseStudyPreview } from "./CaseStudyExplorer";
 
 export const metadata: Metadata = {
     title: "Case Studies — Client Success Stories | SpaceNexus",
@@ -18,32 +19,102 @@ export const metadata: Metadata = {
     },
 };
 
-const categories = [
+const caseStudyPreviews: CaseStudyPreview[] = [
     {
-        title: "Startup Fundraising",
-        description: "How startups from pre-seed to Series C used SpaceNexus to raise capital with confidence.",
-        tag: "Fundraising",
-        href: "/case-studies/startup-fundraising",
-        icon: "🚀",
-        stat: "6 rounds",
-        highlights: [
-            "Pre-seed through Series C rounds",
-            "Stealth-mode AI company case study",
-            "Investor engagement analytics in action",
-        ],
+        title: "Enterprise SaaS Strategic Acquisition",
+        industry: "Enterprise SaaS",
+        group: "M&A Transactions",
+        description: "A multi-country acquisition required buy-side diligence across technology, customer contracts, intellectual property, and international employment records.",
+        outcome: "The deal closed ahead of its original 12-week target.",
+        href: "/m-a-case-studies#case-study-1",
     },
     {
-        title: "M&A Transactions",
-        description: "How deal teams ran sell-side and buy-side M&A processes with secure data rooms.",
-        tag: "M&A",
-        href: "/ma-case-studies",
-        icon: "🤝",
-        stat: "6 deals",
-        highlights: [
-            "Enterprise SaaS to Real Estate deals",
-            "Cross-border transaction workflows",
-            "Bidder management and Q&A at scale",
-        ],
+        title: "Healthcare & Life Sciences Cross-Border Acquisition",
+        industry: "Healthcare & Life Sciences",
+        group: "M&A Transactions",
+        description: "A cross-border acquisition involved clinical trial data, regulatory submissions, and regional data residency requirements.",
+        outcome: "GDPR and FDA requirements were met simultaneously, with zero data residency incidents.",
+        href: "/m-a-case-studies#case-study-2",
+    },
+    {
+        title: "Private Equity Industrial Buyout",
+        industry: "Private Equity",
+        group: "M&A Transactions",
+        description: "A middle-market buyout ran parallel buy-side and debt-syndicate diligence processes with separate access controls.",
+        outcome: "Both diligence processes ran in parallel, and debt financing closed ahead of the buy-side close.",
+        href: "/m-a-case-studies#case-study-3",
+    },
+    {
+        title: "AI Growth Round and Secondary Tender",
+        industry: "Technology / AI",
+        group: "M&A Transactions",
+        description: "A late-stage AI company coordinated primary growth investment and a secondary tender offer in parallel.",
+        outcome: "The primary and secondary processes closed simultaneously, and the tender offer was oversubscribed.",
+        href: "/m-a-case-studies#case-study-4",
+    },
+    {
+        title: "Consumer & Retail Carve-Out Divestiture",
+        industry: "Consumer & Retail",
+        group: "M&A Transactions",
+        description: "A carve-out sale involved separating deal documents from parent-company materials while managing competing bidders and TSA records.",
+        outcome: "The deal closed above the initial bid from the winning buyer.",
+        href: "/m-a-case-studies#case-study-5",
+    },
+    {
+        title: "Commercial Real Estate Portfolio Acquisition",
+        industry: "Real Estate",
+        group: "M&A Transactions",
+        description: "A multi-property acquisition organized title, environmental, lease, tenant, and zoning diligence across separate property workspaces.",
+        outcome: "Per-property diligence finished in roughly half the industry average.",
+        href: "/m-a-case-studies#case-study-6",
+    },
+    {
+        title: "AI Infrastructure Seed Round",
+        industry: "AI Infrastructure",
+        group: "Startup Fundraising",
+        description: "A first-time founder prepared an investor data room and coordinated diligence during a time-sensitive seed round.",
+        outcome: "The round closed in 8 weeks against a 12-week target, with three term sheets by week 6.",
+        href: "/startup-fundraising-case-studies#case-study-1",
+    },
+    {
+        title: "Healthcare SaaS Series A",
+        industry: "Healthcare & Life Sciences",
+        group: "Startup Fundraising",
+        description: "A Series A process shared customer contracts, HIPAA documentation, and security reports with eight interested funds.",
+        outcome: "The Series A closed at 2× oversubscription and 40% above the initial target.",
+        href: "/startup-fundraising-case-studies#case-study-2",
+    },
+    {
+        title: "Developer Tools Series B",
+        industry: "Developer Tools",
+        group: "Startup Fundraising",
+        description: "A growth round coordinated commercial diligence on customer cohorts, churn, expansion metrics, and international plans.",
+        outcome: "Data room management fell from 20+ hours to 8 hours per week, and the round closed 6 weeks early.",
+        href: "/startup-fundraising-case-studies#case-study-3",
+    },
+    {
+        title: "Climate Tech Bridge Round",
+        industry: "Climate Tech",
+        group: "Startup Fundraising",
+        description: "A bridge round gave existing investors a shared diligence room with materials tailored to their different requirements.",
+        outcome: "The bridge round closed in 3 weeks and extended runway by 12 months.",
+        href: "/startup-fundraising-case-studies#case-study-4",
+    },
+    {
+        title: "Fintech Strategic Investment",
+        industry: "Fintech",
+        group: "Startup Fundraising",
+        description: "A Series C and strategic investment process used separate permissions and audit trails for each investor group.",
+        outcome: "Both rounds closed, with total capital raised 40% above the original Series C target.",
+        href: "/startup-fundraising-case-studies#case-study-5",
+    },
+    {
+        title: "Enterprise AI Stealth Fundraise",
+        industry: "Enterprise AI",
+        group: "Startup Fundraising",
+        description: "A stealth-mode company shared proprietary technical and commercial materials with selected investors under restricted access.",
+        outcome: "Both rounds closed while the company maintained stealth and reported zero confidentiality incidents.",
+        href: "/startup-fundraising-case-studies#case-study-6",
     },
 ];
 
@@ -52,8 +123,8 @@ const itemListSchema = {
     "@type": "ItemList",
     name: "SpaceNexus Case Studies",
     description: "Real-world client success stories across startup fundraising and M&A transactions.",
-    numberOfItems: categories.length,
-    itemListElement: categories.map((c, i) => ({
+    numberOfItems: caseStudyPreviews.length,
+    itemListElement: caseStudyPreviews.map((c, i) => ({
         "@type": "ListItem",
         position: i + 1,
         name: c.title,
@@ -90,73 +161,9 @@ export default function CaseStudiesIndexPage() {
                 </div>
             </section>
 
-            <section className="py-16">
-                <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid md:grid-cols-2 gap-8">
-                        {categories.map((cat, i) => (
-                            <Link
-                                key={i}
-                                href={cat.href}
-                                className="group block bg-white rounded-2xl border border-gray-200 p-8 hover:border-[#2563eb] hover:shadow-lg transition-all"
-                            >
-                                <div className="flex items-start gap-4 mb-5">
-                                    <div className="shrink-0 w-16 h-16 rounded-2xl bg-blue-50 flex items-center justify-center text-4xl">
-                                        {cat.icon}
-                                    </div>
-                                    <div className="flex-1 min-w-0">
-                                        <span className="text-xs font-semibold text-[#2563eb] uppercase tracking-wider">{cat.tag}</span>
-                                        <h2 className="text-2xl font-bold text-gray-900 group-hover:text-[#2563eb] transition-colors mt-1">{cat.title}</h2>
-                                    </div>
-                                </div>
-                                <p className="text-sm text-gray-600 leading-relaxed mb-4">{cat.description}</p>
-                                <div className="flex items-center gap-2 text-xs text-gray-600 mb-4">
-                                    <span className="font-semibold text-[#2563eb]">{cat.stat}</span>
-                                    <span>·</span>
-                                    <span>Read full stories →</span>
-                                </div>
-                                <ul className="space-y-1.5">
-                                    {cat.highlights.map((h, j) => (
-                                        <li key={j} className="flex items-start gap-2 text-xs text-gray-600">
-                                            <span className="text-[#2563eb] shrink-0 mt-0.5">✓</span>
-                                            <span>{h}</span>
-                                        </li>
-                                    ))}
-                                </ul>
-                            </Link>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            <section className="py-14 bg-white border-t border-gray-100">
-                <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <p className="text-xs font-semibold text-[#2563eb] uppercase tracking-wider mb-4">More Resources</p>
-                    <h2 className="text-2xl font-bold text-gray-900 mb-6">Explore related content</h2>
-                    <div className="grid md:grid-cols-3 gap-4">
-                        <Link href="/resources" className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all">
-                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">Resources</p>
-                            <h3 className="text-sm font-semibold text-gray-900 group-hover:text-[#2563eb] transition-colors leading-snug">Browse resources →</h3>
-                            <p className="text-xs text-gray-600 mt-2">Guides, templates, and industry research.</p>
-                        </Link>
-                        <Link href="/blog" className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all">
-                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">Blog</p>
-                            <h3 className="text-sm font-semibold text-gray-900 group-hover:text-[#2563eb] transition-colors leading-snug">Read our blog →</h3>
-                            <p className="text-xs text-gray-600 mt-2">M&A insights and industry trends.</p>
-                        </Link>
-                        <Link href="/demo" className="group block bg-white rounded-xl border border-gray-200 p-5 hover:border-[#2563eb]/40 hover:shadow-md transition-all">
-                            <p className="text-xs font-semibold text-[#2563eb] mb-2 uppercase tracking-wider">Demo</p>
-                            <h3 className="text-sm font-semibold text-gray-900 group-hover:text-[#2563eb] transition-colors leading-snug">Request a demo →</h3>
-                            <p className="text-xs text-gray-600 mt-2">See SpaceNexus in action.</p>
-                        </Link>
-                    </div>
-                </div>
-            </section>
-
-            <section className="py-16 bg-gradient-to-br from-[#1e3a8a] to-[#2563eb]">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Want to be our next success story?</h2>
-                    <p className="text-blue-100 text-lg mb-8 max-w-2xl mx-auto">Join hundreds of deal teams using SpaceNexus to close faster. Set up your data room in under 24 hours.</p>
-                    <Link href="/demo" className="inline-flex items-center px-8 py-3.5 bg-white text-[#2563eb] font-semibold rounded-full hover:bg-blue-50 transition-colors">Request a demo →</Link>
+            <section className="py-12 sm:py-16">
+                <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+                    <CaseStudyExplorer studies={caseStudyPreviews} />
                 </div>
             </section>
         
