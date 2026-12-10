@@ -67,11 +67,7 @@ const faqSchema = {
                 text: "Yes. SpaceNexus provides AES-256 encryption, role-based access controls, audit trails, and dynamic watermarking to protect student records, thesis drafts, and research data in compliance with institutional privacy requirements.",
             },
         },
-    ].map((item: { question: string; answer: string }) => ({
-        "@type": "Question",
-        name: item.question,
-        acceptedAnswer: { "@type": "Answer", text: item.answer },
-    })),
+    ],
 };
 
 const academicUseCases = [
